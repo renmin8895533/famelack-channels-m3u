@@ -5,11 +5,18 @@
 | 订阅 | 分组 |
 | --- | --- |
 | [全部频道（地区）](https://raw.githubusercontent.com/renmin8895533/famelack-channels-m3u/main/m3u/_all.m3u) | 国家或地区 |
-| [全部频道（类型）](https://raw.githubusercontent.com/renmin8895533/famelack-channels-m3u/main/m3u/_by_type.m3u) | 新闻、体育、电影、音乐等 |
+| [全部频道（类型）](https://raw.githubusercontent.com/renmin8895533/famelack-channels-m3u/main/m3u/_by_type.m3u) | 如体育·足球、电影·动作冒险、新闻·国际与焦点 |
 | [德语区](https://raw.githubusercontent.com/renmin8895533/famelack-channels-m3u/main/m3u/_dach.m3u) | 德国、奥地利、瑞士 |
 | [塞内加尔](https://raw.githubusercontent.com/renmin8895533/famelack-channels-m3u/main/m3u/sn.m3u) | 单一地区示例 |
 
-在播放器的直播订阅设置中填入所需链接并刷新。两份总表包含相同的频道，每个频道在同一份总表中只出现一次。类型来自 Famelack 的分类，存在多个分类时优先选用更具体的一个；没有分类资料的频道进入「其他」。
+在播放器的直播订阅设置中填入所需链接并刷新。两份总表包含相同的频道，每个频道在同一份总表中只出现一次。大类沿用 Famelack 的分类，存在多个类型时优先采用更具体的一个。播放列表使用「大类·子类」作为单层分组名，适用于不支持多级菜单的播放器。
+
+- 新闻区分「国际与焦点」「财经」「公共事务」，其余按频道所属地分组。
+- 体育区分足球、篮球、赛车、格斗、球拍运动等，不能确认专项的进入「综合赛事」。
+- 电影区分动作冒险、悬疑犯罪、惊悚恐怖、喜剧、经典等；主题不明时按所属地分组。
+- 纪录片、少儿、音乐也有专题；大型的综合、娱乐、宗教及未分类组按来源地区拆分。地区分组过大时再按国家或频道名称首字母拆分。
+
+细分只使用明确的频道名称和上游标签，不依据每一档节目内容分类。找不到依据时不猜测题材。
 
 ## 台标
 

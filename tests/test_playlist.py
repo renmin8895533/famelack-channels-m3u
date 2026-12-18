@@ -6,6 +6,7 @@ import sys
 from tempfile import TemporaryDirectory
 import unittest
 
+from channel_groups import refined_group
 from tools.build_logo_index import index_public
 
 
@@ -66,8 +67,59 @@ class PlaylistTests(unittest.TestCase):
         self.assertIn('group-title="塞内加尔"', self.read_list('de.m3u')[3])
         kinds = self.read_list('_by_type.m3u')
         self.assertEqual([re.search(r'group-title="([^"]+)"', line)[1] for line in kinds[1::2]],
-                         ['新闻', '体育', '其他'])
+                         ['新闻·非洲', '体育·综合赛事', '其他·非洲'])
         self.assertEqual(len(kinds), len(self.read_list('_all.m3u')))
+
+    def test_refined_group_examples(self):
+        cases = [
+            ('新闻', 'BBC News UK HD', 'uk', False, '新闻·国际与焦点'),
+            ('新闻', 'Sky News', 'uk', True, '新闻·国际与焦点'),
+            ('新闻', 'CNBC Japan', 'jp', False, '新闻·财经'),
+            ('新闻', '未知新闻频道', 'jp', False, '新闻·东亚'),
+            ('体育', 'Real Madrid TV English', 'es', False, '体育·足球'),
+            ('体育', 'American Football Channel', 'us', False, '体育·美式橄榄球'),
+            ('体育', 'TVS Boxing', 'us', False, '体育·格斗'),
+            ('体育', 'F1 Channel', 'gb', False, '体育·赛车'),
+            ('体育', 'Sports HD', 'gb', False, '体育·综合赛事'),
+            ('电影', 'Sony One Hits Comédie', 'fr', False, '电影·喜剧'),
+            ('电影', 'ANTENNA Horror', 'de', False, '电影·惊悚恐怖'),
+            ('电影', 'Goldmines Action', 'in', False, '电影·动作冒险'),
+            ('电影', 'Football', 'gb', False, '电影·欧洲'),
+            ('纪录片', 'Love Nature', 'ca', False, '纪录片·自然与动物'),
+            ('少儿', 'Nick Jr Club', 'us', False, '少儿·学龄前'),
+            ('音乐', 'Jazz TV', 'us', False, '音乐·古典与爵士'),
+            ('综合', 'General TV', 'us', False, '综合·美国'),
+            ('其他', 'News Sport', 'zz', False, '其他·其他地区'),
+        ]
+        for genre, name, country, focus, expected in cases:
+            with self.subTest(name=name):
+                self.assertEqual(refined_group(genre, name, country, spotlight=focus)[0], expected)
+
+    def test_type_index_uses_top_news_and_group_order(self):
+        rows = [channel(id_, name, 'uk', f'https://example.org/{id_}') for id_, name in [
+            ('A', 'Z Music'), ('B', 'A News'), ('C', 'Z News'), ('D', 'B News'),
+        ]]
+        put(self.layout / 'countries/uk.json', rows)
+        put(self.layout / 'categories/top-news.json', [rows[2]])
+        put(self.layout / 'categories/news.json', rows[1:])
+        put(self.layout / 'categories/music.json', [rows[0], rows[2]])
+        self.build()
+        kinds = self.read_list('_by_type.m3u')
+        self.assertEqual([re.search(r'tvg-id="([^"]+)"', line)[1] for line in kinds[1::2]],
+                         ['C', 'B', 'D', 'A'])
+        self.assertIn('group-title="新闻·国际与焦点"', kinds[1])
+        self.assertEqual({line for line in kinds[2::2]}, {line for line in self.read_list('_all.m3u')[2::2]})
+
+    def test_large_geographic_groups_split_without_duplicates(self):
+        entries = [playlist.Channel(f'A{i}', f'A Channel {i}', 'fr', '') for i in range(88)]
+        entries += [playlist.Channel(f'B{i}', f'B Channel {i}', 'de', '') for i in range(104)]
+        output = playlist.split_large_groups([(0, 30, '新闻·欧洲', c) for c in entries], {'fr': '法国', 'de': '德国'})
+        self.assertEqual({g for _, _, g, _ in output}, {'新闻·法国', '新闻·德国'})
+        self.assertEqual({c.id for _, _, _, c in output}, {c.id for c in entries})
+        self.assertEqual(len(output), len(entries))
+        entries = [playlist.Channel(f'Z{i}', f'{["A", "G", "中文"][i%3]}{i}', 'us', '') for i in range(190)]
+        output = playlist.split_large_groups([(0, 20, '其他·美国', c) for c in entries], {'us': '美国'})
+        self.assertEqual({g for _, _, g, _ in output}, {'其他·美国 A–F', '其他·美国 G–L', '其他·美国 其他名称'})
 
     def test_old_layout_and_logo_priority(self):
         self.layout /= 'raw'

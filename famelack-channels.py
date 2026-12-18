@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 from urllib.parse import quote, urlsplit
 
+from channel_groups import GEOGRAPHIC_LABELS, LARGE_GROUP, alphabetical_band, refined_group
 
 ROOT = Path(__file__).resolve().parent
 REGIONS = ROOT / 'config/regions-zh.json'
@@ -102,18 +103,43 @@ def logo_urls(repository: str, branch: str, index_path: Path) -> dict[str, str]:
 
 def type_groups(categories: Path, known_ids: set[str]) -> dict[str, str]:
     assigned = {}
-    for code, label in GENRES.items():
+    for code in GENRES:
         path = categories / f'{code}.json'
         if path.is_file():
             for entry in records(path):
                 ident = entry.get('nanoid')
                 if isinstance(ident, str) and ident in known_ids:
-                    assigned.setdefault(ident, label)
+                    assigned.setdefault(ident, code)
     return assigned
 
 
 def attribute(value: str) -> str:
     return value.replace('"', '＂').replace('\r', ' ').replace('\n', ' ')
+
+
+def split_large_groups(rows: list[tuple[int, int, str, Channel]], regions: dict) -> list[tuple[int, int, str, Channel]]:
+    buckets = defaultdict(list)
+    for priority, order, group, channel in rows:
+        buckets[(priority, order, group)].append(channel)
+    result = []
+    for (priority, order, group), members in buckets.items():
+        main, _, child = group.partition('·')
+        subgroups = defaultdict(list)
+        if child in GEOGRAPHIC_LABELS and len(members) > LARGE_GROUP:
+            # 先按频道所属地拆分；很小的国家留在区域原组。
+            countries = defaultdict(list)
+            for channel in members:
+                countries[regions.get(channel.country, child)].append(channel)
+            for country, channels in countries.items():
+                label = f'{main}·{country}' if len(channels) >= 40 else group
+                subgroups[label].extend(channels)
+        else:
+            subgroups[group] = members
+        for label, channels in subgroups.items():
+            for channel in channels:
+                final = f'{label} {alphabetical_band(channel.name)}' if child in GEOGRAPHIC_LABELS and len(channels) > LARGE_GROUP else label
+                result.append((priority, order, final, channel))
+    return result
 
 
 def output_playlist(path: Path, channels: list[tuple[Channel, str]], urls: dict[str, str]) -> None:
@@ -161,8 +187,15 @@ def generate(source: Path, destination: Path, repository: str, branch: str, *,
     ordered = sorted(channels.values(), key=lambda c: (c.country, c.name.casefold(), c.id))
     output_playlist(destination / '_all.m3u', [(c, region_name(c)) for c in ordered], urls)
     output_playlist(destination / '_dach.m3u', [(c, region_name(c)) for c in ordered if c.country in DACH], urls)
-    by_type = sorted(ordered, key=lambda c: (GENRE_PRIORITY.get(groups.get(c.id), len(GENRES)), c.name.casefold(), c.id))
-    output_playlist(destination / '_by_type.m3u', [(c, groups.get(c.id, '其他')) for c in by_type], urls)
+    by_type = []
+    for channel in ordered:
+        code = groups.get(channel.id, '')
+        genre = GENRES.get(code, '其他')
+        group, suborder = refined_group(genre, channel.name, channel.country, spotlight=code == 'top-news')
+        by_type.append((GENRE_PRIORITY.get(genre, len(GENRES)), suborder, group, channel))
+    by_type = split_large_groups(by_type, regions)
+    by_type.sort(key=lambda item: (*item[:3], item[3].name.casefold(), item[3].id))
+    output_playlist(destination / '_by_type.m3u', [(c, group) for _, _, group, c in by_type], urls)
     return {'lists': len(lists) + 3, 'channels': len(channels), 'typed': len(groups), 'logos': len(channels.keys() & urls.keys())}
 
 

@@ -8,6 +8,7 @@ on:
     paths:
       - '.github/workflows/m3u.yml'
       - 'famelack-channels.py'
+      - 'channel_groups.py'
       - 'config/**'
       - 'logos/**'
       - 'tools/build_logo_index.py'
@@ -51,7 +52,7 @@ jobs:
             echo '::error::无法确认数据源的 Git 提交'
             exit 1
           fi
-          build=$(git ls-tree HEAD -- .github/workflows/m3u.yml famelack-channels.py config logos/index.json logos/assets tools/build_logo_index.py | git hash-object --stdin)
+          build=$(git ls-tree HEAD -- .github/workflows/m3u.yml famelack-channels.py channel_groups.py config logos/index.json logos/assets tools/build_logo_index.py | git hash-object --stdin)
           if [[ $FORCE_REBUILD != true && $REFRESH_LOGOS != true && -f .latest && -f .m3u-build &&
                 $(cat .latest) == "$latest" && $(cat .m3u-build) == "$build" ]]; then
             echo '数据和生成配置均未变化，跳过生成。'

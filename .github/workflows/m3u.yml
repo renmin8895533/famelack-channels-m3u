@@ -1,44 +1,92 @@
-name: famelack-channels m3u
+name: 更新 M3U 频道列表
+
 on:
   schedule:
     - cron: '0 * * * *'
   workflow_dispatch:
+    inputs:
+      force:
+        description: 即使数据源提交没有变化也重新生成
+        type: boolean
+        default: false
+
+concurrency:
+  group: m3u-playlist-update
+  cancel-in-progress: false
 
 jobs:
-  check-and-run:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
     steps:
-      - name: checkout our repo
-        uses: actions/checkout@v4
+      - name: 检出当前仓库
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
-      - name: check for new channels
-        id: check_repo
+      - name: 检查数据源、生成并提交列表
+        shell: bash
+        env:
+          FORCE_REBUILD: ${{ inputs.force || false }}
+          PYTHONUTF8: '1'
         run: |
-          _latest_remote=$(curl -Ls https://api.github.com/repos/famelack/famelack-channels/commits/main |jq -r '.sha')
-          
-          if [ "$(cat .latest 2>/dev/null)" == "$_latest_remote" ]; then
-            echo "update=false" >> $GITHUB_OUTPUT
-          else
-            echo "update=true" >> $GITHUB_OUTPUT
-            echo "$_latest_remote" > .latest
+          source_url=https://github.com/famelack/famelack-channels.git
+          remote_ref=$(git ls-remote --exit-code "$source_url" refs/heads/main)
+          latest=${remote_ref%%$'\t'*}
+          if [[ ! $latest =~ ^[0-9a-f]{40}$ ]]; then
+            echo '::error::无法确认数据源的 Git 提交'
+            exit 1
+          fi
+          if [[ ${FORCE_REBUILD:-false} != true && -f .latest && $(cat .latest) == "$latest" ]]; then
+            echo '数据源未变化，跳过生成。'
+            exit 0
           fi
 
-      - name: checkout new channels
-        if: steps.check_repo.outputs.update == 'true'
-        run: |
-          git clone https://github.com/famelack/famelack-channels
+          work=$(mktemp -d)
+          trap 'rm -rf -- "$work"' EXIT
+          git init --quiet "$work/famelack-channels"
+          git -C "$work/famelack-channels" fetch --no-tags --depth=1 "$source_url" "$latest"
+          git -C "$work/famelack-channels" checkout --quiet --detach FETCH_HEAD
+          # 新版数据将地区列表从 tv/raw/countries 移到了 tv/countries。
+          tv="$work/famelack-channels/tv"
+          if [[ -d "$tv/countries" && ! -d "$tv/raw/countries" ]]; then
+            mkdir -p "$tv/raw"
+            mv -- "$tv/countries" "$tv/raw/countries"
+          fi
+          root=$PWD
+          (
+            cd "$work"
+            python3 "$root/famelack-channels.py"
+            python3 - <<'PY'
+          from pathlib import Path
 
-      - name: build m3u
-        if: steps.check_repo.outputs.update == 'true'
-        run: python famelack-channels.py
+          countries = Path('famelack-channels/tv/raw/countries')
+          expected = {p.with_suffix('.m3u').name for p in countries.glob('*.json') if p.is_file()}
+          playlists = Path('m3u')
+          actual = {p.name for p in playlists.glob('*.m3u') if p.is_file()}
+          if not expected or actual != expected | {'_all.m3u', '_dach.m3u'}:
+              raise SystemExit('生成的地区列表不完整，保留上次发布结果。')
+          for name in sorted(actual):
+              with (playlists / name).open(encoding='utf-8') as file:
+                  if file.readline().strip() != '#EXTM3U':
+                      raise SystemExit(f'无效的 M3U 文件：{name}')
+                  if name == '_all.m3u' and not any(line.startswith('#EXTINF:') for line in file):
+                      raise SystemExit('总列表没有频道，保留上次发布结果。')
+          print(f'已验证 {len(actual)} 份 M3U 文件。')
+          PY
+          )
 
-      - name: update our repo
-        if: steps.check_repo.outputs.update == 'true'
-        run: |
-          git config --global user.name "DEvmIb"
-          git config --global user.email "ad0lar.pasture129@passmail.net"
-          git add .latest m3u/*.m3u
-          git commit -m "update"
-          git push
+          mkdir -p m3u
+          find m3u -maxdepth 1 -type f -name '*.m3u' -delete
+          cp -- "$work"/m3u/*.m3u m3u/
+          printf '%s\n' "$latest" > .latest
+          git add -A -- .latest m3u
+          if git diff --cached --quiet; then
+            echo '没有需要提交的变更。'
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "更新 M3U 频道列表（${latest:0:12}）"
+          git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"

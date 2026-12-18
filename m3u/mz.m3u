@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="15lm2QxCaS7Isy" tvg-chno="1" group-title="famelack (mz) [mz] [False]" tvg-logo="", EcoTV
+#EXTINF:-1 tvg-id="15lm2QxCaS7Isy" tvg-chno="1" group-title="莫桑比克" tvg-logo="https://i.imgur.com/1V6VENw.png",EcoTV
 https://streaming.ecotv.co.mz/hls/index.m3u8
-#EXTINF:0001 tvg-id="GzjkBwRPP1x8dy" tvg-chno="2" group-title="famelack (mz) [mz] [False]" tvg-logo="", Reino Infantil
+#EXTINF:-1 tvg-id="GzjkBwRPP1x8dy" tvg-chno="2" group-title="莫桑比克" tvg-logo="https://i.imgur.com/oAygpDw.png",Reino Infantil
 https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
-#EXTINF:0001 tvg-id="bBv6zB9QdJENZV" tvg-chno="3" group-title="famelack (mz) [mz] [False]" tvg-logo="", Televisao Academica
+#EXTINF:-1 tvg-id="bBv6zB9QdJENZV" tvg-chno="3" group-title="莫桑比克" tvg-logo="https://i.imgur.com/YmxGoPW.png",Televisao Academica
 https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
-#EXTINF:0001 tvg-id="m6EnoHPyxPHtyb" tvg-chno="4" group-title="famelack (mz) [mz] [False]" tvg-logo="", TV Mana Mocambique
+#EXTINF:-1 tvg-id="m6EnoHPyxPHtyb" tvg-chno="4" group-title="莫桑比克" tvg-logo="https://i.imgur.com/R5YrV5s.png",TV Mana Mocambique
 https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8

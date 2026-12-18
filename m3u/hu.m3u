@@ -1,57 +1,57 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="JUpX0mln7J2NIB" tvg-chno="1" group-title="famelack (hu) [hu] [False]" tvg-logo="", 7.TV
+#EXTINF:-1 tvg-id="JUpX0mln7J2NIB" tvg-chno="1" group-title="匈牙利" tvg-logo="https://i.imgur.com/CnUhAlK.png",7.TV
 https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
-#EXTINF:0001 tvg-id="pgiVm4B2WU0ANk" tvg-chno="2" group-title="famelack (hu) [hu] [False]" tvg-logo="", 16tv Budapest
+#EXTINF:-1 tvg-id="pgiVm4B2WU0ANk" tvg-chno="2" group-title="匈牙利" tvg-logo="https://i.imgur.com/04fCzHl.png",16tv Budapest
 https://cloudfront44.lexanetwork.com:1344/freerelay/16tv.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="IAuzwfi3ffN5aQ" tvg-chno="3" group-title="famelack (hu) [hu] [False]" tvg-logo="", Alfold TV
+#EXTINF:-1 tvg-id="IAuzwfi3ffN5aQ" tvg-chno="3" group-title="匈牙利" tvg-logo="https://i.imgur.com/W6jg8iM.png",Alfold TV
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="ZTvTYkAMkRF41z" tvg-chno="4" group-title="famelack (hu) [hu] [False]" tvg-logo="", Bajai TV
+#EXTINF:-1 tvg-id="ZTvTYkAMkRF41z" tvg-chno="4" group-title="匈牙利" tvg-logo="https://i.imgur.com/cyReGWh.png",Bajai TV
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="bjtUkZwN7hFmXK" tvg-chno="5" group-title="famelack (hu) [hu] [False]" tvg-logo="", Balaton TV
+#EXTINF:-1 tvg-id="bjtUkZwN7hFmXK" tvg-chno="5" group-title="匈牙利" tvg-logo="https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png",Balaton TV
 https://stream.iptvservice.eu/hls/balatontv.m3u8
-#EXTINF:0001 tvg-id="oh8HdDJ2MJ0IrA" tvg-chno="6" group-title="famelack (hu) [hu] [False]" tvg-logo="", Budapest Europa Televizio
+#EXTINF:-1 tvg-id="oh8HdDJ2MJ0IrA" tvg-chno="6" group-title="匈牙利" tvg-logo="https://i.imgur.com/CqqWtzo.png",Budapest Europa Televizio
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="F8W8ZnEWFqrysS" tvg-chno="7" group-title="famelack (hu) [hu] [False]" tvg-logo="", Euronews Hungarian
+#EXTINF:-1 tvg-id="F8W8ZnEWFqrysS" tvg-chno="7" group-title="匈牙利" tvg-logo="",Euronews Hungarian
 https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
-#EXTINF:0001 tvg-id="kxhdttjwNYioi6" tvg-chno="8" group-title="famelack (hu) [hu] [False]" tvg-logo="", EWTN/Bonum TV
+#EXTINF:-1 tvg-id="kxhdttjwNYioi6" tvg-chno="8" group-title="匈牙利" tvg-logo="https://i.imgur.com/LdsRz2E.png",EWTN/Bonum TV
 https://dash2.antik.sk/live/ewtn_bonum/index.m3u8
-#EXTINF:0001 tvg-id="cjLvzdREj6JZ9r" tvg-chno="9" group-title="famelack (hu) [hu] [False]" tvg-logo="", Galaxy4
+#EXTINF:-1 tvg-id="cjLvzdREj6JZ9r" tvg-chno="9" group-title="匈牙利" tvg-logo="",Galaxy4
 https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
-#EXTINF:0001 tvg-id="gm7CBdYnRcgxQo" tvg-chno="10" group-title="famelack (hu) [hu] [False]" tvg-logo="", Gyongyosi TV
+#EXTINF:-1 tvg-id="gm7CBdYnRcgxQo" tvg-chno="10" group-title="匈牙利" tvg-logo="https://i.imgur.com/RHgaPCk.png",Gyongyosi TV
 https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="iRMHvMNoQ8D1Pg" tvg-chno="11" group-title="famelack (hu) [hu] [False]" tvg-logo="", Hevizi TV
+#EXTINF:-1 tvg-id="iRMHvMNoQ8D1Pg" tvg-chno="11" group-title="匈牙利" tvg-logo="https://i.imgur.com/zuWQKDm.png",Hevizi TV
 https://cloudfront44.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="XhwcqTVLHCEw2f" tvg-chno="12" group-title="famelack (hu) [hu] [False]" tvg-logo="", Hir TV
+#EXTINF:-1 tvg-id="XhwcqTVLHCEw2f" tvg-chno="12" group-title="匈牙利" tvg-logo="https://i.imgur.com/xmIUDRN.png",Hir TV
 https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
-#EXTINF:0001 tvg-id="NQB6tBEbXbMz8O" tvg-chno="13" group-title="famelack (hu) [hu] [False]" tvg-logo="", Kanizsa TV
+#EXTINF:-1 tvg-id="NQB6tBEbXbMz8O" tvg-chno="13" group-title="匈牙利" tvg-logo="https://i.imgur.com/l02znlE.png",Kanizsa TV
 https://cloudfront44.lexanetwork.com:1344/freerelay/kanizsavtv.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="18AN91eApyBqTs" tvg-chno="14" group-title="famelack (hu) [hu] [False]" tvg-logo="", Karcag TV
+#EXTINF:-1 tvg-id="18AN91eApyBqTs" tvg-chno="14" group-title="匈牙利" tvg-logo="https://i.imgur.com/QcrVj3Q.png",Karcag TV
 https://cloudfront41.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="U5Rk6wZ9i45ZXv" tvg-chno="15" group-title="famelack (hu) [hu] [False]" tvg-logo="", Kecskemeti TV
+#EXTINF:-1 tvg-id="U5Rk6wZ9i45ZXv" tvg-chno="15" group-title="匈牙利" tvg-logo="https://i.imgur.com/yxwrX2N.png",Kecskemeti TV
 https://eurobioinvest.hu:444/live/ktv.m3u8
-#EXTINF:0001 tvg-id="1Dqq1nFJv7bDfM" tvg-chno="16" group-title="famelack (hu) [hu] [False]" tvg-logo="", Komaromi Televizio
+#EXTINF:-1 tvg-id="1Dqq1nFJv7bDfM" tvg-chno="16" group-title="匈牙利" tvg-logo="https://i.imgur.com/DifVZkz.png",Komaromi Televizio
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="ufaYLBxnznSR4O" tvg-chno="17" group-title="famelack (hu) [hu] [False]" tvg-logo="", Mora-Net TV
+#EXTINF:-1 tvg-id="ufaYLBxnznSR4O" tvg-chno="17" group-title="匈牙利" tvg-logo="https://i.imgur.com/yT0RmKi.png",Mora-Net TV
 https://stream.moranettv.hu/live/index.m3u8
-#EXTINF:0001 tvg-id="keerWZjLOhWdmx" tvg-chno="18" group-title="famelack (hu) [hu] [False]" tvg-logo="", Oroszlanyi Varosi Televizio
+#EXTINF:-1 tvg-id="keerWZjLOhWdmx" tvg-chno="18" group-title="匈牙利" tvg-logo="https://i.imgur.com/P0fxUH5.png",Oroszlanyi Varosi Televizio
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast002.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="vyv7aN2DLRtAEV" tvg-chno="19" group-title="famelack (hu) [hu] [False]" tvg-logo="", Oxygen Music
+#EXTINF:-1 tvg-id="vyv7aN2DLRtAEV" tvg-chno="19" group-title="匈牙利" tvg-logo="https://oxygenmusic.hu/static/media/logo.png",Oxygen Music
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
-#EXTINF:0001 tvg-id="ip8Na0ZwN4kNrg" tvg-chno="20" group-title="famelack (hu) [hu] [False]" tvg-logo="", RTL Gold
+#EXTINF:-1 tvg-id="ip8Na0ZwN4kNrg" tvg-chno="20" group-title="匈牙利" tvg-logo="https://i.imgur.com/PwbLDUQ.png",RTL Gold
 https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8
-#EXTINF:0001 tvg-id="yLfdBafHhlhrgj" tvg-chno="21" group-title="famelack (hu) [hu] [False]" tvg-logo="", SIXO TV
+#EXTINF:-1 tvg-id="yLfdBafHhlhrgj" tvg-chno="21" group-title="匈牙利" tvg-logo="https://i.ibb.co/GTPs9Xy/9068.png",SIXO TV
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE038.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="TXVHSWHgllbutZ" tvg-chno="22" group-title="famelack (hu) [hu] [False]" tvg-logo="", Szolnok TV
+#EXTINF:-1 tvg-id="TXVHSWHgllbutZ" tvg-chno="22" group-title="匈牙利" tvg-logo="https://i.imgur.com/Eiab9MP.png",Szolnok TV
 https://cloudfront44.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="UxOgU5kfFfuxCm" tvg-chno="23" group-title="famelack (hu) [hu] [False]" tvg-logo="", Tatai TV
+#EXTINF:-1 tvg-id="UxOgU5kfFfuxCm" tvg-chno="23" group-title="匈牙利" tvg-logo="https://i.imgur.com/skXYntc.png",Tatai TV
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="uOI7Fr7hGWDmjp" tvg-chno="24" group-title="famelack (hu) [hu] [False]" tvg-logo="", TelePaks
+#EXTINF:-1 tvg-id="uOI7Fr7hGWDmjp" tvg-chno="24" group-title="匈牙利" tvg-logo="https://i.imgur.com/T8ueztB.png",TelePaks
 https://cloudfront44.lexanetwork.com:1344/relay02/livestream004.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="V9OoiU0u2pwSNH" tvg-chno="25" group-title="famelack (hu) [hu] [False]" tvg-logo="", TV Keszthely
+#EXTINF:-1 tvg-id="V9OoiU0u2pwSNH" tvg-chno="25" group-title="匈牙利" tvg-logo="https://i.imgur.com/2LE8xSW.png",TV Keszthely
 https://cloudfront44.lexanetwork.com:1344/freerelay/keszthelyivtv.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="zm1DJdY6bU4270" tvg-chno="26" group-title="famelack (hu) [hu] [False]" tvg-logo="", Vasarhelyi Televizio
+#EXTINF:-1 tvg-id="zm1DJdY6bU4270" tvg-chno="26" group-title="匈牙利" tvg-logo="https://i.imgur.com/WOEqdmx.png",Vasarhelyi Televizio
 https://stream.vasarhelyitelevizio.hu/stream/stream.m3u8
-#EXTINF:0001 tvg-id="2SBZd0F52NzMui" tvg-chno="27" group-title="famelack (hu) [hu] [False]" tvg-logo="", XV TV
+#EXTINF:-1 tvg-id="2SBZd0F52NzMui" tvg-chno="27" group-title="匈牙利" tvg-logo="https://i.ibb.co/hH2KF6W/4792.png",XV TV
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE051.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="CV0Wnf3LNtBbuS" tvg-chno="28" group-title="famelack (hu) [hu] [False]" tvg-logo="", Zalaegerszegi TV
+#EXTINF:-1 tvg-id="CV0Wnf3LNtBbuS" tvg-chno="28" group-title="匈牙利" tvg-logo="https://i.imgur.com/MLVPf0i.png",Zalaegerszegi TV
 https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8

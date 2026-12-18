@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="V5LLT8Xso7GEeT" tvg-chno="1" group-title="famelack (dk) [dk] [False]" tvg-logo="", DRTV
+#EXTINF:-1 tvg-id="V5LLT8Xso7GEeT" tvg-chno="1" group-title="丹麦" tvg-logo="https://i.ibb.co/c6n2vbW/512px-DR-TV-logo-svg.png",DRTV
 https://drlivedrtvahls.akamaized.net/hls/live/2113613/drlivedrtva/master.m3u8
-#EXTINF:0001 tvg-id="5CjZFMDNv0Sm61" tvg-chno="2" group-title="famelack (dk) [dk] [False]" tvg-logo="", TV 2/Bornholm
+#EXTINF:-1 tvg-id="5CjZFMDNv0Sm61" tvg-chno="2" group-title="丹麦" tvg-logo="https://i.imgur.com/cEOpXU6.png",TV 2/Bornholm
 https://livecdn.euw1-0005.jwplive.com/live/sites/J42OBHtp/media/vvNWt4O9/live.isml/.m3u8
-#EXTINF:0001 tvg-id="O9KswxaS8gTKY7" tvg-chno="3" group-title="famelack (dk) [dk] [False]" tvg-logo="", TV from the Danish Parliament
+#EXTINF:-1 tvg-id="O9KswxaS8gTKY7" tvg-chno="3" group-title="丹麦" tvg-logo="https://i.imgur.com/RqQDUzX.png",TV from the Danish Parliament
 https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8

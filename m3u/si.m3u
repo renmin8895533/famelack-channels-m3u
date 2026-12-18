@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="RzdaiKv0XyuQZq" tvg-chno="1" group-title="famelack (si) [si] [False]" tvg-logo="", TV SLO 1
+#EXTINF:-1 tvg-id="RzdaiKv0XyuQZq" tvg-chno="1" group-title="斯洛文尼亚" tvg-logo="https://i.imgur.com/E3YmlxF.png",TV SLO 1
 https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8
-#EXTINF:0001 tvg-id="W3bESkgy8BaAdk" tvg-chno="2" group-title="famelack (si) [si] [False]" tvg-logo="", TV SLO 2
+#EXTINF:-1 tvg-id="W3bESkgy8BaAdk" tvg-chno="2" group-title="斯洛文尼亚" tvg-logo="https://i.imgur.com/OPlzjjv.png",TV SLO 2
 https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8
-#EXTINF:0001 tvg-id="RUY0E07uXEVtfa" tvg-chno="3" group-title="famelack (si) [si] [False]" tvg-logo="", TV Veseljak Golica HD
+#EXTINF:-1 tvg-id="RUY0E07uXEVtfa" tvg-chno="3" group-title="斯洛文尼亚" tvg-logo="https://i.imgur.com/49VrbSW.png",TV Veseljak Golica HD
 https://radio.serv.si/VeseljakGolicaTV/tracks-v1a1/mono.m3u8

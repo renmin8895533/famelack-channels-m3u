@@ -1,65 +1,65 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="UMtS6zsgi9sFxf" tvg-chno="1" group-title="famelack (pt) [pt] [False]" tvg-logo="", ADB TV
+#EXTINF:-1 tvg-id="UMtS6zsgi9sFxf" tvg-chno="1" group-title="葡萄牙" tvg-logo="https://i.ibb.co/HGfTJwt/ADBTV.jpg",ADB TV
 https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
-#EXTINF:0001 tvg-id="aMfHfOa13YZ4ZC" tvg-chno="2" group-title="famelack (pt) [pt] [False]" tvg-logo="", ARTV
+#EXTINF:-1 tvg-id="aMfHfOa13YZ4ZC" tvg-chno="2" group-title="葡萄牙" tvg-logo="https://i.imgur.com/y00t9hr.png",ARTV
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
-#EXTINF:0001 tvg-id="xoEKmYJhUCh2jH" tvg-chno="3" group-title="famelack (pt) [pt] [False]" tvg-logo="", Famatv
+#EXTINF:-1 tvg-id="xoEKmYJhUCh2jH" tvg-chno="3" group-title="葡萄牙" tvg-logo="https://i.ibb.co/tMmRp18/Fama-TV-cor-whitebg-hotizontal.jpg",Famatv
 https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8
-#EXTINF:0001 tvg-id="qRQX6zHTSR3gUI" tvg-chno="4" group-title="famelack (pt) [pt] [False]" tvg-logo="", FUEL TV
+#EXTINF:-1 tvg-id="qRQX6zHTSR3gUI" tvg-chno="4" group-title="葡萄牙" tvg-logo="https://i.imgur.com/I8mviBy.png",FUEL TV
 https://amg01074-fueltv-amg01074c1-stirr-us-4214.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="Iuaewjg35O2O7W" tvg-chno="5" group-title="famelack (pt) [pt] [False]" tvg-logo="", FUEL TV APAC
+#EXTINF:-1 tvg-id="Iuaewjg35O2O7W" tvg-chno="5" group-title="葡萄牙" tvg-logo="",FUEL TV APAC
 https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
-#EXTINF:0001 tvg-id="q2KimDhflePyDK" tvg-chno="6" group-title="famelack (pt) [pt] [False]" tvg-logo="", FUEL TV Europe
+#EXTINF:-1 tvg-id="q2KimDhflePyDK" tvg-chno="6" group-title="葡萄牙" tvg-logo="",FUEL TV Europe
 https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
-#EXTINF:0001 tvg-id="nbBlXP4f3cSDbo" tvg-chno="7" group-title="famelack (pt) [pt] [True]" tvg-logo="", FUEL TV US
+#EXTINF:-1 tvg-id="nbBlXP4f3cSDbo" tvg-chno="7" group-title="葡萄牙" tvg-logo="",FUEL TV US
 https://amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="b7x9FsdKa3CXRR" tvg-chno="8" group-title="famelack (pt) [pt] [False]" tvg-logo="", Kuriakos Cine
+#EXTINF:-1 tvg-id="b7x9FsdKa3CXRR" tvg-chno="8" group-title="葡萄牙" tvg-logo="https://i.imgur.com/CZViCwB.jpg",Kuriakos Cine
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="Mi17BkbSFMtULi" tvg-chno="9" group-title="famelack (pt) [pt] [False]" tvg-logo="", Kuriakos Kids
+#EXTINF:-1 tvg-id="Mi17BkbSFMtULi" tvg-chno="9" group-title="葡萄牙" tvg-logo="https://i.imgur.com/SRX6EPY.png",Kuriakos Kids
 https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="FvVFbOQRNLjmw4" tvg-chno="10" group-title="famelack (pt) [pt] [False]" tvg-logo="", Kuriakos TV
+#EXTINF:-1 tvg-id="FvVFbOQRNLjmw4" tvg-chno="10" group-title="葡萄牙" tvg-logo="https://i.imgur.com/xdAW0D5.png",Kuriakos TV
 https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="0J7I6WaxhPR14s" tvg-chno="11" group-title="famelack (pt) [pt] [False]" tvg-logo="", Mana Church Online
+#EXTINF:-1 tvg-id="0J7I6WaxhPR14s" tvg-chno="11" group-title="葡萄牙" tvg-logo="https://i.imgur.com/FRDJSim.png",Mana Church Online
 https://w2.manasat.com/church-online/smil:church-online.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="Juc1gztvVlHTFZ" tvg-chno="12" group-title="famelack (pt) [pt] [False]" tvg-logo="", Mana Cirkev Online
+#EXTINF:-1 tvg-id="Juc1gztvVlHTFZ" tvg-chno="12" group-title="葡萄牙" tvg-logo="https://i.imgur.com/tYhXeRq.png",Mana Cirkev Online
 https://w2.manasat.com/cirkev-online/smil:cirkev-online.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="zLkjrrJO2d7fZT" tvg-chno="13" group-title="famelack (pt) [pt] [False]" tvg-logo="", Mana Eglise Online
+#EXTINF:-1 tvg-id="zLkjrrJO2d7fZT" tvg-chno="13" group-title="葡萄牙" tvg-logo="https://i.imgur.com/xQYly8O.png",Mana Eglise Online
 https://w2.manasat.com/eglise-online/smil:eglise-online.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="uxVkA6yj2qeiYj" tvg-chno="14" group-title="famelack (pt) [pt] [False]" tvg-logo="", Mana Iglesia Online
+#EXTINF:-1 tvg-id="uxVkA6yj2qeiYj" tvg-chno="14" group-title="葡萄牙" tvg-logo="https://i.imgur.com/0IUvfcJ.png",Mana Iglesia Online
 https://w2.manasat.com/iglesia-online/smil:iglesia-online.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="vzYrcxLiw69sbE" tvg-chno="15" group-title="famelack (pt) [pt] [False]" tvg-logo="", Mana Igreja Online
+#EXTINF:-1 tvg-id="vzYrcxLiw69sbE" tvg-chno="15" group-title="葡萄牙" tvg-logo="https://i.imgur.com/0IUvfcJ.png",Mana Igreja Online
 https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="2pdGna4gJSqznu" tvg-chno="16" group-title="famelack (pt) [pt] [False]" tvg-logo="", Mana Tserkov' Onlayn
+#EXTINF:-1 tvg-id="2pdGna4gJSqznu" tvg-chno="16" group-title="葡萄牙" tvg-logo="https://i.imgur.com/PruXLqS.png",Mana Tserkov' Onlayn
 https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="oGBDTLuvXcCKsV" tvg-chno="17" group-title="famelack (pt) [pt] [False]" tvg-logo="", ON FM
+#EXTINF:-1 tvg-id="oGBDTLuvXcCKsV" tvg-chno="17" group-title="葡萄牙" tvg-logo="https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png",ON FM
 https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
-#EXTINF:0001 tvg-id="xjxSZKwVluReVC" tvg-chno="18" group-title="famelack (pt) [pt] [False]" tvg-logo="", Porto Canal
+#EXTINF:-1 tvg-id="xjxSZKwVluReVC" tvg-chno="18" group-title="葡萄牙" tvg-logo="https://i.imgur.com/DwziwMY.png",Porto Canal
 https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="zyLVOcYTONpkxG" tvg-chno="19" group-title="famelack (pt) [pt] [True]" tvg-logo="", Radio Sines
+#EXTINF:-1 tvg-id="zyLVOcYTONpkxG" tvg-chno="19" group-title="葡萄牙" tvg-logo="https://i.imgur.com/Oe6F1nL.png",Radio Sines
 https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="PUdpiv6E36htAt" tvg-chno="20" group-title="famelack (pt) [pt] [False]" tvg-logo="", RFPtv
+#EXTINF:-1 tvg-id="PUdpiv6E36htAt" tvg-chno="20" group-title="葡萄牙" tvg-logo="https://i.imgur.com/I60nQuR.png",RFPtv
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
-#EXTINF:0001 tvg-id="F81HsF9auqAWnP" tvg-chno="21" group-title="famelack (pt) [pt] [True]" tvg-logo="", RTP Mundo
+#EXTINF:-1 tvg-id="F81HsF9auqAWnP" tvg-chno="21" group-title="葡萄牙" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/RTP_Mundo.svg/1920px-RTP_Mundo.svg.png",RTP Mundo
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="f1Qql9BKGeNMZz" tvg-chno="22" group-title="famelack (pt) [pt] [False]" tvg-logo="", TV Mana 1
+#EXTINF:-1 tvg-id="f1Qql9BKGeNMZz" tvg-chno="22" group-title="葡萄牙" tvg-logo="https://i.imgur.com/6jNqpTP.png",TV Mana 1
 https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="3uF7WRN0kFbgMG" tvg-chno="23" group-title="famelack (pt) [pt] [False]" tvg-logo="", TV Mana 2
+#EXTINF:-1 tvg-id="3uF7WRN0kFbgMG" tvg-chno="23" group-title="葡萄牙" tvg-logo="https://i.imgur.com/VYNjVov.png",TV Mana 2
 https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="jkn0Y9QQQ5juVa" tvg-chno="24" group-title="famelack (pt) [pt] [False]" tvg-logo="", TV Mana Brasil
+#EXTINF:-1 tvg-id="jkn0Y9QQQ5juVa" tvg-chno="24" group-title="葡萄牙" tvg-logo="https://i.imgur.com/AFb712e.png",TV Mana Brasil
 https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="dwddHqZf8SNFMu" tvg-chno="25" group-title="famelack (pt) [pt] [False]" tvg-logo="", TV Mana English
+#EXTINF:-1 tvg-id="dwddHqZf8SNFMu" tvg-chno="25" group-title="葡萄牙" tvg-logo="https://i.imgur.com/I66IkCw.png",TV Mana English
 https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="uCIQpHv1Z9YPGJ" tvg-chno="26" group-title="famelack (pt) [pt] [False]" tvg-logo="", TV Mana Espanhol
+#EXTINF:-1 tvg-id="uCIQpHv1Z9YPGJ" tvg-chno="26" group-title="葡萄牙" tvg-logo="https://i.imgur.com/sUlrSwP.png",TV Mana Espanhol
 https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="tSl4b1yvIcpNm0" tvg-chno="27" group-title="famelack (pt) [pt] [False]" tvg-logo="", TV Mana Russkiy
+#EXTINF:-1 tvg-id="tSl4b1yvIcpNm0" tvg-chno="27" group-title="葡萄牙" tvg-logo="https://i.imgur.com/fACHqmY.png",TV Mana Russkiy
 https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="8Zval48r5m3T99" tvg-chno="28" group-title="famelack (pt) [pt] [False]" tvg-logo="", TVI
+#EXTINF:-1 tvg-id="8Zval48r5m3T99" tvg-chno="28" group-title="葡萄牙" tvg-logo="https://i.imgur.com/H9AZgJq.png",TVI
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-#EXTINF:0001 tvg-id="5NRBrsFyvfZbSZ" tvg-chno="29" group-title="famelack (pt) [pt] [False]" tvg-logo="", TVI Ficcao
+#EXTINF:-1 tvg-id="5NRBrsFyvfZbSZ" tvg-chno="29" group-title="葡萄牙" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png",TVI Ficcao
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
-#EXTINF:0001 tvg-id="tGv4j2p1NLefx4" tvg-chno="30" group-title="famelack (pt) [pt] [False]" tvg-logo="", TVI Reality
+#EXTINF:-1 tvg-id="tGv4j2p1NLefx4" tvg-chno="30" group-title="葡萄牙" tvg-logo="https://i.imgur.com/C9rxqA5.png",TVI Reality
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
-#EXTINF:0001 tvg-id="T3Gkrq05ByAYXs" tvg-chno="31" group-title="famelack (pt) [pt] [False]" tvg-logo="", V+ TVI
+#EXTINF:-1 tvg-id="T3Gkrq05ByAYXs" tvg-chno="31" group-title="葡萄牙" tvg-logo="https://i.imgur.com/HHHCHCT.png",V+ TVI
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
-#EXTINF:0001 tvg-id="cN3NlbsB40rgyy" tvg-chno="32" group-title="famelack (pt) [pt] [False]" tvg-logo="", Way TV
+#EXTINF:-1 tvg-id="cN3NlbsB40rgyy" tvg-chno="32" group-title="葡萄牙" tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png",Way TV
 https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8

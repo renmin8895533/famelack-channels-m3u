@@ -1,43 +1,43 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="2vVci7MeIBudgn" tvg-chno="1" group-title="famelack (ch) [ch] [False]" tvg-logo="", Canal Alpha Jura
+#EXTINF:-1 tvg-id="2vVci7MeIBudgn" tvg-chno="1" group-title="瑞士" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg",Canal Alpha Jura
 https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8
-#EXTINF:0001 tvg-id="EDuoxij0nldVBm" tvg-chno="2" group-title="famelack (ch) [ch] [False]" tvg-logo="", Canal Alpha Neuchatel
+#EXTINF:-1 tvg-id="EDuoxij0nldVBm" tvg-chno="2" group-title="瑞士" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg",Canal Alpha Neuchatel
 https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8
-#EXTINF:0001 tvg-id="fjYriRacd46Tsw" tvg-chno="3" group-title="famelack (ch) [ch] [False]" tvg-logo="", Carac 1
+#EXTINF:-1 tvg-id="fjYriRacd46Tsw" tvg-chno="3" group-title="瑞士" tvg-logo="https://i.imgur.com/TSc35U6.png",Carac 1
 https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8
-#EXTINF:0001 tvg-id="cIkg0H43fAL4zk" tvg-chno="4" group-title="famelack (ch) [ch] [False]" tvg-logo="", Carac 2
+#EXTINF:-1 tvg-id="cIkg0H43fAL4zk" tvg-chno="4" group-title="瑞士" tvg-logo="https://i.imgur.com/hCoIPen.png",Carac 2
 https://onefmmd.vedge.infomaniak.com/livecast/ik:onefmmd/manifest.m3u8
-#EXTINF:0001 tvg-id="uPhFpY546jefo6" tvg-chno="5" group-title="famelack (ch) [ch] [False]" tvg-logo="", Carac 3
+#EXTINF:-1 tvg-id="uPhFpY546jefo6" tvg-chno="5" group-title="瑞士" tvg-logo="https://i.imgur.com/C4e8cjt.png",Carac 3
 https://lfmmd.vedge.infomaniak.com/livecast/smil:lfmmd.smil/manifest.m3u8
-#EXTINF:0001 tvg-id="trjWtKrUtelzEV" tvg-chno="6" group-title="famelack (ch) [ch] [False]" tvg-logo="", Carac 4
+#EXTINF:-1 tvg-id="trjWtKrUtelzEV" tvg-chno="6" group-title="瑞士" tvg-logo="https://i.imgur.com/Dj5LPy3.png",Carac 4
 https://edge17.vedge.infomaniak.com/livecast/ik:compack_media_1/playlist.m3u8
-#EXTINF:0001 tvg-id="9VPpCwl1z0AmOB" tvg-chno="7" group-title="famelack (ch) [ch] [False]" tvg-logo="", Carac 5
+#EXTINF:-1 tvg-id="9VPpCwl1z0AmOB" tvg-chno="7" group-title="瑞士" tvg-logo="https://i.imgur.com/0D4CvYp.png",Carac 5
 https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
-#EXTINF:0001 tvg-id="Ii3WUTM9GvbeCB" tvg-chno="8" group-title="famelack (ch) [ch] [False]" tvg-logo="", Die Neue Zeit TV
+#EXTINF:-1 tvg-id="Ii3WUTM9GvbeCB" tvg-chno="8" group-title="瑞士" tvg-logo="https://i.imgur.com/K3lvrog.png",Die Neue Zeit TV
 https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="y9fcNWUvgSqvX9" tvg-chno="9" group-title="famelack (ch) [ch] [False]" tvg-logo="", Immaculata TV
+#EXTINF:-1 tvg-id="y9fcNWUvgSqvX9" tvg-chno="9" group-title="瑞士" tvg-logo="https://i.imgur.com/8WsYVpt.png",Immaculata TV
 https://g5nl63z8lpq6-hls-live.5centscdn.com/tvistream/a5586d8ea3b7b021120a05c60dc59876.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="u5IA5Y47IoddiC" tvg-chno="10" group-title="famelack (ch) [ch] [False]" tvg-logo="", Max TV
+#EXTINF:-1 tvg-id="u5IA5Y47IoddiC" tvg-chno="10" group-title="瑞士" tvg-logo="https://i.imgur.com/13PjEk8.png",Max TV
 https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8
-#EXTINF:0001 tvg-id="mb7i550xYVEaod" tvg-chno="11" group-title="famelack (ch) [ch] [False]" tvg-logo="", Radio 3i
+#EXTINF:-1 tvg-id="mb7i550xYVEaod" tvg-chno="11" group-title="瑞士" tvg-logo="https://i.imgur.com/0Kmh49G.png",Radio 3i
 https://vstream-cdn.ch/hls/radio3i.m3u8
-#EXTINF:0001 tvg-id="Xd3CFrHmzj9MdH" tvg-chno="12" group-title="famelack (ch) [ch] [False]" tvg-logo="", RADIO DISCOunt TV
+#EXTINF:-1 tvg-id="Xd3CFrHmzj9MdH" tvg-chno="12" group-title="瑞士" tvg-logo="https://i.imgur.com/ScNYMmx.png",RADIO DISCOunt TV
 https://585b674743bbb.streamlock.net/9030/9030/playlist.m3u8
-#EXTINF:0001 tvg-id="eKoQeYm6DDNAow" tvg-chno="13" group-title="famelack (ch) [ch] [False]" tvg-logo="", RTL Zwei Schweiz
+#EXTINF:-1 tvg-id="eKoQeYm6DDNAow" tvg-chno="13" group-title="瑞士" tvg-logo="",RTL Zwei Schweiz
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="48RqSkShlJpBo8" tvg-chno="14" group-title="famelack (ch) [ch] [False]" tvg-logo="", RTV Pendimi
+#EXTINF:-1 tvg-id="48RqSkShlJpBo8" tvg-chno="14" group-title="瑞士" tvg-logo="https://i.ibb.co/tD48GMD/RTV-Pendimi.png",RTV Pendimi
 https://www.rtvpendimi.com:19360/tvpendimi/tvpendimi.m3u8
-#EXTINF:0001 tvg-id="aI8CAI6ZaAK6J4" tvg-chno="15" group-title="famelack (ch) [ch] [False]" tvg-logo="", Sivan TV
+#EXTINF:-1 tvg-id="aI8CAI6ZaAK6J4" tvg-chno="15" group-title="瑞士" tvg-logo="https://i.ibb.co/b3HG9wm/Logo-site.png",Sivan TV
 https://sivantv.livebox.co.in/sivantvhls/sivan.m3u8
-#EXTINF:0001 tvg-id="oQkctlzeFCiWNI" tvg-chno="16" group-title="famelack (ch) [ch] [False]" tvg-logo="", SRF info
+#EXTINF:-1 tvg-id="oQkctlzeFCiWNI" tvg-chno="16" group-title="瑞士" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_SRF_info.svg/960px-Logo_SRF_info.svg.png",SRF info
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="OeC5ZVzNRndtBe" tvg-chno="17" group-title="famelack (ch) [ch] [False]" tvg-logo="", TeleTicino
+#EXTINF:-1 tvg-id="OeC5ZVzNRndtBe" tvg-chno="17" group-title="瑞士" tvg-logo="https://i.imgur.com/u6dLKa9.png",TeleTicino
 https://vstream-cdn.ch/hls/teleticino.m3u8
-#EXTINF:0001 tvg-id="zi0G4CpWbSYUlF" tvg-chno="18" group-title="famelack (ch) [ch] [False]" tvg-logo="", WaterBear
+#EXTINF:-1 tvg-id="zi0G4CpWbSYUlF" tvg-chno="18" group-title="瑞士" tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png",WaterBear
 https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
-#EXTINF:0001 tvg-id="g0PpJtocUEkjq0" tvg-chno="19" group-title="famelack (ch) [ch] [False]" tvg-logo="", wedotv Amor
+#EXTINF:-1 tvg-id="g0PpJtocUEkjq0" tvg-chno="19" group-title="瑞士" tvg-logo="https://cdn-01.watch4.com/01/1720621000_wedo-amor_white_logo.png",wedotv Amor
 https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
-#EXTINF:0001 tvg-id="94qqqNSYE94h74" tvg-chno="20" group-title="famelack (ch) [ch] [False]" tvg-logo="", wedotv Big Stories
+#EXTINF:-1 tvg-id="94qqqNSYE94h74" tvg-chno="20" group-title="瑞士" tvg-logo="https://i.imgur.com/6uB2U0y.png",wedotv Big Stories
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
-#EXTINF:0001 tvg-id="ofmwnOLtEC4UGj" tvg-chno="21" group-title="famelack (ch) [ch] [False]" tvg-logo="", wedotv Cars
+#EXTINF:-1 tvg-id="ofmwnOLtEC4UGj" tvg-chno="21" group-title="瑞士" tvg-logo="https://i.imgur.com/tzLxfjw.png",wedotv Cars
 https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8

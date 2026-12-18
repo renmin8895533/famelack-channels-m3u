@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="F2ze7vbKV6XjQT" tvg-chno="1" group-title="famelack (hk) [hk] [False]" tvg-logo="", KIX
+#EXTINF:-1 tvg-id="F2ze7vbKV6XjQT" tvg-chno="1" group-title="香港" tvg-logo="https://i.imgur.com/zWcUAdb.png",KIX
 https://freem3u.xyz/api/live/play.m3u8?vid=9901
-#EXTINF:0001 tvg-id="jzFKU5qfcCYERI" tvg-chno="2" group-title="famelack (hk) [hk] [False]" tvg-logo="", NewsWorld
+#EXTINF:-1 tvg-id="jzFKU5qfcCYERI" tvg-chno="2" group-title="香港" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/e58c409f-711e-4690-98de-e92a88440011-width200-quality90.jpeg",NewsWorld
 https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
-#EXTINF:0001 tvg-id="cq6tthzEoEuekR" tvg-chno="3" group-title="famelack (hk) [hk] [False]" tvg-logo="", Pet Club TV
+#EXTINF:-1 tvg-id="cq6tthzEoEuekR" tvg-chno="3" group-title="香港" tvg-logo="https://i.imgur.com/ykPNNwQ.png",Pet Club TV
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
-#EXTINF:0001 tvg-id="fY95vrYP3HAi8i" tvg-chno="4" group-title="famelack (hk) [hk] [True]" tvg-logo="", RTHK TV 31
+#EXTINF:-1 tvg-id="fY95vrYP3HAi8i" tvg-chno="4" group-title="香港" tvg-logo="https://i.imgur.com/kf818kM.png",RTHK TV 31
 https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8

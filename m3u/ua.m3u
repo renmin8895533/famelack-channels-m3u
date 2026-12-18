@@ -1,69 +1,69 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="POgdAT0qPokYdw" tvg-chno="1" group-title="famelack (ua) [ua] [False]" tvg-logo="", 1+1 International
+#EXTINF:-1 tvg-id="POgdAT0qPokYdw" tvg-chno="1" group-title="乌克兰" tvg-logo="https://i.imgur.com/LOY0rtp.png",1+1 International
 https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
-#EXTINF:0001 tvg-id="t5EqKCIIOMVoUI" tvg-chno="2" group-title="famelack (ua) [ua] [False]" tvg-logo="", 1+1 Marafon
+#EXTINF:-1 tvg-id="t5EqKCIIOMVoUI" tvg-chno="2" group-title="乌克兰" tvg-logo="https://i.imgur.com/smQKa2G.png",1+1 Marafon
 https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
-#EXTINF:0001 tvg-id="0KjFJ4E8kxOOUr" tvg-chno="3" group-title="famelack (ua) [ua] [False]" tvg-logo="", 24 Kanal
+#EXTINF:-1 tvg-id="0KjFJ4E8kxOOUr" tvg-chno="3" group-title="乌克兰" tvg-logo="https://pbs.twimg.com/profile_images/1498285886714298374/EMSJzC-0_400x400.jpg",24 Kanal
 https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8
-#EXTINF:0001 tvg-id="rYwjqhp39J7oO0" tvg-chno="4" group-title="famelack (ua) [ua] [False]" tvg-logo="", 36.6 TV
+#EXTINF:-1 tvg-id="rYwjqhp39J7oO0" tvg-chno="4" group-title="乌克兰" tvg-logo="https://i.imgur.com/sC0K5BZ.png",36.6 TV
 https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
-#EXTINF:0001 tvg-id="H0fTRstAnfWOk3" tvg-chno="5" group-title="famelack (ua) [ua] [False]" tvg-logo="", Avers
+#EXTINF:-1 tvg-id="H0fTRstAnfWOk3" tvg-chno="5" group-title="乌克兰" tvg-logo="https://i.imgur.com/rHHz94D.png",Avers
 https://avers.pp.ua/hls/efir.m3u8
-#EXTINF:0001 tvg-id="P59BnMzF5mNauw" tvg-chno="6" group-title="famelack (ua) [ua] [False]" tvg-logo="", Channel 24
+#EXTINF:-1 tvg-id="P59BnMzF5mNauw" tvg-chno="6" group-title="乌克兰" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/24_Group_Ukraine_04.png/960px-24_Group_Ukraine_04.png",Channel 24
 https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="UqBEpHJjJjEjl2" tvg-chno="7" group-title="famelack (ua) [ua] [False]" tvg-logo="", Cherniveckiy promin
+#EXTINF:-1 tvg-id="UqBEpHJjJjEjl2" tvg-chno="7" group-title="乌克兰" tvg-logo="https://i.imgur.com/O9nQ5po.png",Cherniveckiy promin
 https://langate.tv/promin/live_720/index.m3u8
-#EXTINF:0001 tvg-id="YO7uueGEtYfmAk" tvg-chno="8" group-title="famelack (ua) [ua] [False]" tvg-logo="", Dacha
+#EXTINF:-1 tvg-id="YO7uueGEtYfmAk" tvg-chno="8" group-title="乌克兰" tvg-logo="https://i.imgur.com/xq6p9BZ.png",Dacha
 https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
-#EXTINF:0001 tvg-id="wbuGgvdolOzdBN" tvg-chno="9" group-title="famelack (ua) [ua] [False]" tvg-logo="", DIM
+#EXTINF:-1 tvg-id="wbuGgvdolOzdBN" tvg-chno="9" group-title="乌克兰" tvg-logo="https://i.imgur.com/3cjaXIF.png",DIM
 https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
-#EXTINF:0001 tvg-id="1noDMwg9YAlG9Y" tvg-chno="10" group-title="famelack (ua) [ua] [False]" tvg-logo="", Espreso TV
+#EXTINF:-1 tvg-id="1noDMwg9YAlG9Y" tvg-chno="10" group-title="乌克兰" tvg-logo="https://i.imgur.com/xNatV8K.png",Espreso TV
 https://dash2.antik.sk/live/test_espresso/playlist.m3u8
-#EXTINF:0001 tvg-id="mIGSyXqUZvMvq1" tvg-chno="11" group-title="famelack (ua) [ua] [False]" tvg-logo="", EWTN Ukraine
+#EXTINF:-1 tvg-id="mIGSyXqUZvMvq1" tvg-chno="11" group-title="乌克兰" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png",EWTN Ukraine
 https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
-#EXTINF:0001 tvg-id="0r210a3FA40XwI" tvg-chno="12" group-title="famelack (ua) [ua] [False]" tvg-logo="", FilmUADrama
+#EXTINF:-1 tvg-id="0r210a3FA40XwI" tvg-chno="12" group-title="乌克兰" tvg-logo="https://i.imgur.com/Hnwsh5d.png",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
-#EXTINF:0001 tvg-id="QgJCPkx1daMycI" tvg-chno="13" group-title="famelack (ua) [ua] [False]" tvg-logo="", FREEDOM
+#EXTINF:-1 tvg-id="QgJCPkx1daMycI" tvg-chno="13" group-title="乌克兰" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png",FREEDOM
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
-#EXTINF:0001 tvg-id="QoGBfp2S5Hqmo0" tvg-chno="14" group-title="famelack (ua) [ua] [False]" tvg-logo="", Happy Radio TV
+#EXTINF:-1 tvg-id="QoGBfp2S5Hqmo0" tvg-chno="14" group-title="乌克兰" tvg-logo="https://i.imgur.com/PAw36qJ.png",Happy Radio TV
 https://tv.mediacp.eu:8081/happyradio/index.m3u8
-#EXTINF:0001 tvg-id="e9rrXwLSK5cgba" tvg-chno="15" group-title="famelack (ua) [ua] [False]" tvg-logo="", Inter+
+#EXTINF:-1 tvg-id="e9rrXwLSK5cgba" tvg-chno="15" group-title="乌克兰" tvg-logo="https://i.imgur.com/Y392Hh4.png",Inter+
 https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
-#EXTINF:0001 tvg-id="2ijBxrnqlhILuI" tvg-chno="16" group-title="famelack (ua) [ua] [False]" tvg-logo="", ITV
+#EXTINF:-1 tvg-id="2ijBxrnqlhILuI" tvg-chno="16" group-title="乌克兰" tvg-logo="https://i.imgur.com/NZdT9yJ.png",ITV
 https://cdn10.live-tv.cloud/itvrv/abr-lq/playlist.m3u8
-#EXTINF:0001 tvg-id="WoGHZ2NiobEniJ" tvg-chno="17" group-title="famelack (ua) [ua] [False]" tvg-logo="", Izmail TV
+#EXTINF:-1 tvg-id="WoGHZ2NiobEniJ" tvg-chno="17" group-title="乌克兰" tvg-logo="https://i.imgur.com/CxsUpGz.png",Izmail TV
 https://cdn10.live-tv.cloud/izod/izod-abr-lq/playlist.m3u8
-#EXTINF:0001 tvg-id="mqffvBQ8XNfThQ" tvg-chno="18" group-title="famelack (ua) [ua] [False]" tvg-logo="", K2
+#EXTINF:-1 tvg-id="mqffvBQ8XNfThQ" tvg-chno="18" group-title="乌克兰" tvg-logo="https://i.imgur.com/NMhydr5.png",K2
 https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8
-#EXTINF:0001 tvg-id="RCrPTSQMxm28NU" tvg-chno="19" group-title="famelack (ua) [ua] [False]" tvg-logo="", Kus-Kus
+#EXTINF:-1 tvg-id="RCrPTSQMxm28NU" tvg-chno="19" group-title="乌克兰" tvg-logo="https://i.imgur.com/4a4qX0P.png",Kus-Kus
 https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8
-#EXTINF:0001 tvg-id="VuNeaocCdf0jve" tvg-chno="20" group-title="famelack (ua) [ua] [False]" tvg-logo="", Mega
+#EXTINF:-1 tvg-id="VuNeaocCdf0jve" tvg-chno="20" group-title="乌克兰" tvg-logo="https://i.imgur.com/Hsr0EvO.png",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
-#EXTINF:0001 tvg-id="n4cYNsGP5quUZZ" tvg-chno="21" group-title="famelack (ua) [ua] [False]" tvg-logo="", Muzvar
+#EXTINF:-1 tvg-id="n4cYNsGP5quUZZ" tvg-chno="21" group-title="乌克兰" tvg-logo="https://i.imgur.com/Klu5k9U.png",Muzvar
 https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8
-#EXTINF:0001 tvg-id="llmTLpa7nLu2lO" tvg-chno="22" group-title="famelack (ua) [ua] [False]" tvg-logo="", NASHE Music
+#EXTINF:-1 tvg-id="llmTLpa7nLu2lO" tvg-chno="22" group-title="乌克兰" tvg-logo="https://i.imgur.com/ienkbOc.png",NASHE Music
 https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8
-#EXTINF:0001 tvg-id="yuVSQWMuHA1KqE" tvg-chno="23" group-title="famelack (ua) [ua] [False]" tvg-logo="", NTK TV
+#EXTINF:-1 tvg-id="yuVSQWMuHA1KqE" tvg-chno="23" group-title="乌克兰" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png",NTK TV
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
-#EXTINF:0001 tvg-id="oKqpFMnvfZtb0e" tvg-chno="24" group-title="famelack (ua) [ua] [False]" tvg-logo="", NTN
+#EXTINF:-1 tvg-id="oKqpFMnvfZtb0e" tvg-chno="24" group-title="乌克兰" tvg-logo="https://i.imgur.com/AmyCNJv.png",NTN
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
-#EXTINF:0001 tvg-id="IAHNNM2HDRUGA0" tvg-chno="25" group-title="famelack (ua) [ua] [False]" tvg-logo="", Pixel TV
+#EXTINF:-1 tvg-id="IAHNNM2HDRUGA0" tvg-chno="25" group-title="乌克兰" tvg-logo="https://i.imgur.com/ECro8Ah.png",Pixel TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
-#EXTINF:0001 tvg-id="6s6gtsiN1GEpMO" tvg-chno="26" group-title="famelack (ua) [ua] [False]" tvg-logo="", Rada TV
+#EXTINF:-1 tvg-id="6s6gtsiN1GEpMO" tvg-chno="26" group-title="乌克兰" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png",Rada TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
-#EXTINF:0001 tvg-id="8U4fmHOblgoXqY" tvg-chno="27" group-title="famelack (ua) [ua] [False]" tvg-logo="", RAZ 3 International
+#EXTINF:-1 tvg-id="8U4fmHOblgoXqY" tvg-chno="27" group-title="乌克兰" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Raz_3_%282026%29.png",RAZ 3 International
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
-#EXTINF:0001 tvg-id="Ow650uw0Y3b6my" tvg-chno="28" group-title="famelack (ua) [ua] [False]" tvg-logo="", Rivne 1
+#EXTINF:-1 tvg-id="Ow650uw0Y3b6my" tvg-chno="28" group-title="乌克兰" tvg-logo="https://i.imgur.com/ytz7jYV.png",Rivne 1
 https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
-#EXTINF:0001 tvg-id="AJKlRqqS5ctnyc" tvg-chno="29" group-title="famelack (ua) [ua] [False]" tvg-logo="", Rybalka
+#EXTINF:-1 tvg-id="AJKlRqqS5ctnyc" tvg-chno="29" group-title="乌克兰" tvg-logo="https://i.imgur.com/NafW0xT.png",Rybalka
 https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
-#EXTINF:0001 tvg-id="WUpQwb5AVqMclc" tvg-chno="30" group-title="famelack (ua) [ua] [False]" tvg-logo="", Sfera-TV
+#EXTINF:-1 tvg-id="WUpQwb5AVqMclc" tvg-chno="30" group-title="乌克兰" tvg-logo="https://i.imgur.com/S1h1t0G.png",Sfera-TV
 https://cdn10.live-tv.cloud/sferarv/sferarv-abr/playlist.m3u8
-#EXTINF:0001 tvg-id="4KSXokD7EvbB2N" tvg-chno="31" group-title="famelack (ua) [ua] [True]" tvg-logo="", Simon
+#EXTINF:-1 tvg-id="4KSXokD7EvbB2N" tvg-chno="31" group-title="乌克兰" tvg-logo="https://i.imgur.com/FfYVCJC.png",Simon
 https://hls.simon.ua/live-HD/live/playlist.m3u8
-#EXTINF:0001 tvg-id="JsbNdT4dnazx9Z" tvg-chno="32" group-title="famelack (ua) [ua] [False]" tvg-logo="", Svarozhychy
+#EXTINF:-1 tvg-id="JsbNdT4dnazx9Z" tvg-chno="32" group-title="乌克兰" tvg-logo="https://i.imgur.com/VnAgQA4.png",Svarozhychy
 https://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
-#EXTINF:0001 tvg-id="Pqrkg7U9owFXx2" tvg-chno="33" group-title="famelack (ua) [ua] [False]" tvg-logo="", Telekanal RAI
+#EXTINF:-1 tvg-id="Pqrkg7U9owFXx2" tvg-chno="33" group-title="乌克兰" tvg-logo="https://i.imgur.com/Ouv51WB.png",Telekanal RAI
 https://stream.rai.ua/rai/stream.m3u8
-#EXTINF:0001 tvg-id="TSbUr1OhqLkxuT" tvg-chno="34" group-title="famelack (ua) [ua] [False]" tvg-logo="", TVA
+#EXTINF:-1 tvg-id="TSbUr1OhqLkxuT" tvg-chno="34" group-title="乌克兰" tvg-logo="https://i.imgur.com/PtTQ5lv.png",TVA
 https://hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8

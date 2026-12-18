@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="0y6A0PfJfOwnxT" tvg-chno="1" group-title="famelack (jp) [jp] [False]" tvg-logo="", CGNTV Japan
+#EXTINF:-1 tvg-id="0y6A0PfJfOwnxT" tvg-chno="1" group-title="日本" tvg-logo="https://i.imgur.com/5LNZeVq.png",CGNTV Japan
 https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
-#EXTINF:0001 tvg-id="wXR8eBaeZKqj0W" tvg-chno="2" group-title="famelack (jp) [jp] [False]" tvg-logo="", QVC
+#EXTINF:-1 tvg-id="wXR8eBaeZKqj0W" tvg-chno="2" group-title="日本" tvg-logo="https://i.imgur.com/6TWUVrh.png",QVC
 https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8
-#EXTINF:0001 tvg-id="VFHPY4Y8ToG3zS" tvg-chno="3" group-title="famelack (jp) [jp] [False]" tvg-logo="", Shop Channel
+#EXTINF:-1 tvg-id="VFHPY4Y8ToG3zS" tvg-chno="3" group-title="日本" tvg-logo="https://www.shopch.jp/com/images/common/logo_2021.png",Shop Channel
 https://stream3.shopch.jp/HLS/master.m3u8
-#EXTINF:0001 tvg-id="o94Wa6r2SObZ5m" tvg-chno="4" group-title="famelack (jp) [jp] [False]" tvg-logo="", Weathernews
+#EXTINF:-1 tvg-id="o94Wa6r2SObZ5m" tvg-chno="4" group-title="日本" tvg-logo="https://i.imgur.com/A8uRSTS.png",Weathernews
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8

@@ -1,87 +1,87 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="D8DiLY4WZDbVsD" tvg-chno="1" group-title="famelack (kr) [kr] [False]" tvg-logo="", ABN
+#EXTINF:-1 tvg-id="D8DiLY4WZDbVsD" tvg-chno="1" group-title="韩国" tvg-logo="https://www.abn.co.kr/resources/images/logo.png",ABN
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
-#EXTINF:0001 tvg-id="Tbc3pRPpRtjmFA" tvg-chno="2" group-title="famelack (kr) [kr] [False]" tvg-logo="", Arirang Radio
+#EXTINF:-1 tvg-id="Tbc3pRPpRtjmFA" tvg-chno="2" group-title="韩国" tvg-logo="https://i.imgur.com/dtfiG9k.png",Arirang Radio
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="HeXayd4ifeh0ao" tvg-chno="3" group-title="famelack (kr) [kr] [False]" tvg-logo="", Arirang TV
+#EXTINF:-1 tvg-id="HeXayd4ifeh0ao" tvg-chno="3" group-title="韩国" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang TV
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="MLoSafen2Et7rW" tvg-chno="4" group-title="famelack (kr) [kr] [False]" tvg-logo="", Arirang UN
+#EXTINF:-1 tvg-id="MLoSafen2Et7rW" tvg-chno="4" group-title="韩国" tvg-logo="https://i.imgur.com/Jdy3WNm.png",Arirang UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="dCaOunns8imgD4" tvg-chno="5" group-title="famelack (kr) [kr] [False]" tvg-logo="", BBS TV
+#EXTINF:-1 tvg-id="dCaOunns8imgD4" tvg-chno="5" group-title="韩国" tvg-logo="https://i.imgur.com/01UmXRe.png",BBS TV
 https://bbstv.clouducs.com/bbstv-live/livestream/playlist.m3u8
-#EXTINF:0001 tvg-id="3DWH3Zf0EtNUaG" tvg-chno="6" group-title="famelack (kr) [kr] [False]" tvg-logo="", BTN TV
+#EXTINF:-1 tvg-id="3DWH3Zf0EtNUaG" tvg-chno="6" group-title="韩国" tvg-logo="https://i.imgur.com/sOoS7RQ.png",BTN TV
 https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
-#EXTINF:0001 tvg-id="GACglLCSkdixy6" tvg-chno="7" group-title="famelack (kr) [kr] [False]" tvg-logo="", CBS TV
+#EXTINF:-1 tvg-id="GACglLCSkdixy6" tvg-chno="7" group-title="韩国" tvg-logo="https://i.imgur.com/WHDU8F3.png",CBS TV
 https://cbs-live.cbs.co.kr/cbs-live/_definst_/cbs-live.stream/playlist.m3u8
-#EXTINF:0001 tvg-id="H2CDIH8qBgxAa8" tvg-chno="8" group-title="famelack (kr) [kr] [False]" tvg-logo="", CJ OnStyle
+#EXTINF:-1 tvg-id="H2CDIH8qBgxAa8" tvg-chno="8" group-title="韩国" tvg-logo="https://i.imgur.com/JiSfEBv.png",CJ OnStyle
 https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8
-#EXTINF:0001 tvg-id="nwjpk1GgnvBj65" tvg-chno="9" group-title="famelack (kr) [kr] [False]" tvg-logo="", CJ OnStyle+
+#EXTINF:-1 tvg-id="nwjpk1GgnvBj65" tvg-chno="9" group-title="韩国" tvg-logo="https://i.imgur.com/OYmOL20.png",CJ OnStyle+
 https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8
-#EXTINF:0001 tvg-id="IvsuFrM7fgKeFe" tvg-chno="10" group-title="famelack (kr) [kr] [False]" tvg-logo="", EBS 1TV
+#EXTINF:-1 tvg-id="IvsuFrM7fgKeFe" tvg-chno="10" group-title="韩国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/960px-EBS_1TV_Logo.svg.png",EBS 1TV
 https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8
-#EXTINF:0001 tvg-id="mMfQkG8CWfVeNj" tvg-chno="11" group-title="famelack (kr) [kr] [False]" tvg-logo="", EBS 2TV
+#EXTINF:-1 tvg-id="mMfQkG8CWfVeNj" tvg-chno="11" group-title="韩国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/960px-EBS_2TV_Logo.svg.png",EBS 2TV
 https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8
-#EXTINF:0001 tvg-id="TH2UspcIuapB4I" tvg-chno="12" group-title="famelack (kr) [kr] [False]" tvg-logo="", EBS English
+#EXTINF:-1 tvg-id="TH2UspcIuapB4I" tvg-chno="12" group-title="韩国" tvg-logo="https://i.imgur.com/5wLJzb0.png",EBS English
 https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
-#EXTINF:0001 tvg-id="mkS2euN6WoaBGB" tvg-chno="13" group-title="famelack (kr) [kr] [False]" tvg-logo="", EBS Kids
+#EXTINF:-1 tvg-id="mkS2euN6WoaBGB" tvg-chno="13" group-title="韩国" tvg-logo="https://i.imgur.com/62oo8Bx.png",EBS Kids
 https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
-#EXTINF:0001 tvg-id="kn5TVoJjDEx7yb" tvg-chno="14" group-title="famelack (kr) [kr] [False]" tvg-logo="", EBS Plus 1
+#EXTINF:-1 tvg-id="kn5TVoJjDEx7yb" tvg-chno="14" group-title="韩国" tvg-logo="https://i.imgur.com/aCeuhon.png",EBS Plus 1
 https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
-#EXTINF:0001 tvg-id="ODIhPYL5EPIjtl" tvg-chno="15" group-title="famelack (kr) [kr] [False]" tvg-logo="", EBS Plus 2
+#EXTINF:-1 tvg-id="ODIhPYL5EPIjtl" tvg-chno="15" group-title="韩国" tvg-logo="https://i.imgur.com/pllIMGi.png",EBS Plus 2
 https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
-#EXTINF:0001 tvg-id="iHYNLGETdvi3C5" tvg-chno="16" group-title="famelack (kr) [kr] [False]" tvg-logo="", FGTV
+#EXTINF:-1 tvg-id="iHYNLGETdvi3C5" tvg-chno="16" group-title="韩国" tvg-logo="https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png",FGTV
 https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="BHUk7W2sHiMZn9" tvg-chno="17" group-title="famelack (kr) [kr] [False]" tvg-logo="", Gongyoung Home Shopping
+#EXTINF:-1 tvg-id="BHUk7W2sHiMZn9" tvg-chno="17" group-title="韩国" tvg-logo="https://i.imgur.com/YL3rpd7.png",Gongyoung Home Shopping
 https://etv.publichs.com/live5.stream/playlist.m3u8
-#EXTINF:0001 tvg-id="Ha2TQrOiJuUiVm" tvg-chno="18" group-title="famelack (kr) [kr] [False]" tvg-logo="", GS My Shop
+#EXTINF:-1 tvg-id="Ha2TQrOiJuUiVm" tvg-chno="18" group-title="韩国" tvg-logo="https://i.imgur.com/ETPQwui.png",GS My Shop
 https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
-#EXTINF:0001 tvg-id="tTyhlQIbf96cqF" tvg-chno="19" group-title="famelack (kr) [kr] [False]" tvg-logo="", GS Shop
+#EXTINF:-1 tvg-id="tTyhlQIbf96cqF" tvg-chno="19" group-title="韩国" tvg-logo="https://i.imgur.com/F7QDbEy.png",GS Shop
 https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8
-#EXTINF:0001 tvg-id="cqIhg7ovb7n2hP" tvg-chno="20" group-title="famelack (kr) [kr] [False]" tvg-logo="", Gugak TV
+#EXTINF:-1 tvg-id="cqIhg7ovb7n2hP" tvg-chno="20" group-title="韩国" tvg-logo="https://i.imgur.com/Ey7Htm8.png",Gugak TV
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
-#EXTINF:0001 tvg-id="LeEKq1Wp81fOe3" tvg-chno="21" group-title="famelack (kr) [kr] [False]" tvg-logo="", HLAN-DTV
+#EXTINF:-1 tvg-id="LeEKq1Wp81fOe3" tvg-chno="21" group-title="韩国" tvg-logo="https://i.imgur.com/lthyx2P.png",HLAN-DTV
 https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
-#EXTINF:0001 tvg-id="pnA1ESNuQBhdp0" tvg-chno="22" group-title="famelack (kr) [kr] [False]" tvg-logo="", HLAT-DTV
+#EXTINF:-1 tvg-id="pnA1ESNuQBhdp0" tvg-chno="22" group-title="韩国" tvg-logo="https://i.imgur.com/3VSuYsn.png",HLAT-DTV
 https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
-#EXTINF:0001 tvg-id="GCDtsdmWOrJKEn" tvg-chno="23" group-title="famelack (kr) [kr] [False]" tvg-logo="", HLCQ-DTV
+#EXTINF:-1 tvg-id="GCDtsdmWOrJKEn" tvg-chno="23" group-title="韩国" tvg-logo="https://i.imgur.com/HCbvAiM.png",HLCQ-DTV
 https://ns1.tjmbc.co.kr/live/myStream.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="jOYpv2cv2xRFLe" tvg-chno="24" group-title="famelack (kr) [kr] [False]" tvg-logo="", HLCT-DTV
+#EXTINF:-1 tvg-id="jOYpv2cv2xRFLe" tvg-chno="24" group-title="韩国" tvg-logo="https://i.imgur.com/LlYQR8m.png",HLCT-DTV
 https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
-#EXTINF:0001 tvg-id="pl6NNNGCvJKobd" tvg-chno="25" group-title="famelack (kr) [kr] [False]" tvg-logo="", HLDH-DTV
+#EXTINF:-1 tvg-id="pl6NNNGCvJKobd" tvg-chno="25" group-title="韩国" tvg-logo="https://i.imgur.com/Srsw4Mi.png",HLDH-DTV
 https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8
-#EXTINF:0001 tvg-id="hI9SMCGhwuM1Tn" tvg-chno="26" group-title="famelack (kr) [kr] [False]" tvg-logo="", HLDP-DTV
+#EXTINF:-1 tvg-id="hI9SMCGhwuM1Tn" tvg-chno="26" group-title="韩国" tvg-logo="https://i.imgur.com/BBCoqIf.png",HLDP-DTV
 https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
-#EXTINF:0001 tvg-id="klJTuuuc9Rkoag" tvg-chno="27" group-title="famelack (kr) [kr] [False]" tvg-logo="", HLKJ-DTV
+#EXTINF:-1 tvg-id="klJTuuuc9Rkoag" tvg-chno="27" group-title="韩国" tvg-logo="https://i.imgur.com/iAz0Psw.png",HLKJ-DTV
 https://media.jibs.co.kr/stream/1/play.m3u8
-#EXTINF:0001 tvg-id="vUHuDdpPOMwJOv" tvg-chno="28" group-title="famelack (kr) [kr] [False]" tvg-logo="", Home & Shopping
+#EXTINF:-1 tvg-id="vUHuDdpPOMwJOv" tvg-chno="28" group-title="韩国" tvg-logo="https://i.imgur.com/IcexRXG.png",Home & Shopping
 https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8
-#EXTINF:0001 tvg-id="JdXXEWHEkhS0rD" tvg-chno="29" group-title="famelack (kr) [kr] [False]" tvg-logo="", Hyundai Home Shopping
+#EXTINF:-1 tvg-id="JdXXEWHEkhS0rD" tvg-chno="29" group-title="韩国" tvg-logo="https://i.imgur.com/NJpECmq.png",Hyundai Home Shopping
 https://livejj.hyundaihmall.com:8443/live/ngrp:hmall.stream_pc/playlist.m3u8
-#EXTINF:0001 tvg-id="UShqKN6AAa2tbY" tvg-chno="30" group-title="famelack (kr) [kr] [False]" tvg-logo="", Hyundai Home Shopping + Shop
+#EXTINF:-1 tvg-id="UShqKN6AAa2tbY" tvg-chno="30" group-title="韩国" tvg-logo="https://i.imgur.com/DoNOuZE.png",Hyundai Home Shopping + Shop
 https://dtvstreaming.hyundaihmall.com/newcjp3/_definst_/newcjpstream.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="lvIrwQpUaM4Bib" tvg-chno="31" group-title="famelack (kr) [kr] [False]" tvg-logo="", KTV
+#EXTINF:-1 tvg-id="lvIrwQpUaM4Bib" tvg-chno="31" group-title="韩国" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png",KTV
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
-#EXTINF:0001 tvg-id="xgn0FUKlpDXRRt" tvg-chno="32" group-title="famelack (kr) [kr] [False]" tvg-logo="", Lotte Home Shopping
+#EXTINF:-1 tvg-id="xgn0FUKlpDXRRt" tvg-chno="32" group-title="韩国" tvg-logo="https://i.imgur.com/dJeNehc.png",Lotte Home Shopping
 https://pchlslivesw.lotteimall.com/live/livestream/lotteimalllive_mp4.m3u8
-#EXTINF:0001 tvg-id="6c1onCC872cpGK" tvg-chno="33" group-title="famelack (kr) [kr] [False]" tvg-logo="", Lotte OneTV
+#EXTINF:-1 tvg-id="6c1onCC872cpGK" tvg-chno="33" group-title="韩国" tvg-logo="https://i.imgur.com/bXe7tYE.png",Lotte OneTV
 https://onetvhlslive.lotteimall.com/lotteonetvlive/lotteonetvlive.mp4.m3u8
-#EXTINF:0001 tvg-id="miOqdRnG0LrRce" tvg-chno="34" group-title="famelack (kr) [kr] [False]" tvg-logo="", NBS
+#EXTINF:-1 tvg-id="miOqdRnG0LrRce" tvg-chno="34" group-title="韩国" tvg-logo="https://i.imgur.com/pOSroOE.png",NBS
 https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
-#EXTINF:0001 tvg-id="oNnWdV2miCH9OF" tvg-chno="35" group-title="famelack (kr) [kr] [False]" tvg-logo="", NS Home Shopping
+#EXTINF:-1 tvg-id="oNnWdV2miCH9OF" tvg-chno="35" group-title="韩国" tvg-logo="https://i.imgur.com/Q9xsDQo.png",NS Home Shopping
 https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
-#EXTINF:0001 tvg-id="GPfN3XUpvverSy" tvg-chno="36" group-title="famelack (kr) [kr] [False]" tvg-logo="", NS Shop+
+#EXTINF:-1 tvg-id="GPfN3XUpvverSy" tvg-chno="36" group-title="韩国" tvg-logo="https://i.imgur.com/7KmXNci.png",NS Shop+
 https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
-#EXTINF:0001 tvg-id="n4MkAIlXwdSE8X" tvg-chno="37" group-title="famelack (kr) [kr] [False]" tvg-logo="", OUN
+#EXTINF:-1 tvg-id="n4MkAIlXwdSE8X" tvg-chno="37" group-title="韩国" tvg-logo="https://i.imgur.com/7s6JtcU.png",OUN
 https://live.knou.ac.kr/knou1/live1/playlist.m3u8
-#EXTINF:0001 tvg-id="2JjtogNFSDfTsC" tvg-chno="38" group-title="famelack (kr) [kr] [False]" tvg-logo="", RUTC TV
+#EXTINF:-1 tvg-id="2JjtogNFSDfTsC" tvg-chno="38" group-title="韩国" tvg-logo="https://i.ibb.co/yPDhKBp/rutc-logo.jpg",RUTC TV
 https://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playlist.m3u8
-#EXTINF:0001 tvg-id="fnE13NFNokanvE" tvg-chno="39" group-title="famelack (kr) [kr] [False]" tvg-logo="", Shinsegae TV Shopping
+#EXTINF:-1 tvg-id="fnE13NFNokanvE" tvg-chno="39" group-title="韩国" tvg-logo="https://i.imgur.com/Hq3yjqA.png",Shinsegae TV Shopping
 https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
-#EXTINF:0001 tvg-id="hiABpRG1XhgOmb" tvg-chno="40" group-title="famelack (kr) [kr] [False]" tvg-logo="", Shopping NT
+#EXTINF:-1 tvg-id="hiABpRG1XhgOmb" tvg-chno="40" group-title="韩国" tvg-logo="https://i.imgur.com/BgbJp5X.png",Shopping NT
 https://live.shoppingntmall.com/live/10011.m3u8
-#EXTINF:0001 tvg-id="WiOl654PXu3URa" tvg-chno="41" group-title="famelack (kr) [kr] [False]" tvg-logo="", TBS TV
+#EXTINF:-1 tvg-id="WiOl654PXu3URa" tvg-chno="41" group-title="韩国" tvg-logo="https://i.imgur.com/iOnWS6V.png",TBS TV
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="4If9DGlBIwVH9j" tvg-chno="42" group-title="famelack (kr) [kr] [False]" tvg-logo="", W Shopping
+#EXTINF:-1 tvg-id="4If9DGlBIwVH9j" tvg-chno="42" group-title="韩国" tvg-logo="https://i.imgur.com/hfXjVJd.png",W Shopping
 https://liveout.catenoid.net/live-05-wshopping/wshopping_1500k/playlist.m3u8
-#EXTINF:0001 tvg-id="gkz928M2lNDzik" tvg-chno="43" group-title="famelack (kr) [kr] [False]" tvg-logo="", WBC TV
+#EXTINF:-1 tvg-id="gkz928M2lNDzik" tvg-chno="43" group-title="韩国" tvg-logo="https://i.imgur.com/IkFev3L.png",WBC TV
 https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8

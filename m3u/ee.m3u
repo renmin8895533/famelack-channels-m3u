@@ -1,35 +1,35 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="EFmTACsbdn5aM0" tvg-chno="1" group-title="famelack (ee) [ee] [False]" tvg-logo="", Best of Dance TV
+#EXTINF:-1 tvg-id="EFmTACsbdn5aM0" tvg-chno="1" group-title="爱沙尼亚" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dt-logo-ARVwXaV7R0NW1kmXYBxN0OA78sD706.png",Best of Dance TV
 https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
-#EXTINF:0001 tvg-id="lwaCdwVDn5DIof" tvg-chno="2" group-title="famelack (ee) [ee] [False]" tvg-logo="", DanceTV Algorhythm
+#EXTINF:-1 tvg-id="lwaCdwVDn5DIof" tvg-chno="2" group-title="爱沙尼亚" tvg-logo="",DanceTV Algorhythm
 https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
-#EXTINF:0001 tvg-id="iJEOwv6A3pLbpA" tvg-chno="3" group-title="famelack (ee) [ee] [False]" tvg-logo="", DanceTV Deep House District
+#EXTINF:-1 tvg-id="iJEOwv6A3pLbpA" tvg-chno="3" group-title="爱沙尼亚" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dhd-logo-GjMR8ITxgPd9PDBLDf0I87dajJTZnb.png",DanceTV Deep House District
 https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
-#EXTINF:0001 tvg-id="Q5enIVFByh6WlU" tvg-chno="4" group-title="famelack (ee) [ee] [False]" tvg-logo="", DanceTV House Floor
+#EXTINF:-1 tvg-id="Q5enIVFByh6WlU" tvg-chno="4" group-title="爱沙尼亚" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hf-logo-uDcW7mhXn7bEtZ18czXFyZDlhj8ayX.png",DanceTV House Floor
 https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
-#EXTINF:0001 tvg-id="5Hkd3G2uCyMEyH" tvg-chno="5" group-title="famelack (ee) [ee] [False]" tvg-logo="", DanceTV Techno Warehouse
+#EXTINF:-1 tvg-id="5Hkd3G2uCyMEyH" tvg-chno="5" group-title="爱沙尼亚" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png",DanceTV Techno Warehouse
 https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
-#EXTINF:0001 tvg-id="FYDzTh0N4duFas" tvg-chno="6" group-title="famelack (ee) [ee] [False]" tvg-logo="", ETV
+#EXTINF:-1 tvg-id="FYDzTh0N4duFas" tvg-chno="6" group-title="爱沙尼亚" tvg-logo="https://i.imgur.com/5URjPgG.png",ETV
 https://sb.err.ee/live/etv.m3u8
-#EXTINF:0001 tvg-id="w1TyAWzZva88k1" tvg-chno="7" group-title="famelack (ee) [ee] [False]" tvg-logo="", ETV 2
+#EXTINF:-1 tvg-id="w1TyAWzZva88k1" tvg-chno="7" group-title="爱沙尼亚" tvg-logo="https://i.imgur.com/fUjGHDa.png",ETV 2
 https://sb.err.ee/live/etv2.m3u8
-#EXTINF:0001 tvg-id="g3tSCZ3A6RSOUd" tvg-chno="8" group-title="famelack (ee) [ee] [False]" tvg-logo="", ETV+
+#EXTINF:-1 tvg-id="g3tSCZ3A6RSOUd" tvg-chno="8" group-title="爱沙尼亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/ETV%2B_logo.png",ETV+
 https://sb.err.ee/live/etvpluss.m3u8
-#EXTINF:0001 tvg-id="SY6JGWv0oWKy6h" tvg-chno="9" group-title="famelack (ee) [ee] [False]" tvg-logo="", Life TV
+#EXTINF:-1 tvg-id="SY6JGWv0oWKy6h" tvg-chno="9" group-title="爱沙尼亚" tvg-logo="https://i.imgur.com/JhrTB82.png",Life TV
 https://lifetv.bitflip.ee/live/stream1.m3u8
-#EXTINF:0001 tvg-id="FP0DHXJTw0LYfi" tvg-chno="10" group-title="famelack (ee) [ee] [False]" tvg-logo="", Riigikogu
+#EXTINF:-1 tvg-id="FP0DHXJTw0LYfi" tvg-chno="10" group-title="爱沙尼亚" tvg-logo="https://i.imgur.com/dJRGDt2.png",Riigikogu
 https://router.euddn.net/862366dd346d6b6392d5231546f3d179/smil:rk_live_1.smil/playlist.m3u8?c=8005
-#EXTINF:0001 tvg-id="ET5aXCpL16C7nE" tvg-chno="11" group-title="famelack (ee) [ee] [False]" tvg-logo="", Taevas TV7
+#EXTINF:-1 tvg-id="ET5aXCpL16C7nE" tvg-chno="11" group-title="爱沙尼亚" tvg-logo="https://i.imgur.com/N2gSCGT.png",Taevas TV7
 https://vod.tv7.fi/tv7-ee/smil:tv7-ee.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="Ot5DGUpK0o651n" tvg-chno="12" group-title="famelack (ee) [ee] [False]" tvg-logo="", Vantage Base
+#EXTINF:-1 tvg-id="Ot5DGUpK0o651n" tvg-chno="12" group-title="爱沙尼亚" tvg-logo="https://vantagetv.eu/vantage_base.png",Vantage Base
 https://hls.lulzy.eu/vbase_1080/index.m3u8
-#EXTINF:0001 tvg-id="FLdrwmDYv8jdv2" tvg-chno="13" group-title="famelack (ee) [ee] [True]" tvg-logo="", Vantage Classic
+#EXTINF:-1 tvg-id="FLdrwmDYv8jdv2" tvg-chno="13" group-title="爱沙尼亚" tvg-logo="https://vantagetv.ee/vantage_classic.png",Vantage Classic
 https://hls.lulzy.eu/vclassic_1080/index.m3u8
-#EXTINF:0001 tvg-id="r2gF8oZvggcaZG" tvg-chno="14" group-title="famelack (ee) [ee] [True]" tvg-logo="", Vantage Dance
+#EXTINF:-1 tvg-id="r2gF8oZvggcaZG" tvg-chno="14" group-title="爱沙尼亚" tvg-logo="https://vantagetv.ee/vantage_dance.png",Vantage Dance
 https://hls.lulzy.eu/vdance_1080/index.m3u8
-#EXTINF:0001 tvg-id="i3qkHtWdmsIqE8" tvg-chno="15" group-title="famelack (ee) [ee] [True]" tvg-logo="", Vantage Music
+#EXTINF:-1 tvg-id="i3qkHtWdmsIqE8" tvg-chno="15" group-title="爱沙尼亚" tvg-logo="https://vantagetv.ee/vantage_music.png",Vantage Music
 https://hls.lulzy.eu/vmusic_1080/index.m3u8
-#EXTINF:0001 tvg-id="ayJ81MgKRadKk0" tvg-chno="16" group-title="famelack (ee) [ee] [True]" tvg-logo="", Vantage Rock
+#EXTINF:-1 tvg-id="ayJ81MgKRadKk0" tvg-chno="16" group-title="爱沙尼亚" tvg-logo="https://vantagetv.ee/vantage_rock.png",Vantage Rock
 https://hls.lulzy.eu/vrock_1080/index.m3u8
-#EXTINF:0001 tvg-id="kxkQjQ2Y3If75q" tvg-chno="17" group-title="famelack (ee) [ee] [False]" tvg-logo="", Vantage Xmas
+#EXTINF:-1 tvg-id="kxkQjQ2Y3If75q" tvg-chno="17" group-title="爱沙尼亚" tvg-logo="https://vantagetv.eu/vantage_christmas.png",Vantage Xmas
 https://hls.lulzy.eu/vxmas_1080/index.m3u8

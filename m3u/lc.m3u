@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="JYgSlfQhruwWoQ" tvg-chno="1" group-title="famelack (lc) [lc] [False]" tvg-logo="", Caribbean Hot 7 TV
+#EXTINF:-1 tvg-id="JYgSlfQhruwWoQ" tvg-chno="1" group-title="圣卢西亚" tvg-logo="https://i.ibb.co/sjTS4xD/logo116x90-2.png",Caribbean Hot 7 TV
 https://vids1.intacs.com/caribbeanhot7tv/ch7-1.stream/playlist.m3u8
-#EXTINF:0001 tvg-id="aLEAERSg4guN5c" tvg-chno="2" group-title="famelack (lc) [lc] [False]" tvg-logo="", DBS TV
+#EXTINF:-1 tvg-id="aLEAERSg4guN5c" tvg-chno="2" group-title="圣卢西亚" tvg-logo="https://i.ibb.co/JW1n9Fs/Screenshot-20230804-135924.jpg",DBS TV
 https://stream.dbstvstlucia.com/hls/dbstv_main.m3u8

@@ -1,105 +1,105 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="lxtnwZjaAVKkTo" tvg-chno="1" group-title="famelack (au) [au] [False]" tvg-logo="", 10 Bold Adelaide
+#EXTINF:-1 tvg-id="lxtnwZjaAVKkTo" tvg-chno="1" group-title="澳大利亚" tvg-logo="",10 Bold Adelaide
 https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
-#EXTINF:0001 tvg-id="v83xg8X6mcPJfC" tvg-chno="2" group-title="famelack (au) [au] [False]" tvg-logo="", ABC Entertains
+#EXTINF:-1 tvg-id="v83xg8X6mcPJfC" tvg-chno="2" group-title="澳大利亚" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png",ABC Entertains
 https://c.mjh.nz/abc-me.m3u8
-#EXTINF:0001 tvg-id="pBX0n0NNoCv2oI" tvg-chno="3" group-title="famelack (au) [au] [False]" tvg-logo="", ABC Kids
+#EXTINF:-1 tvg-id="pBX0n0NNoCv2oI" tvg-chno="3" group-title="澳大利亚" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512",ABC Kids
 https://c.mjh.nz/abc-kids.m3u8
-#EXTINF:0001 tvg-id="l3j5k47cRFPEax" tvg-chno="4" group-title="famelack (au) [au] [False]" tvg-logo="", ABC News
+#EXTINF:-1 tvg-id="l3j5k47cRFPEax" tvg-chno="4" group-title="澳大利亚" tvg-logo="https://i.imgur.com/BrW7gk8.png",ABC News
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
-#EXTINF:0001 tvg-id="WBm7Wbgb7nVEXC" tvg-chno="5" group-title="famelack (au) [au] [False]" tvg-logo="", ABC TV ACT
+#EXTINF:-1 tvg-id="WBm7Wbgb7nVEXC" tvg-chno="5" group-title="澳大利亚" tvg-logo="",ABC TV ACT
 https://c.mjh.nz/abc-act.m3u8
-#EXTINF:0001 tvg-id="K7t5KAgzTmvSXO" tvg-chno="6" group-title="famelack (au) [au] [False]" tvg-logo="", ABC TV NSW
+#EXTINF:-1 tvg-id="K7t5KAgzTmvSXO" tvg-chno="6" group-title="澳大利亚" tvg-logo="",ABC TV NSW
 https://c.mjh.nz/abc-nsw.m3u8
-#EXTINF:0001 tvg-id="mhMN2IJeEcMKv2" tvg-chno="7" group-title="famelack (au) [au] [False]" tvg-logo="", ABC TV NT
+#EXTINF:-1 tvg-id="mhMN2IJeEcMKv2" tvg-chno="7" group-title="澳大利亚" tvg-logo="",ABC TV NT
 https://c.mjh.nz/abc-nt.m3u8
-#EXTINF:0001 tvg-id="6MLr69PO7oA2rq" tvg-chno="8" group-title="famelack (au) [au] [False]" tvg-logo="", ABC TV Plus
+#EXTINF:-1 tvg-id="6MLr69PO7oA2rq" tvg-chno="8" group-title="澳大利亚" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/0f/ABC_TV_Plus_logo_2021.svg/500px-ABC_TV_Plus_logo_2021.svg.png",ABC TV Plus
 https://c.mjh.nz/abc-tv-plus.m3u8
-#EXTINF:0001 tvg-id="YDu2SpXF3v66cR" tvg-chno="9" group-title="famelack (au) [au] [False]" tvg-logo="", ABC TV QLD
+#EXTINF:-1 tvg-id="YDu2SpXF3v66cR" tvg-chno="9" group-title="澳大利亚" tvg-logo="",ABC TV QLD
 https://c.mjh.nz/abc-qld.m3u8
-#EXTINF:0001 tvg-id="mygZvOgaVHqyyH" tvg-chno="10" group-title="famelack (au) [au] [False]" tvg-logo="", ABC TV SA
+#EXTINF:-1 tvg-id="mygZvOgaVHqyyH" tvg-chno="10" group-title="澳大利亚" tvg-logo="",ABC TV SA
 https://c.mjh.nz/abc-sa.m3u8
-#EXTINF:0001 tvg-id="HzCmJpSl3c0Hhr" tvg-chno="11" group-title="famelack (au) [au] [False]" tvg-logo="", ABC TV TAS
+#EXTINF:-1 tvg-id="HzCmJpSl3c0Hhr" tvg-chno="11" group-title="澳大利亚" tvg-logo="",ABC TV TAS
 https://c.mjh.nz/abc-tas.m3u8
-#EXTINF:0001 tvg-id="SqxB6f0wfQnRdL" tvg-chno="12" group-title="famelack (au) [au] [False]" tvg-logo="", ABC TV VIC
+#EXTINF:-1 tvg-id="SqxB6f0wfQnRdL" tvg-chno="12" group-title="澳大利亚" tvg-logo="",ABC TV VIC
 https://c.mjh.nz/abc-vic.m3u8
-#EXTINF:0001 tvg-id="3iCakUjSw7kdSc" tvg-chno="13" group-title="famelack (au) [au] [False]" tvg-logo="", ABC TV WA
+#EXTINF:-1 tvg-id="3iCakUjSw7kdSc" tvg-chno="13" group-title="澳大利亚" tvg-logo="",ABC TV WA
 https://c.mjh.nz/abc-wa.m3u8
-#EXTINF:0001 tvg-id="1kGzlc1JUirLRX" tvg-chno="14" group-title="famelack (au) [au] [False]" tvg-logo="", Action Hollywood Movies
+#EXTINF:-1 tvg-id="1kGzlc1JUirLRX" tvg-chno="14" group-title="澳大利亚" tvg-logo="",Action Hollywood Movies
 https://amg01076-lightningintern-actionhollywood-samsungau-rs69y.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8
-#EXTINF:0001 tvg-id="7UCxQXCWlbGvPF" tvg-chno="15" group-title="famelack (au) [au] [False]" tvg-logo="", Angel TV Australia
+#EXTINF:-1 tvg-id="7UCxQXCWlbGvPF" tvg-chno="15" group-title="澳大利亚" tvg-logo="",Angel TV Australia
 https://janya-digimix.akamaized.net/vglive-sk-310787/australia/ngrp:angelaustralia_all/playlist.m3u8
-#EXTINF:0001 tvg-id="aODKbBqnVbvVaT" tvg-chno="16" group-title="famelack (au) [au] [False]" tvg-logo="", Breaking News by LeadStory
+#EXTINF:-1 tvg-id="aODKbBqnVbvVaT" tvg-chno="16" group-title="澳大利亚" tvg-logo="",Breaking News by LeadStory
 https://amg02703-leadstory-leadstory-samsungau-rr75f.amagi.tv/playlist/amg02703-leadstory-leadstory-samsungau/playlist.m3u8
-#EXTINF:0001 tvg-id="GQz6svOBo4mRax" tvg-chno="17" group-title="famelack (au) [au] [False]" tvg-logo="", C31 Melbourne
+#EXTINF:-1 tvg-id="GQz6svOBo4mRax" tvg-chno="17" group-title="澳大利亚" tvg-logo="https://i.imgur.com/Ge1EutY.png",C31 Melbourne
 https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8
-#EXTINF:0001 tvg-id="1U3UtAxYHSHl5p" tvg-chno="18" group-title="famelack (au) [au] [False]" tvg-logo="", Channel 44
+#EXTINF:-1 tvg-id="1U3UtAxYHSHl5p" tvg-chno="18" group-title="澳大利亚" tvg-logo="https://i.imgur.com/P2wUGh9.png",Channel 44
 https://d1k6kax80wecy5.cloudfront.net/WFqZJc/index.m3u8
-#EXTINF:0001 tvg-id="FGk4W1SOac0zWS" tvg-chno="19" group-title="famelack (au) [au] [False]" tvg-logo="", Come Dine With Me
+#EXTINF:-1 tvg-id="FGk4W1SOac0zWS" tvg-chno="19" group-title="澳大利亚" tvg-logo="",Come Dine With Me
 https://amg00654-itv-amg00654c2-samsung-au-925.playouts.now.amagi.tv/itv-cdwmug/playlist.m3u8
-#EXTINF:0001 tvg-id="w3NemZbA0KFeXD" tvg-chno="20" group-title="famelack (au) [au] [False]" tvg-logo="", DG:Radio
+#EXTINF:-1 tvg-id="w3NemZbA0KFeXD" tvg-chno="20" group-title="澳大利亚" tvg-logo="https://cdn.dg.church/media/objects/tile-dgradio.jpg",DG:Radio
 https://mdn.dg.church/683c0cb036885-1/index.m3u8
-#EXTINF:0001 tvg-id="hWxoES9DIdBqq5" tvg-chno="21" group-title="famelack (au) [au] [False]" tvg-logo="", DG:TV
+#EXTINF:-1 tvg-id="hWxoES9DIdBqq5" tvg-chno="21" group-title="澳大利亚" tvg-logo="https://dg.church/tile-dgtv.jpg",DG:TV
 https://mdn.dg.church/673ac57a073a4-1/index.m3u8
-#EXTINF:0001 tvg-id="SDpOmaM8ReQVej" tvg-chno="22" group-title="famelack (au) [au] [False]" tvg-logo="", Escape to the Country
+#EXTINF:-1 tvg-id="SDpOmaM8ReQVej" tvg-chno="22" group-title="澳大利亚" tvg-logo="",Escape to the Country
 https://amg00145-amg00145c11-samsung-au-6579.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="t5msHgNGG9QAPb" tvg-chno="23" group-title="famelack (au) [au] [False]" tvg-logo="", Fox Sports News
+#EXTINF:-1 tvg-id="t5msHgNGG9QAPb" tvg-chno="23" group-title="澳大利亚" tvg-logo="",Fox Sports News
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-#EXTINF:0001 tvg-id="XB4BFMqnkxzcGs" tvg-chno="24" group-title="famelack (au) [au] [False]" tvg-logo="", Hardcore Pawn
+#EXTINF:-1 tvg-id="XB4BFMqnkxzcGs" tvg-chno="24" group-title="澳大利亚" tvg-logo="",Hardcore Pawn
 https://amg00627-banijay-amg00627c8-samsung-au-1827.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="seVHct3Uumavw6" tvg-chno="25" group-title="famelack (au) [au] [False]" tvg-logo="", Highway Thru Hell
+#EXTINF:-1 tvg-id="seVHct3Uumavw6" tvg-chno="25" group-title="澳大利亚" tvg-logo="",Highway Thru Hell
 https://amg00627-amg00627c15-samsung-au-2899.playouts.now.amagi.tv/playlist/amg00627-banijayfast-highwaythruhell-samsungau/playlist.m3u8
-#EXTINF:0001 tvg-id="KwAEmvETZkGGal" tvg-chno="26" group-title="famelack (au) [au] [False]" tvg-logo="", History and Warfare Now
+#EXTINF:-1 tvg-id="KwAEmvETZkGGal" tvg-chno="26" group-title="澳大利亚" tvg-logo="",History and Warfare Now
 https://d28gzbv9fhdm3h.cloudfront.net/playlist/amg00376-magellantv-historyandwarfarenowaunzin-samsungau/playlist.m3u8
-#EXTINF:0001 tvg-id="gWnKCn3WHDsejW" tvg-chno="27" group-title="famelack (au) [au] [False]" tvg-logo="", JonmoBhumi TV
+#EXTINF:-1 tvg-id="gWnKCn3WHDsejW" tvg-chno="27" group-title="澳大利亚" tvg-logo="https://i.imgur.com/2snahLk.png",JonmoBhumi TV
 https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8
-#EXTINF:0001 tvg-id="pmtAxTGBGTpwKV" tvg-chno="28" group-title="famelack (au) [au] [False]" tvg-logo="", Leaderboard Sports News
+#EXTINF:-1 tvg-id="pmtAxTGBGTpwKV" tvg-chno="28" group-title="澳大利亚" tvg-logo="",Leaderboard Sports News
 https://amg02703-amg02703c20-samsung-au-9093.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="UQ8fe85DKBxrDA" tvg-chno="29" group-title="famelack (au) [au] [False]" tvg-logo="", Mediaset Italia Australia
+#EXTINF:-1 tvg-id="UQ8fe85DKBxrDA" tvg-chno="29" group-title="澳大利亚" tvg-logo="",Mediaset Italia Australia
 https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
-#EXTINF:0001 tvg-id="Pni7NN9iGNo5rZ" tvg-chno="30" group-title="famelack (au) [au] [False]" tvg-logo="", Mission Asia
+#EXTINF:-1 tvg-id="Pni7NN9iGNo5rZ" tvg-chno="30" group-title="澳大利亚" tvg-logo="https://i.imgur.com/B5mKwF6.png",Mission Asia
 https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8
-#EXTINF:0001 tvg-id="WkdO8GadOSLajT" tvg-chno="31" group-title="famelack (au) [au] [False]" tvg-logo="", MovieSphere AU
+#EXTINF:-1 tvg-id="WkdO8GadOSLajT" tvg-chno="31" group-title="澳大利亚" tvg-logo="",MovieSphere AU
 https://amg00353-amg00353c32-samsung-nz-3588.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="uN8s1HXt717tW1" tvg-chno="32" group-title="famelack (au) [au] [False]" tvg-logo="", MTRSPT 1
+#EXTINF:-1 tvg-id="uN8s1HXt717tW1" tvg-chno="32" group-title="澳大利亚" tvg-logo="",MTRSPT 1
 https://amg02873-kravemedia-mtrspt1-samsungau-2anp4.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-samsungau/playlist.m3u8
-#EXTINF:0001 tvg-id="tmL08cxsScFKuK" tvg-chno="33" group-title="famelack (au) [au] [False]" tvg-logo="", NatureTime AU
+#EXTINF:-1 tvg-id="tmL08cxsScFKuK" tvg-chno="33" group-title="澳大利亚" tvg-logo="",NatureTime AU
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
-#EXTINF:0001 tvg-id="JHI3rKfCgi71TJ" tvg-chno="34" group-title="famelack (au) [au] [False]" tvg-logo="", News24
+#EXTINF:-1 tvg-id="JHI3rKfCgi71TJ" tvg-chno="34" group-title="澳大利亚" tvg-logo="https://cf-images.ap-southeast-2.prod.boltdns.net/v1/static/5647924203001/8e3eba6d-3ed7-4687-8793-ce06bebb0f37/4f567b79-c56c-426c-91c3-0b277e41879e/1920x1080/match/image.jpg",News24
 https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
-#EXTINF:0001 tvg-id="KOv9UnCj3DwL9J" tvg-chno="35" group-title="famelack (au) [au] [False]" tvg-logo="", News24 Weather
+#EXTINF:-1 tvg-id="KOv9UnCj3DwL9J" tvg-chno="35" group-title="澳大利亚" tvg-logo="https://i.imgur.com/HkBec1e.png",News24 Weather
 https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8
-#EXTINF:0001 tvg-id="bBB6H09NGRVkHi" tvg-chno="36" group-title="famelack (au) [au] [False]" tvg-logo="", News24 World
+#EXTINF:-1 tvg-id="bBB6H09NGRVkHi" tvg-chno="36" group-title="澳大利亚" tvg-logo="https://i.imgur.com/mzc1nJS.png",News24 World
 https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8
-#EXTINF:0001 tvg-id="SyFiJ11h4Olpco" tvg-chno="37" group-title="famelack (au) [au] [True]" tvg-logo="", Nick Jr Club
+#EXTINF:-1 tvg-id="SyFiJ11h4Olpco" tvg-chno="37" group-title="澳大利亚" tvg-logo="https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",Nick Jr Club
 https://i.mjh.nz/.r/10-nick-jr.m3u8
-#EXTINF:0001 tvg-id="704pRLMY62Vl2d" tvg-chno="38" group-title="famelack (au) [au] [True]" tvg-logo="", NickToons
+#EXTINF:-1 tvg-id="704pRLMY62Vl2d" tvg-chno="38" group-title="澳大利亚" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png",NickToons
 https://i.mjh.nz/.r/10-nicktoons.m3u8
-#EXTINF:0001 tvg-id="Py1aaP2aWkSDdU" tvg-chno="39" group-title="famelack (au) [au] [True]" tvg-logo="", NickToons 90s
+#EXTINF:-1 tvg-id="Py1aaP2aWkSDdU" tvg-chno="39" group-title="澳大利亚" tvg-logo="https://images.pluto.tv/channels/64805525536e0c0008a19ca8/colorLogoPNG.png",NickToons 90s
 https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
-#EXTINF:0001 tvg-id="siYSLI1pawS79B" tvg-chno="40" group-title="famelack (au) [au] [False]" tvg-logo="", PBS History
+#EXTINF:-1 tvg-id="siYSLI1pawS79B" tvg-chno="40" group-title="澳大利亚" tvg-logo="",PBS History
 https://amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv/playlist/amg02333-pbsdistributionfast-pbshistory-samsungau/playlist.m3u8
-#EXTINF:0001 tvg-id="aEA9HCmAFla92u" tvg-chno="41" group-title="famelack (au) [au] [False]" tvg-logo="", PBS Science
+#EXTINF:-1 tvg-id="aEA9HCmAFla92u" tvg-chno="41" group-title="澳大利亚" tvg-logo="",PBS Science
 https://amg02333-pbs-amg02333c13-samsung-au-6858.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="x7UrDCBQovwcLc" tvg-chno="42" group-title="famelack (au) [au] [False]" tvg-logo="", Project Runway
+#EXTINF:-1 tvg-id="x7UrDCBQovwcLc" tvg-chno="42" group-title="澳大利亚" tvg-logo="",Project Runway
 https://amg02189-amg02189c1-samsung-au-5798.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="RaAuUrd4DsoNBL" tvg-chno="43" group-title="famelack (au) [au] [False]" tvg-logo="", Pulse
+#EXTINF:-1 tvg-id="RaAuUrd4DsoNBL" tvg-chno="43" group-title="澳大利亚" tvg-logo="",Pulse
 https://amg01076-lightningintern-pulse-samsungau-4a45e.amagi.tv/playlist/amg01076-lightningintern-pulse-samsungau/playlist.m3u8
-#EXTINF:0001 tvg-id="fvNkowRq1Ju3bY" tvg-chno="44" group-title="famelack (au) [au] [False]" tvg-logo="", Rai Italia Australia
+#EXTINF:-1 tvg-id="fvNkowRq1Ju3bY" tvg-chno="44" group-title="澳大利亚" tvg-logo="",Rai Italia Australia
 https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
-#EXTINF:0001 tvg-id="t3FRxzQWFcum3k" tvg-chno="45" group-title="famelack (au) [au] [False]" tvg-logo="", RCM
+#EXTINF:-1 tvg-id="t3FRxzQWFcum3k" tvg-chno="45" group-title="澳大利亚" tvg-logo="",RCM
 https://samsungau-rialtosamsungaustralia-al2rg.amagi.tv/playlist/samsungau-rialtosamsungaustralia/playlist.m3u8
-#EXTINF:0001 tvg-id="86AfUT4ix8tXB4" tvg-chno="46" group-title="famelack (au) [au] [False]" tvg-logo="", Sky News Extra 1
+#EXTINF:-1 tvg-id="86AfUT4ix8tXB4" tvg-chno="46" group-title="澳大利亚" tvg-logo="https://i.imgur.com/ZsPb8nL.png",Sky News Extra 1
 https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
-#EXTINF:0001 tvg-id="XhdBZ8hLIsYvg1" tvg-chno="47" group-title="famelack (au) [au] [False]" tvg-logo="", Sky News Extra 2
+#EXTINF:-1 tvg-id="XhdBZ8hLIsYvg1" tvg-chno="47" group-title="澳大利亚" tvg-logo="https://i.imgur.com/ZsPb8nL.png",Sky News Extra 2
 https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
-#EXTINF:0001 tvg-id="FKERcaDza45HDL" tvg-chno="48" group-title="famelack (au) [au] [False]" tvg-logo="", Sky News Extra 3
+#EXTINF:-1 tvg-id="FKERcaDza45HDL" tvg-chno="48" group-title="澳大利亚" tvg-logo="https://i.imgur.com/ZsPb8nL.png",Sky News Extra 3
 https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
-#EXTINF:0001 tvg-id="kWdBvQFz5aue5n" tvg-chno="49" group-title="famelack (au) [au] [True]" tvg-logo="", Sky Racing 1
+#EXTINF:-1 tvg-id="kWdBvQFz5aue5n" tvg-chno="49" group-title="澳大利亚" tvg-logo="https://i.imgur.com/Hf0EiaW.png",Sky Racing 1
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
-#EXTINF:0001 tvg-id="3Z4cb3zJdbljQO" tvg-chno="50" group-title="famelack (au) [au] [False]" tvg-logo="", The Hotel Inspector
+#EXTINF:-1 tvg-id="3Z4cb3zJdbljQO" tvg-chno="50" group-title="澳大利亚" tvg-logo="",The Hotel Inspector
 https://amg00654-itv-amg00654c4-samsung-au-998.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-hotelinspector-samsungau/playlist.m3u8
-#EXTINF:0001 tvg-id="EpPKil5HdOVKkk" tvg-chno="51" group-title="famelack (au) [au] [False]" tvg-logo="", The Wicked Tuna Channel
+#EXTINF:-1 tvg-id="EpPKil5HdOVKkk" tvg-chno="51" group-title="澳大利亚" tvg-logo="",The Wicked Tuna Channel
 https://amg00353-lionsgatestudio-wickedtuna-samsungau-26lq4.amagi.tv/playlist/amg00353-lionsgatestudio-wickedtuna-samsungau/playlist.m3u8
-#EXTINF:0001 tvg-id="OD7DttF8Cnh4Xu" tvg-chno="52" group-title="famelack (au) [au] [False]" tvg-logo="", ticker News
+#EXTINF:-1 tvg-id="OD7DttF8Cnh4Xu" tvg-chno="52" group-title="澳大利亚" tvg-logo="https://i.imgur.com/z7M0QxV.png",ticker News
 https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8

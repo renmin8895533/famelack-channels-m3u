@@ -1,143 +1,143 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="Dzp8a5OdWRDyFp" tvg-chno="1" group-title="famelack (vn) [vn] [False]" tvg-logo="", An Giang TV 1
+#EXTINF:-1 tvg-id="Dzp8a5OdWRDyFp" tvg-chno="1" group-title="越南" tvg-logo="https://i.imgur.com/mgp6RAU.png",An Giang TV 1
 https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
-#EXTINF:0001 tvg-id="79lqDZYF5l4OvA" tvg-chno="2" group-title="famelack (vn) [vn] [False]" tvg-logo="", An Ninh TV
+#EXTINF:-1 tvg-id="79lqDZYF5l4OvA" tvg-chno="2" group-title="越南" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi",An Ninh TV
 https://freem3u.xyz/api/live/play.m3u8?vid=20
-#EXTINF:0001 tvg-id="MW4dJ69gdqJN9m" tvg-chno="3" group-title="famelack (vn) [vn] [False]" tvg-logo="", Asian Food Network Vietnam
+#EXTINF:-1 tvg-id="MW4dJ69gdqJN9m" tvg-chno="3" group-title="越南" tvg-logo="",Asian Food Network Vietnam
 https://freem3u.xyz/api/live/play.m3u8?vid=215
-#EXTINF:0001 tvg-id="n5a2vy0RLNr42v" tvg-chno="4" group-title="famelack (vn) [vn] [False]" tvg-logo="", Can Tho TV
+#EXTINF:-1 tvg-id="n5a2vy0RLNr42v" tvg-chno="4" group-title="越南" tvg-logo="https://i.ibb.co/MDhNH26J/cantho1-2025.png",Can Tho TV
 https://live.canthotv.vn/live/tv/chunklist.m3u8
-#EXTINF:0001 tvg-id="w9iKnoeRBQ99pR" tvg-chno="5" group-title="famelack (vn) [vn] [False]" tvg-logo="", Can Tho TV 2
+#EXTINF:-1 tvg-id="w9iKnoeRBQ99pR" tvg-chno="5" group-title="越南" tvg-logo="https://i.ibb.co/JjVvkMsf/cantho2-2025.png",Can Tho TV 2
 https://live.canthotv.vn/cs2/live.stream/playlist.m3u8
-#EXTINF:0001 tvg-id="9mkVX2EDgu3ZHf" tvg-chno="6" group-title="famelack (vn) [vn] [False]" tvg-logo="", Can Tho TV 3
+#EXTINF:-1 tvg-id="9mkVX2EDgu3ZHf" tvg-chno="6" group-title="越南" tvg-logo="https://i.ibb.co/d4G2PD9s/cantho3-2025.png",Can Tho TV 3
 https://live.canthotv.vn/cs3/tv/chunklist.m3u8
-#EXTINF:0001 tvg-id="Sk5ADelRPJvLlV" tvg-chno="7" group-title="famelack (vn) [vn] [False]" tvg-logo="", Cao Bang TV
+#EXTINF:-1 tvg-id="Sk5ADelRPJvLlV" tvg-chno="7" group-title="越南" tvg-logo="https://i.imgur.com/dGonewm.png",Cao Bang TV
 https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8
-#EXTINF:0001 tvg-id="dsP2vFghVIv6Kj" tvg-chno="8" group-title="famelack (vn) [vn] [False]" tvg-logo="", Da Vinci Asia Vietnam
+#EXTINF:-1 tvg-id="dsP2vFghVIv6Kj" tvg-chno="8" group-title="越南" tvg-logo="",Da Vinci Asia Vietnam
 https://freem3u.xyz/api/live/play.m3u8?vid=214
-#EXTINF:0001 tvg-id="aHLC2ZM9DagUy4" tvg-chno="9" group-title="famelack (vn) [vn] [False]" tvg-logo="", Dak Lak TV
+#EXTINF:-1 tvg-id="aHLC2ZM9DagUy4" tvg-chno="9" group-title="越南" tvg-logo="https://i.imgur.com/gFfZvTW.png",Dak Lak TV
 https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
-#EXTINF:0001 tvg-id="YbJKFpPbkRwCoQ" tvg-chno="10" group-title="famelack (vn) [vn] [False]" tvg-logo="", Dien Bien TV
+#EXTINF:-1 tvg-id="YbJKFpPbkRwCoQ" tvg-chno="10" group-title="越南" tvg-logo="https://i.imgur.com/u308o8q.png",Dien Bien TV
 https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8
-#EXTINF:0001 tvg-id="ayeEdMJNTFL6Sl" tvg-chno="11" group-title="famelack (vn) [vn] [True]" tvg-logo="", Dong Nai TV 1
+#EXTINF:-1 tvg-id="ayeEdMJNTFL6Sl" tvg-chno="11" group-title="越南" tvg-logo="https://i.imgur.com/oQyioVa.png",Dong Nai TV 1
 https://freem3u.xyz/api/live/play.m3u8?vid=53
-#EXTINF:0001 tvg-id="uqY1lmyz1EQJF2" tvg-chno="12" group-title="famelack (vn) [vn] [False]" tvg-logo="", Dong Nai TV 2
+#EXTINF:-1 tvg-id="uqY1lmyz1EQJF2" tvg-chno="12" group-title="越南" tvg-logo="https://i.imgur.com/tNKPSkO.png",Dong Nai TV 2
 https://freem3u.xyz/api/live/play.m3u8?vid=255
-#EXTINF:0001 tvg-id="37vdxwnITp60m3" tvg-chno="13" group-title="famelack (vn) [vn] [False]" tvg-logo="", Ha Giang TV
+#EXTINF:-1 tvg-id="37vdxwnITp60m3" tvg-chno="13" group-title="越南" tvg-logo="https://i.imgur.com/zXqjjUf.png",Ha Giang TV
 https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
-#EXTINF:0001 tvg-id="k5tzKDBaxQBhYs" tvg-chno="14" group-title="famelack (vn) [vn] [False]" tvg-logo="", HiTV
+#EXTINF:-1 tvg-id="k5tzKDBaxQBhYs" tvg-chno="14" group-title="越南" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/HiTV.png",HiTV
 https://freem3u.xyz/api/live/play.m3u8?vid=32
-#EXTINF:0001 tvg-id="GE1AZgtrNGhunn" tvg-chno="15" group-title="famelack (vn) [vn] [False]" tvg-logo="", HTV1
+#EXTINF:-1 tvg-id="GE1AZgtrNGhunn" tvg-chno="15" group-title="越南" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png",HTV1
 https://freem3u.xyz/api/live/play.m3u8?vid=190
-#EXTINF:0001 tvg-id="vbRGA1707QE0Ah" tvg-chno="16" group-title="famelack (vn) [vn] [False]" tvg-logo="", HTV2
+#EXTINF:-1 tvg-id="vbRGA1707QE0Ah" tvg-chno="16" group-title="越南" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d2/HTV2_-_Vie_Channel.png",HTV2
 https://freem3u.xyz/api/live/play.m3u8?vid=191
-#EXTINF:0001 tvg-id="IzIeB6PQT3Mcyn" tvg-chno="17" group-title="famelack (vn) [vn] [False]" tvg-logo="", HTV3
+#EXTINF:-1 tvg-id="IzIeB6PQT3Mcyn" tvg-chno="17" group-title="越南" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/HTV3-2018.png",HTV3
 https://freem3u.xyz/api/live/play.m3u8?vid=192
-#EXTINF:0001 tvg-id="6EdtrtcTzJTHBM" tvg-chno="18" group-title="famelack (vn) [vn] [False]" tvg-logo="", HTV4
+#EXTINF:-1 tvg-id="6EdtrtcTzJTHBM" tvg-chno="18" group-title="越南" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/HTV4_logo.webp/960px-HTV4_logo.webp.png",HTV4
 https://freem3u.xyz/api/live/play.m3u8?vid=9
-#EXTINF:0001 tvg-id="9ZSN52LIo3A5tR" tvg-chno="19" group-title="famelack (vn) [vn] [False]" tvg-logo="", HTV5
+#EXTINF:-1 tvg-id="9ZSN52LIo3A5tR" tvg-chno="19" group-title="越南" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c3/HTV5_Bchannel.png",HTV5
 https://freem3u.xyz/api/live/play.m3u8?vid=151
-#EXTINF:0001 tvg-id="6DolkI5thPr6tu" tvg-chno="20" group-title="famelack (vn) [vn] [True]" tvg-logo="", HTV7
+#EXTINF:-1 tvg-id="6DolkI5thPr6tu" tvg-chno="20" group-title="越南" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/HTV7_logo.webp",HTV7
 https://freem3u.xyz/api/live/play.m3u8?vid=193
-#EXTINF:0001 tvg-id="tZZYFUzbbvaZ5U" tvg-chno="21" group-title="famelack (vn) [vn] [False]" tvg-logo="", HTV9
+#EXTINF:-1 tvg-id="tZZYFUzbbvaZ5U" tvg-chno="21" group-title="越南" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/HTV9_logo.webp",HTV9
 https://freem3u.xyz/api/live/play.m3u8?vid=194
-#EXTINF:0001 tvg-id="JNmCqKJuxQF4Bl" tvg-chno="22" group-title="famelack (vn) [vn] [False]" tvg-logo="", HTVC Plus
+#EXTINF:-1 tvg-id="JNmCqKJuxQF4Bl" tvg-chno="22" group-title="越南" tvg-logo="https://i.ibb.co/BVckCtnc/IMG-2902.png",HTVC Plus
 https://freem3u.xyz/api/live/play.m3u8?vid=132
-#EXTINF:0001 tvg-id="LAnpImlQKPRvkC" tvg-chno="23" group-title="famelack (vn) [vn] [False]" tvg-logo="", HTVC Pure Vietnamese
+#EXTINF:-1 tvg-id="LAnpImlQKPRvkC" tvg-chno="23" group-title="越南" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/8/8c/HTVC_thuanviet.png",HTVC Pure Vietnamese
 https://freem3u.xyz/api/live/play.m3u8?vid=13
-#EXTINF:0001 tvg-id="dIjGqhlif3Gtti" tvg-chno="24" group-title="famelack (vn) [vn] [False]" tvg-logo="", HTVC Travel and Life
+#EXTINF:-1 tvg-id="dIjGqhlif3Gtti" tvg-chno="24" group-title="越南" tvg-logo="https://i.ibb.co/wrLsstBH/IMG-2901.jpg",HTVC Travel and Life
 https://freem3u.xyz/api/live/play.m3u8?vid=133
-#EXTINF:0001 tvg-id="P9F04WuZHvAcsW" tvg-chno="25" group-title="famelack (vn) [vn] [True]" tvg-logo="", Lang Son TV
+#EXTINF:-1 tvg-id="P9F04WuZHvAcsW" tvg-chno="25" group-title="越南" tvg-logo="https://i.imgur.com/Sj7EjYT.png",Lang Son TV
 https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8
-#EXTINF:0001 tvg-id="PYD65sKTsyBg8u" tvg-chno="26" group-title="famelack (vn) [vn] [False]" tvg-logo="", Lao Cai TV
+#EXTINF:-1 tvg-id="PYD65sKTsyBg8u" tvg-chno="26" group-title="越南" tvg-logo="https://i.imgur.com/TLvrDHa.png",Lao Cai TV
 https://live.baolaocai.vn/channel2/stream.m3u8
-#EXTINF:0001 tvg-id="MCfXk6TQbmHJMZ" tvg-chno="27" group-title="famelack (vn) [vn] [False]" tvg-logo="", Nghe An TV
+#EXTINF:-1 tvg-id="MCfXk6TQbmHJMZ" tvg-chno="27" group-title="越南" tvg-logo="https://i.imgur.com/d9YEEwC.png",Nghe An TV
 https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8
-#EXTINF:0001 tvg-id="qnQjV6SrRYPjfP" tvg-chno="28" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON BiBi
+#EXTINF:-1 tvg-id="qnQjV6SrRYPjfP" tvg-chno="28" group-title="越南" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png",ON BiBi
 https://freem3u.xyz/api/live/play.m3u8?vid=178
-#EXTINF:0001 tvg-id="fvdk4Kaaoqz9LQ" tvg-chno="29" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON Cine
+#EXTINF:-1 tvg-id="fvdk4Kaaoqz9LQ" tvg-chno="29" group-title="越南" tvg-logo="https://i.ibb.co/Jw0J5fnW/IMG-2509.png",ON Cine
 https://freem3u.xyz/api/live/play.m3u8?vid=176
-#EXTINF:0001 tvg-id="DNDEtlRT59rn4z" tvg-chno="30" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON E Channel
+#EXTINF:-1 tvg-id="DNDEtlRT59rn4z" tvg-chno="30" group-title="越南" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab5%20-%20ON%20E%20Channel.png",ON E Channel
 https://freem3u.xyz/api/live/play.m3u8?vid=182
-#EXTINF:0001 tvg-id="P5bFOw2oYq7Xcs" tvg-chno="31" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON Info TV
+#EXTINF:-1 tvg-id="P5bFOw2oYq7Xcs" tvg-chno="31" group-title="越南" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab9%20-%20ON%20Info%20TV.png",ON Info TV
 https://freem3u.xyz/api/live/play.m3u8?vid=189
-#EXTINF:0001 tvg-id="n1mpNPkxhPEQcZ" tvg-chno="32" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON Kids
+#EXTINF:-1 tvg-id="n1mpNPkxhPEQcZ" tvg-chno="32" group-title="越南" tvg-logo="https://i.ibb.co/RGsg8XfM/IMG-2512.webp",ON Kids
 https://freem3u.xyz/api/live/play.m3u8?vid=179
-#EXTINF:0001 tvg-id="ZaL0G4IX2UbO5f" tvg-chno="33" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON Life
+#EXTINF:-1 tvg-id="ZaL0G4IX2UbO5f" tvg-chno="33" group-title="越南" tvg-logo="https://i.ibb.co/XxtcgQQv/IMG-2513.webp",ON Life
 https://freem3u.xyz/api/live/play.m3u8?vid=188
-#EXTINF:0001 tvg-id="mhvyiXoz4qgSYK" tvg-chno="34" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON Movies
+#EXTINF:-1 tvg-id="mhvyiXoz4qgSYK" tvg-chno="34" group-title="越南" tvg-logo="https://i.ibb.co/fdbgvtT8/IMG-2523.webp",ON Movies
 https://freem3u.xyz/api/live/play.m3u8?vid=181
-#EXTINF:0001 tvg-id="1MCy1aaHLTwmEY" tvg-chno="35" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON Music
+#EXTINF:-1 tvg-id="1MCy1aaHLTwmEY" tvg-chno="35" group-title="越南" tvg-logo="https://i.ibb.co/DHk2gv86/IMG-2524.webp",ON Music
 https://freem3u.xyz/api/live/play.m3u8?vid=185
-#EXTINF:0001 tvg-id="bC7FnL6dhaFoeF" tvg-chno="36" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON O2TV
+#EXTINF:-1 tvg-id="bC7FnL6dhaFoeF" tvg-chno="36" group-title="越南" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab7%20-%20ON%20O2TV.png",ON O2TV
 https://freem3u.xyz/api/live/play.m3u8?vid=136
-#EXTINF:0001 tvg-id="0sEcu7vpoK0Bhd" tvg-chno="37" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON Style TV
+#EXTINF:-1 tvg-id="0sEcu7vpoK0Bhd" tvg-chno="37" group-title="越南" tvg-logo="https://i.ibb.co/JFw65Mtk/IMG-2529.webp",ON Style TV
 https://freem3u.xyz/api/live/play.m3u8?vid=184
-#EXTINF:0001 tvg-id="YmvIWzTgU1UOBv" tvg-chno="38" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON Trending TV
+#EXTINF:-1 tvg-id="YmvIWzTgU1UOBv" tvg-chno="38" group-title="越南" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab17%20-%20ON%20Trending%20TV.png",ON Trending TV
 https://freem3u.xyz/api/live/play.m3u8?vid=186
-#EXTINF:0001 tvg-id="oyNC9P1TqXwMzL" tvg-chno="39" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON Vie Dramas
+#EXTINF:-1 tvg-id="oyNC9P1TqXwMzL" tvg-chno="39" group-title="越南" tvg-logo="https://i.ibb.co/VptvgFVx/IMG-2530.webp",ON Vie Dramas
 https://freem3u.xyz/api/live/play.m3u8?vid=177
-#EXTINF:0001 tvg-id="TkKPx05Xyb5rMG" tvg-chno="40" group-title="famelack (vn) [vn] [False]" tvg-logo="", ON Vie Giai Tri
+#EXTINF:-1 tvg-id="TkKPx05Xyb5rMG" tvg-chno="40" group-title="越南" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab1%20-%20ON%20Vie%20GI%E1%BA%A2I%20TR%C3%8D.png",ON Vie Giai Tri
 https://freem3u.xyz/api/live/play.m3u8?vid=180
-#EXTINF:0001 tvg-id="dnAjiRdyXVXCGu" tvg-chno="41" group-title="famelack (vn) [vn] [False]" tvg-logo="", Outdoor Channel Vietnam
+#EXTINF:-1 tvg-id="dnAjiRdyXVXCGu" tvg-chno="41" group-title="越南" tvg-logo="",Outdoor Channel Vietnam
 https://freem3u.xyz/api/live/play.m3u8?vid=216
-#EXTINF:0001 tvg-id="1Z09wt5wx76BFs" tvg-chno="42" group-title="famelack (vn) [vn] [False]" tvg-logo="", QPVN
+#EXTINF:-1 tvg-id="1Z09wt5wx76BFs" tvg-chno="42" group-title="越南" tvg-logo="https://i.imgur.com/GQO7UNu.png",QPVN
 https://qpvn.vn/live/qpvn/master.m3u8
-#EXTINF:0001 tvg-id="H71VIaKYOBP3i5" tvg-chno="43" group-title="famelack (vn) [vn] [False]" tvg-logo="", Quang Nam TV
+#EXTINF:-1 tvg-id="H71VIaKYOBP3i5" tvg-chno="43" group-title="越南" tvg-logo="https://i.imgur.com/uWiOoVg.png",Quang Nam TV
 https://freem3u.xyz/api/live/play.m3u8?vid=80
-#EXTINF:0001 tvg-id="bO53QaWUMkNQTa" tvg-chno="44" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV2
+#EXTINF:-1 tvg-id="bO53QaWUMkNQTa" tvg-chno="44" group-title="越南" tvg-logo="https://i.imgur.com/8i5DXIg.png",SCTV2
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
-#EXTINF:0001 tvg-id="9Bc1NWY7WKYsr6" tvg-chno="45" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV3
+#EXTINF:-1 tvg-id="9Bc1NWY7WKYsr6" tvg-chno="45" group-title="越南" tvg-logo="https://i.imgur.com/tfk298I.png",SCTV3
 https://vtvgolive-sctvdrm.vtvdigital.vn/bsod999cuteptgyoutuber/1234567890/manifest/sctv3/master.m3u8
-#EXTINF:0001 tvg-id="wkFlSgnzUPYh8q" tvg-chno="46" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV4
+#EXTINF:-1 tvg-id="wkFlSgnzUPYh8q" tvg-chno="46" group-title="越南" tvg-logo="https://i.imgur.com/qkZhzQq.png",SCTV4
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8
-#EXTINF:0001 tvg-id="8kdpWxJQ1i1LcH" tvg-chno="47" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV6
+#EXTINF:-1 tvg-id="8kdpWxJQ1i1LcH" tvg-chno="47" group-title="越南" tvg-logo="https://i.imgur.com/2oOVS42.png",SCTV6
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv6/master.m3u8
-#EXTINF:0001 tvg-id="WDpo6d5ejxs4be" tvg-chno="48" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV7
+#EXTINF:-1 tvg-id="WDpo6d5ejxs4be" tvg-chno="48" group-title="越南" tvg-logo="https://i.imgur.com/xbIUZYd.png",SCTV7
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8
-#EXTINF:0001 tvg-id="jQi7fnVzAGbIPK" tvg-chno="49" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV9
+#EXTINF:-1 tvg-id="jQi7fnVzAGbIPK" tvg-chno="49" group-title="越南" tvg-logo="https://i.imgur.com/OJMbhow.png",SCTV9
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/master.m3u8
-#EXTINF:0001 tvg-id="5b9jEODV2ZV6m3" tvg-chno="50" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV11
+#EXTINF:-1 tvg-id="5b9jEODV2ZV6m3" tvg-chno="50" group-title="越南" tvg-logo="https://i.imgur.com/ZmFfy9o.png",SCTV11
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8
-#EXTINF:0001 tvg-id="qzOpOHIQbhaaz4" tvg-chno="51" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV12
+#EXTINF:-1 tvg-id="qzOpOHIQbhaaz4" tvg-chno="51" group-title="越南" tvg-logo="https://i.imgur.com/5pDFkH0.png",SCTV12
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/master.m3u8
-#EXTINF:0001 tvg-id="elaBk5LcJ5tYh4" tvg-chno="52" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV13
+#EXTINF:-1 tvg-id="elaBk5LcJ5tYh4" tvg-chno="52" group-title="越南" tvg-logo="https://i.imgur.com/aoz1iDw.png",SCTV13
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/master.m3u8
-#EXTINF:0001 tvg-id="PtNGgQnZDXvlcI" tvg-chno="53" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV14
+#EXTINF:-1 tvg-id="PtNGgQnZDXvlcI" tvg-chno="53" group-title="越南" tvg-logo="https://i.imgur.com/rIqmRNK.png",SCTV14
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8
-#EXTINF:0001 tvg-id="Wo8fpFkweOsxrT" tvg-chno="54" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV16
+#EXTINF:-1 tvg-id="Wo8fpFkweOsxrT" tvg-chno="54" group-title="越南" tvg-logo="https://i.imgur.com/ldCYtvt.png",SCTV16
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/master.m3u8
-#EXTINF:0001 tvg-id="M05odDNtYgQQJN" tvg-chno="55" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV18
+#EXTINF:-1 tvg-id="M05odDNtYgQQJN" tvg-chno="55" group-title="越南" tvg-logo="https://i.imgur.com/FfUSlgI.png",SCTV18
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8
-#EXTINF:0001 tvg-id="ehPjIuRierqOaC" tvg-chno="56" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV19
+#EXTINF:-1 tvg-id="ehPjIuRierqOaC" tvg-chno="56" group-title="越南" tvg-logo="https://i.imgur.com/yBAFZRs.png",SCTV19
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/master.m3u8
-#EXTINF:0001 tvg-id="X4tYDhUYfh2xFy" tvg-chno="57" group-title="famelack (vn) [vn] [False]" tvg-logo="", SCTV20
+#EXTINF:-1 tvg-id="X4tYDhUYfh2xFy" tvg-chno="57" group-title="越南" tvg-logo="https://i.imgur.com/7ABZhfZ.png",SCTV20
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/master.m3u8
-#EXTINF:0001 tvg-id="78sapvlwKrQ0tt" tvg-chno="58" group-title="famelack (vn) [vn] [False]" tvg-logo="", Tay Ninh TV
+#EXTINF:-1 tvg-id="78sapvlwKrQ0tt" tvg-chno="58" group-title="越南" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/TTV11%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20T%C3%A2y%20Ninh%20HD/TTV11%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20T%C3%A2y%20Ninh.png",Tay Ninh TV
 https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8
-#EXTINF:0001 tvg-id="P3wFK2is4nhE2c" tvg-chno="59" group-title="famelack (vn) [vn] [False]" tvg-logo="", Tea TV
+#EXTINF:-1 tvg-id="P3wFK2is4nhE2c" tvg-chno="59" group-title="越南" tvg-logo="https://i.imgur.com/WorbnyD.jpg",Tea TV
 https://livefta.malimarcdn.com/ftaedge00/teatv.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="pr9APH9dYjEJHa" tvg-chno="60" group-title="famelack (vn) [vn] [False]" tvg-logo="", Thai Nguyen TV
+#EXTINF:-1 tvg-id="pr9APH9dYjEJHa" tvg-chno="60" group-title="越南" tvg-logo="https://thainguyentv.vn/modules/frontend/themes/ptthtn/images/logo.png",Thai Nguyen TV
 https://streaming.thainguyentv.vn/hls/livestream.m3u8
-#EXTINF:0001 tvg-id="3ssQc7PdBXGpNU" tvg-chno="61" group-title="famelack (vn) [vn] [False]" tvg-logo="", Tien Giang TV
+#EXTINF:-1 tvg-id="3ssQc7PdBXGpNU" tvg-chno="61" group-title="越南" tvg-logo="https://i.imgur.com/yonKxgZ.png",Tien Giang TV
 https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
-#EXTINF:0001 tvg-id="OHw1zTMDs2YTrv" tvg-chno="62" group-title="famelack (vn) [vn] [False]" tvg-logo="", TVB Vietnam
+#EXTINF:-1 tvg-id="OHw1zTMDs2YTrv" tvg-chno="62" group-title="越南" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/TVB%20Vietnam.jpeg",TVB Vietnam
 https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
-#EXTINF:0001 tvg-id="gh2TkRWTUyBId2" tvg-chno="63" group-title="famelack (vn) [vn] [False]" tvg-logo="", Uniquely Thai
+#EXTINF:-1 tvg-id="gh2TkRWTUyBId2" tvg-chno="63" group-title="越南" tvg-logo="https://i.imgur.com/cTSDB8O.png",Uniquely Thai
 https://livefta.malimarcdn.com/ftaedge00/uniquely.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="ixbj5BMW5hNHQj" tvg-chno="64" group-title="famelack (vn) [vn] [False]" tvg-logo="", Vietnam Today
+#EXTINF:-1 tvg-id="ixbj5BMW5hNHQj" tvg-chno="64" group-title="越南" tvg-logo="https://i.imgur.com/xW9rY7s.png",Vietnam Today
 https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
-#EXTINF:0001 tvg-id="24uXFiaEqXRMsc" tvg-chno="65" group-title="famelack (vn) [vn] [False]" tvg-logo="", Vinh Long TV 5
+#EXTINF:-1 tvg-id="24uXFiaEqXRMsc" tvg-chno="65" group-title="越南" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png",Vinh Long TV 5
 https://freem3u.xyz/api/live/play.m3u8?vid=91
-#EXTINF:0001 tvg-id="caB0xQBH2m9LIA" tvg-chno="66" group-title="famelack (vn) [vn] [True]" tvg-logo="", VTV1
+#EXTINF:-1 tvg-id="caB0xQBH2m9LIA" tvg-chno="66" group-title="越南" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg/960px-Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg.png",VTV1
 https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
-#EXTINF:0001 tvg-id="xwilwG7SErS8gN" tvg-chno="67" group-title="famelack (vn) [vn] [False]" tvg-logo="", VTV4
+#EXTINF:-1 tvg-id="xwilwG7SErS8gN" tvg-chno="67" group-title="越南" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/VTV4_logo_2026.png",VTV4
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
-#EXTINF:0001 tvg-id="fl1mYBD9JQrZxh" tvg-chno="68" group-title="famelack (vn) [vn] [False]" tvg-logo="", VTV7
+#EXTINF:-1 tvg-id="fl1mYBD9JQrZxh" tvg-chno="68" group-title="越南" tvg-logo="https://i.ibb.co/Q3twkrbY/IMG-2681.webp",VTV7
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
-#EXTINF:0001 tvg-id="0V4Amw3JJwyoOe" tvg-chno="69" group-title="famelack (vn) [vn] [False]" tvg-logo="", VTV8
+#EXTINF:-1 tvg-id="0V4Amw3JJwyoOe" tvg-chno="69" group-title="越南" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/VTV8_logo_2026.png",VTV8
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8
-#EXTINF:0001 tvg-id="ifG0oM5wHYSi9o" tvg-chno="70" group-title="famelack (vn) [vn] [False]" tvg-logo="", VTV9
+#EXTINF:-1 tvg-id="ifG0oM5wHYSi9o" tvg-chno="70" group-title="越南" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/VTV9_logo_2026.png",VTV9
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
-#EXTINF:0001 tvg-id="XhfP5DtAXLd79N" tvg-chno="71" group-title="famelack (vn) [vn] [False]" tvg-logo="", YouTV
+#EXTINF:-1 tvg-id="XhfP5DtAXLd79N" tvg-chno="71" group-title="越南" tvg-logo="https://i.imgur.com/H8is0Qt.png",YouTV
 https://freem3u.xyz/api/live/play.m3u8?vid=31

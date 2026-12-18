@@ -1,23 +1,23 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="hmJBHkCQQky6u9" tvg-chno="1" group-title="famelack (eg) [eg] [False]" tvg-logo="", Aghapy TV
+#EXTINF:-1 tvg-id="hmJBHkCQQky6u9" tvg-chno="1" group-title="埃及" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg",Aghapy TV
 https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="R3nEpkv51x8AF7" tvg-chno="2" group-title="famelack (eg) [eg] [False]" tvg-logo="", Al Ghad TV
+#EXTINF:-1 tvg-id="R3nEpkv51x8AF7" tvg-chno="2" group-title="埃及" tvg-logo="https://i.imgur.com/ga6NXb9.png",Al Ghad TV
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
-#EXTINF:0001 tvg-id="BgxRWRMOY7ZyR1" tvg-chno="3" group-title="famelack (eg) [eg] [False]" tvg-logo="", Alfath Sonnah TV
+#EXTINF:-1 tvg-id="BgxRWRMOY7ZyR1" tvg-chno="3" group-title="埃及" tvg-logo="https://i.imgur.com/7VYJStp.png",Alfath Sonnah TV
 https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
-#EXTINF:0001 tvg-id="PKOl6YLNA3xe6A" tvg-chno="4" group-title="famelack (eg) [eg] [False]" tvg-logo="", ATVSat
+#EXTINF:-1 tvg-id="PKOl6YLNA3xe6A" tvg-chno="4" group-title="埃及" tvg-logo="",ATVSat
 https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="cldgrOT0slw0oJ" tvg-chno="5" group-title="famelack (eg) [eg] [False]" tvg-logo="", Coptic TV
+#EXTINF:-1 tvg-id="cldgrOT0slw0oJ" tvg-chno="5" group-title="埃及" tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png",Coptic TV
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
-#EXTINF:0001 tvg-id="dSBCv9wMIeHZkP" tvg-chno="6" group-title="famelack (eg) [eg] [False]" tvg-logo="", El Radio 9090 FM
+#EXTINF:-1 tvg-id="dSBCv9wMIeHZkP" tvg-chno="6" group-title="埃及" tvg-logo="https://www.9090.fm/images/logo.png",El Radio 9090 FM
 https://9090video.mobtada.com/hls/stream.m3u8
-#EXTINF:0001 tvg-id="9PE4R6NdLx4OF9" tvg-chno="7" group-title="famelack (eg) [eg] [False]" tvg-logo="", Huda TV
+#EXTINF:-1 tvg-id="9PE4R6NdLx4OF9" tvg-chno="7" group-title="埃及" tvg-logo="https://i.imgur.com/1UUjU26.png",Huda TV
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
-#EXTINF:0001 tvg-id="fNaU3D7B0hjX9J" tvg-chno="8" group-title="famelack (eg) [eg] [False]" tvg-logo="", Hya TV
+#EXTINF:-1 tvg-id="fNaU3D7B0hjX9J" tvg-chno="8" group-title="埃及" tvg-logo="https://i.imgur.com/XjBIi0e.png",Hya TV
 https://freem3u.xyz/api/live/play.m3u8?vid=187
-#EXTINF:0001 tvg-id="7QNwjfAH3tZtOn" tvg-chno="9" group-title="famelack (eg) [eg] [False]" tvg-logo="", Koogi TV
+#EXTINF:-1 tvg-id="7QNwjfAH3tZtOn" tvg-chno="9" group-title="埃及" tvg-logo="https://i.imgur.com/zojMTP9.png",Koogi TV
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="PF2rCdojbPLZSt" tvg-chno="10" group-title="famelack (eg) [eg] [False]" tvg-logo="", MBC Masr
+#EXTINF:-1 tvg-id="PF2rCdojbPLZSt" tvg-chno="10" group-title="埃及" tvg-logo="https://i.imgur.com/o2elx0u.png",MBC Masr
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="sq4B9IaZBUPu1Y" tvg-chno="11" group-title="famelack (eg) [eg] [False]" tvg-logo="", Watan TV
+#EXTINF:-1 tvg-id="sq4B9IaZBUPu1Y" tvg-chno="11" group-title="埃及" tvg-logo="https://i.imgur.com/pZyKaUH.png",Watan TV
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8

@@ -1,15 +1,15 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="zv2UQ2zMvKk0XR" tvg-chno="1" group-title="famelack (gh) [gh] [False]" tvg-logo="", Adinkra TV
+#EXTINF:-1 tvg-id="zv2UQ2zMvKk0XR" tvg-chno="1" group-title="加纳" tvg-logo="https://i.imgur.com/uwuSXJ8.png",Adinkra TV
 https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
-#EXTINF:0001 tvg-id="14ks01pnMjz7tm" tvg-chno="2" group-title="famelack (gh) [gh] [False]" tvg-logo="", Amenuveve TV
+#EXTINF:-1 tvg-id="14ks01pnMjz7tm" tvg-chno="2" group-title="加纳" tvg-logo="https://i.imgur.com/dnnwFvd.png",Amenuveve TV
 https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8
-#EXTINF:0001 tvg-id="hqS1qCVILZbC3f" tvg-chno="3" group-title="famelack (gh) [gh] [False]" tvg-logo="", AP TV
+#EXTINF:-1 tvg-id="hqS1qCVILZbC3f" tvg-chno="3" group-title="加纳" tvg-logo="https://i.imgur.com/Oky18bX.png",AP TV
 https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="GTw4JTCVA4wCPE" tvg-chno="4" group-title="famelack (gh) [gh] [False]" tvg-logo="", Lixdof TV
+#EXTINF:-1 tvg-id="GTw4JTCVA4wCPE" tvg-chno="4" group-title="加纳" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Lixdof%20TV.jpeg",Lixdof TV
 https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="zLkWgM1T09nc0c" tvg-chno="5" group-title="famelack (gh) [gh] [False]" tvg-logo="", Pent TV
+#EXTINF:-1 tvg-id="zLkWgM1T09nc0c" tvg-chno="5" group-title="加纳" tvg-logo="https://i.imgur.com/Jw6d3dR.png",Pent TV
 https://playlist.dacast.com/live/a72117af-d78e-7ffe-7c12-1af6cd4a8483-live-42172a86-494b-a866-498f-dbaff4b5e3c0/master.m3u8
-#EXTINF:0001 tvg-id="BxmKon0ZujiiDI" tvg-chno="6" group-title="famelack (gh) [gh] [False]" tvg-logo="", Resurrection TV
+#EXTINF:-1 tvg-id="BxmKon0ZujiiDI" tvg-chno="6" group-title="加纳" tvg-logo="https://i.imgur.com/IncyJW8.png",Resurrection TV
 https://1681360479.rsc.cdn77.org/1681360479/index.m3u8
-#EXTINF:0001 tvg-id="dFRp7y3FDdRyM1" tvg-chno="7" group-title="famelack (gh) [gh] [False]" tvg-logo="", TV3
+#EXTINF:-1 tvg-id="dFRp7y3FDdRyM1" tvg-chno="7" group-title="加纳" tvg-logo="https://i.imgur.com/8t967Hq.png",TV3
 https://cdn.adesaplus.com/TV3/index.m3u8

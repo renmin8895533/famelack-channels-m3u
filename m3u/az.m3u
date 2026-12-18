@@ -1,55 +1,55 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="pkHEX4Fdp34W0V" tvg-chno="1" group-title="famelack (az) [az] [True]" tvg-logo="", ARB 24
+#EXTINF:-1 tvg-id="pkHEX4Fdp34W0V" tvg-chno="1" group-title="阿塞拜疆" tvg-logo="https://i.imgur.com/mtvIFyq.png",ARB 24
 https://operativmm.az/tvs/arb24/stream/index.m3u8
-#EXTINF:0001 tvg-id="UuxAvZJ7qbOfux" tvg-chno="2" group-title="famelack (az) [az] [False]" tvg-logo="", Ayaz TV
+#EXTINF:-1 tvg-id="UuxAvZJ7qbOfux" tvg-chno="2" group-title="阿塞拜疆" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png",Ayaz TV
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
-#EXTINF:0001 tvg-id="vnxbgWDlvR5HkO" tvg-chno="3" group-title="famelack (az) [az] [True]" tvg-logo="", Az TV
+#EXTINF:-1 tvg-id="vnxbgWDlvR5HkO" tvg-chno="3" group-title="阿塞拜疆" tvg-logo="https://i.imgur.com/snBMMeH.png",Az TV
 https://operativmm.az/tvs/az/stream9/index.m3u8
-#EXTINF:0001 tvg-id="BhIE684tnvCL5c" tvg-chno="4" group-title="famelack (az) [az] [False]" tvg-logo="", Azad TV
+#EXTINF:-1 tvg-id="BhIE684tnvCL5c" tvg-chno="4" group-title="阿塞拜疆" tvg-logo="https://i.imgur.com/rDYSoRL.png",Azad TV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:0001 tvg-id="YejyDaiXX0bP2n" tvg-chno="5" group-title="famelack (az) [az] [False]" tvg-logo="", Azad TV
+#EXTINF:-1 tvg-id="YejyDaiXX0bP2n" tvg-chno="5" group-title="阿塞拜疆" tvg-logo="https://i.imgur.com/rDYSoRL.png",Azad TV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:0001 tvg-id="j7RiToRAePH65U" tvg-chno="6" group-title="famelack (az) [az] [False]" tvg-logo="", Azstar TV HD
+#EXTINF:-1 tvg-id="j7RiToRAePH65U" tvg-chno="6" group-title="阿塞拜疆" tvg-logo="",Azstar TV HD
 https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
-#EXTINF:0001 tvg-id="omV01DH7xfQHR6" tvg-chno="7" group-title="famelack (az) [az] [False]" tvg-logo="", Baku TV
+#EXTINF:-1 tvg-id="omV01DH7xfQHR6" tvg-chno="7" group-title="阿塞拜疆" tvg-logo="https://i.imgur.com/r4FzxSg.png",Baku TV
 https://rtmp.baku.tv/hls/bakutv.m3u8
-#EXTINF:0001 tvg-id="n8aV4qPr7267ok" tvg-chno="8" group-title="famelack (az) [az] [False]" tvg-logo="", Baku.TV
+#EXTINF:-1 tvg-id="n8aV4qPr7267ok" tvg-chno="8" group-title="阿塞拜疆" tvg-logo="https://i.imgur.com/r4FzxSg.png",Baku.TV
 https://rtmp.baku.tv/hls/bakutv.m3u8
-#EXTINF:0001 tvg-id="R4z2SqWx7FBlM8" tvg-chno="9" group-title="famelack (az) [az] [False]" tvg-logo="", BalacanTV
+#EXTINF:-1 tvg-id="R4z2SqWx7FBlM8" tvg-chno="9" group-title="阿塞拜疆" tvg-logo="",BalacanTV
 https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
-#EXTINF:0001 tvg-id="B5yE0mrBECzUCL" tvg-chno="10" group-title="famelack (az) [az] [False]" tvg-logo="", EL TV
+#EXTINF:-1 tvg-id="B5yE0mrBECzUCL" tvg-chno="10" group-title="阿塞拜疆" tvg-logo="https://i.imgur.com/tTlokZ2.png",EL TV
 https://live.eltv.az/live/eltv/playlist.m3u8
-#EXTINF:0001 tvg-id="Ei2MqFs9mDfNiU" tvg-chno="11" group-title="famelack (az) [az] [False]" tvg-logo="", FTV
+#EXTINF:-1 tvg-id="Ei2MqFs9mDfNiU" tvg-chno="11" group-title="阿塞拜疆" tvg-logo="",FTV
 https://stream.ftv.az/live/ftv.m3u8
-#EXTINF:0001 tvg-id="oZvXdartPaI4A6" tvg-chno="12" group-title="famelack (az) [az] [False]" tvg-logo="", GunAZ TV
+#EXTINF:-1 tvg-id="oZvXdartPaI4A6" tvg-chno="12" group-title="阿塞拜疆" tvg-logo="",GunAZ TV
 https://tv.gunaz.tv/hls/live.m3u8
-#EXTINF:0001 tvg-id="sClgOblSXk1byG" tvg-chno="13" group-title="famelack (az) [az] [False]" tvg-logo="", KANAL 65 Music
+#EXTINF:-1 tvg-id="sClgOblSXk1byG" tvg-chno="13" group-title="阿塞拜疆" tvg-logo="",KANAL 65 Music
 https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
-#EXTINF:0001 tvg-id="itLokaJAiNkQNU" tvg-chno="14" group-title="famelack (az) [az] [False]" tvg-logo="", Kanal S
+#EXTINF:-1 tvg-id="itLokaJAiNkQNU" tvg-chno="14" group-title="阿塞拜疆" tvg-logo="",Kanal S
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
-#EXTINF:0001 tvg-id="IANMk04rMlqc8y" tvg-chno="15" group-title="famelack (az) [az] [False]" tvg-logo="", MAX TV
+#EXTINF:-1 tvg-id="IANMk04rMlqc8y" tvg-chno="15" group-title="阿塞拜疆" tvg-logo="",MAX TV
 https://cdn4.yayin.com.tr/maxtv/video.m3u8
-#EXTINF:0001 tvg-id="kirw8f55ekZVDT" tvg-chno="16" group-title="famelack (az) [az] [False]" tvg-logo="", MUSIC AZERBAIJAN
+#EXTINF:-1 tvg-id="kirw8f55ekZVDT" tvg-chno="16" group-title="阿塞拜疆" tvg-logo="",MUSIC AZERBAIJAN
 https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
-#EXTINF:0001 tvg-id="Bq2qdHFfjJagOH" tvg-chno="17" group-title="famelack (az) [az] [False]" tvg-logo="", NOW Music az
+#EXTINF:-1 tvg-id="Bq2qdHFfjJagOH" tvg-chno="17" group-title="阿塞拜疆" tvg-logo="",NOW Music az
 https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
-#EXTINF:0001 tvg-id="VKcoA2HKPdI8GJ" tvg-chno="18" group-title="famelack (az) [az] [False]" tvg-logo="", SHIRVAN TV
+#EXTINF:-1 tvg-id="VKcoA2HKPdI8GJ" tvg-chno="18" group-title="阿塞拜疆" tvg-logo="",SHIRVAN TV
 https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
-#EXTINF:0001 tvg-id="HYf9MKuUULX2M9" tvg-chno="19" group-title="famelack (az) [az] [False]" tvg-logo="", Show Plus TV
+#EXTINF:-1 tvg-id="HYf9MKuUULX2M9" tvg-chno="19" group-title="阿塞拜疆" tvg-logo="https://i.imgur.com/Je2DGSG.jpg",Show Plus TV
 https://rtmp.showplus.tv/hls/myshow.m3u8
-#EXTINF:0001 tvg-id="UQlvtVMNYWsGGq" tvg-chno="20" group-title="famelack (az) [az] [False]" tvg-logo="", Show Plus TV
+#EXTINF:-1 tvg-id="UQlvtVMNYWsGGq" tvg-chno="20" group-title="阿塞拜疆" tvg-logo="https://i.imgur.com/Je2DGSG.jpg",Show Plus TV
 https://rtmp.showplus.tv/hls/myshow.m3u8
-#EXTINF:0001 tvg-id="RUdPhPK7LBkD8f" tvg-chno="21" group-title="famelack (az) [az] [False]" tvg-logo="", Son Umid TV
+#EXTINF:-1 tvg-id="RUdPhPK7LBkD8f" tvg-chno="21" group-title="阿塞拜疆" tvg-logo="",Son Umid TV
 https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
-#EXTINF:0001 tvg-id="nIHwCgftSRatlg" tvg-chno="22" group-title="famelack (az) [az] [False]" tvg-logo="", Space
+#EXTINF:-1 tvg-id="nIHwCgftSRatlg" tvg-chno="22" group-title="阿塞拜疆" tvg-logo="",Space
 https://operativmm.az/tvs/space/stream8/index.m3u8
-#EXTINF:0001 tvg-id="26SGsBNssiiZc7" tvg-chno="23" group-title="famelack (az) [az] [False]" tvg-logo="", Space TV
+#EXTINF:-1 tvg-id="26SGsBNssiiZc7" tvg-chno="23" group-title="阿塞拜疆" tvg-logo="https://i.imgur.com/ufvVQJH.png",Space TV
 https://operativmm.az/tvs/space/stream8/index.m3u8
-#EXTINF:0001 tvg-id="9hZPlgh9uADyd8" tvg-chno="24" group-title="famelack (az) [az] [False]" tvg-logo="", Ulduz Music az
+#EXTINF:-1 tvg-id="9hZPlgh9uADyd8" tvg-chno="24" group-title="阿塞拜疆" tvg-logo="",Ulduz Music az
 https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
-#EXTINF:0001 tvg-id="kFsBkN6338943a" tvg-chno="25" group-title="famelack (az) [az] [False]" tvg-logo="", Vilayet TV
+#EXTINF:-1 tvg-id="kFsBkN6338943a" tvg-chno="25" group-title="阿塞拜疆" tvg-logo="https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png",Vilayet TV
 https://nl.livekadeh.com/hls2/vilayet.m3u8
-#EXTINF:0001 tvg-id="nJUg7d1NQf1aEX" tvg-chno="26" group-title="famelack (az) [az] [False]" tvg-logo="", Vilayet TV
+#EXTINF:-1 tvg-id="nJUg7d1NQf1aEX" tvg-chno="26" group-title="阿塞拜疆" tvg-logo="https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png",Vilayet TV
 https://nl.livekadeh.com/hls2/vilayet.m3u8
-#EXTINF:0001 tvg-id="v9rUZxcO9M3nrw" tvg-chno="27" group-title="famelack (az) [az] [False]" tvg-logo="", ZAHRA TV
+#EXTINF:-1 tvg-id="v9rUZxcO9M3nrw" tvg-chno="27" group-title="阿塞拜疆" tvg-logo="",ZAHRA TV
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8

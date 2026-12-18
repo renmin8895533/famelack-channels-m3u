@@ -1,15 +1,15 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="qrF5SmJtak0Ry4" tvg-chno="1" group-title="famelack (ke) [ke] [False]" tvg-logo="", Akili Kids!
+#EXTINF:-1 tvg-id="qrF5SmJtak0Ry4" tvg-chno="1" group-title="肯尼亚" tvg-logo="https://i.imgur.com/xFm2co6.png",Akili Kids!
 https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="MdBlLcplSVQXjK" tvg-chno="2" group-title="famelack (ke) [ke] [False]" tvg-logo="", Family TV
+#EXTINF:-1 tvg-id="MdBlLcplSVQXjK" tvg-chno="2" group-title="肯尼亚" tvg-logo="https://i.imgur.com/mNSl2NM.png",Family TV
 https://207639.global.ssl.fastly.net/652949a03567cd3c766a21f0/live_6c33b9a069cf11eebe6363d9db657015/index.m3u8
-#EXTINF:0001 tvg-id="0obNTrGtjRCK4a" tvg-chno="3" group-title="famelack (ke) [ke] [False]" tvg-logo="", K24
+#EXTINF:-1 tvg-id="0obNTrGtjRCK4a" tvg-chno="3" group-title="肯尼亚" tvg-logo="https://i.imgur.com/SUjo6Bm.png",K24
 https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8
-#EXTINF:0001 tvg-id="dan8ztT52c5IUc" tvg-chno="4" group-title="famelack (ke) [ke] [False]" tvg-logo="", Kameme TV
+#EXTINF:-1 tvg-id="dan8ztT52c5IUc" tvg-chno="4" group-title="肯尼亚" tvg-logo="https://i.imgur.com/z0yttDX.png",Kameme TV
 https://kamemetv.co.ke/hls/ktv.m3u8
-#EXTINF:0001 tvg-id="HmimxNpLzs8JkF" tvg-chno="5" group-title="famelack (ke) [ke] [False]" tvg-logo="", Morning Cloud TV
+#EXTINF:-1 tvg-id="HmimxNpLzs8JkF" tvg-chno="5" group-title="肯尼亚" tvg-logo="https://i.imgur.com/Lxfd2ip.png",Morning Cloud TV
 https://livecdn.live247stream.com/mc/tv/playlist.m3u8
-#EXTINF:0001 tvg-id="P0cvkh2dctEa0m" tvg-chno="6" group-title="famelack (ke) [ke] [False]" tvg-logo="", PPP TV
+#EXTINF:-1 tvg-id="P0cvkh2dctEa0m" tvg-chno="6" group-title="肯尼亚" tvg-logo="https://i.imgur.com/m0Qdisc.png",PPP TV
 https://video.pppfan.com/hls/master.m3u8
-#EXTINF:0001 tvg-id="xv7XuF3Jqnre1p" tvg-chno="7" group-title="famelack (ke) [ke] [False]" tvg-logo="", YOUNIB Media TV
+#EXTINF:-1 tvg-id="xv7XuF3Jqnre1p" tvg-chno="7" group-title="肯尼亚" tvg-logo="https://i.imgur.com/LtiPOYG.jpg",YOUNIB Media TV
 https://goliveafrica.media:9998/live/6257fbe7383d6/index.m3u8

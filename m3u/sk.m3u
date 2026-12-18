@@ -1,51 +1,51 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="znmLfA83FGjwYD" tvg-chno="1" group-title="famelack (sk) [sk] [False]" tvg-logo="", Antik Info TV
+#EXTINF:-1 tvg-id="znmLfA83FGjwYD" tvg-chno="1" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/Q0qL60o.png",Antik Info TV
 https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
-#EXTINF:0001 tvg-id="Hgr2Yg9Zm1Cgi3" tvg-chno="2" group-title="famelack (sk) [sk] [False]" tvg-logo="", ducktv
+#EXTINF:-1 tvg-id="Hgr2Yg9Zm1Cgi3" tvg-chno="2" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/gRFQ35W.png",ducktv
 https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
-#EXTINF:0001 tvg-id="zFITTEqkpGb0ja" tvg-chno="3" group-title="famelack (sk) [sk] [False]" tvg-logo="", ducktv PLUS
+#EXTINF:-1 tvg-id="zFITTEqkpGb0ja" tvg-chno="3" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/RFhxfOx.png",ducktv PLUS
 https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
-#EXTINF:0001 tvg-id="Cpn6uRs6WJZHOr" tvg-chno="4" group-title="famelack (sk) [sk] [False]" tvg-logo="", HAHA TV
+#EXTINF:-1 tvg-id="Cpn6uRs6WJZHOr" tvg-chno="4" group-title="斯洛伐克" tvg-logo="",HAHA TV
 https://dash3.antik.sk/live/test_haha_tv/playlist.m3u8
-#EXTINF:0001 tvg-id="NuK9jsc16AOLPv" tvg-chno="5" group-title="famelack (sk) [sk] [False]" tvg-logo="", LifeTv
+#EXTINF:-1 tvg-id="NuK9jsc16AOLPv" tvg-chno="5" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/jO8kAY2.png",LifeTv
 https://lifetv.mpks.sk/s.m3u8
-#EXTINF:0001 tvg-id="av1TmyA06OQpHy" tvg-chno="6" group-title="famelack (sk) [sk] [False]" tvg-logo="", MTR
+#EXTINF:-1 tvg-id="av1TmyA06OQpHy" tvg-chno="6" group-title="斯洛伐克" tvg-logo="https://www.mtr.sk/img/logo-mtr-0.png",MTR
 https://cdnsk003.panaccess.com/local/Ruzomberok/index.m3u8
-#EXTINF:0001 tvg-id="s95t8oupUnsMzq" tvg-chno="7" group-title="famelack (sk) [sk] [False]" tvg-logo="", NZTV
+#EXTINF:-1 tvg-id="s95t8oupUnsMzq" tvg-chno="7" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/jGZlnzT.png",NZTV
 https://dash2.antik.sk/live/test_nove_zamky/playlist.m3u8
-#EXTINF:0001 tvg-id="wLfWojGhPQzL73" tvg-chno="8" group-title="famelack (sk) [sk] [False]" tvg-logo="", Regio TV
+#EXTINF:-1 tvg-id="wLfWojGhPQzL73" tvg-chno="8" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/WlF6tlZ.png",Regio TV
 https://dash2.antik.sk/live/test_regio_tv/playlist.m3u8
-#EXTINF:0001 tvg-id="xY2H7QjZ7lrY45" tvg-chno="9" group-title="famelack (sk) [sk] [False]" tvg-logo="", Senzi
+#EXTINF:-1 tvg-id="xY2H7QjZ7lrY45" tvg-chno="9" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/1qJMmBu.png",Senzi
 https://lb.streaming.sk/senzi/stream/playlist.m3u8
-#EXTINF:0001 tvg-id="LO7rHSgznxpZgY" tvg-chno="10" group-title="famelack (sk) [sk] [False]" tvg-logo="", Televizia Mocenok
+#EXTINF:-1 tvg-id="LO7rHSgznxpZgY" tvg-chno="10" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/psb8GxZ.png",Televizia Mocenok
 https://5ca49f2417d90.streamlock.net/mocenok/livestream/playlist.m3u8
-#EXTINF:0001 tvg-id="or5ZXEVHlJydwD" tvg-chno="11" group-title="famelack (sk) [sk] [False]" tvg-logo="", Turbo TV
+#EXTINF:-1 tvg-id="or5ZXEVHlJydwD" tvg-chno="11" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/HI7bCHq.png",Turbo TV
 https://dash3.antik.sk/live/turbo_tv_avc_25p/playlist.m3u8
-#EXTINF:0001 tvg-id="NePDHatqqYOqTp" tvg-chno="12" group-title="famelack (sk) [sk] [False]" tvg-logo="", TV Central
+#EXTINF:-1 tvg-id="NePDHatqqYOqTp" tvg-chno="12" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/LqGT8o9.png",TV Central
 https://arenasportslovakia.ddns.net/hls/cetv2.m3u8
-#EXTINF:0001 tvg-id="ulsMU1MaHTBaTP" tvg-chno="13" group-title="famelack (sk) [sk] [False]" tvg-logo="", TV DK
+#EXTINF:-1 tvg-id="ulsMU1MaHTBaTP" tvg-chno="13" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/qTOnPXe.png",TV DK
 https://5ca49f2417d90.streamlock.net/live/dolnykubin1/playlist.m3u8
-#EXTINF:0001 tvg-id="IGlZvVTDq5rH62" tvg-chno="14" group-title="famelack (sk) [sk] [False]" tvg-logo="", TV LocAll
+#EXTINF:-1 tvg-id="IGlZvVTDq5rH62" tvg-chno="14" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/xN1CJol.png",TV LocAll
 https://dash3.antik.sk/live/test_locall/playlist.m3u8
-#EXTINF:0001 tvg-id="qni5HKSQdioeNp" tvg-chno="15" group-title="famelack (sk) [sk] [True]" tvg-logo="", TV Lux
+#EXTINF:-1 tvg-id="qni5HKSQdioeNp" tvg-chno="15" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/mAMyTkq.png",TV Lux
 https://stream.tvlux.sk/luxtv/luxtv-livestream/chunklist_w617812057.m3u8
-#EXTINF:0001 tvg-id="M3lLbymxdIiXVf" tvg-chno="16" group-title="famelack (sk) [sk] [False]" tvg-logo="", TV Mistral
+#EXTINF:-1 tvg-id="M3lLbymxdIiXVf" tvg-chno="16" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/IOJ6rcb.jpeg",TV Mistral
 https://dash3.antik.sk/live/test_mistral_atktv/playlist.m3u8
-#EXTINF:0001 tvg-id="qN8X967yibchzg" tvg-chno="17" group-title="famelack (sk) [sk] [False]" tvg-logo="", TV Nitricka
+#EXTINF:-1 tvg-id="qN8X967yibchzg" tvg-chno="17" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/iwWyG1A.png",TV Nitricka
 https://dash4.antik.sk/live/test_nitricka/playlist.m3u8
-#EXTINF:0001 tvg-id="KDBDQ4u8C3aqtH" tvg-chno="18" group-title="famelack (sk) [sk] [False]" tvg-logo="", TV NRSR
+#EXTINF:-1 tvg-id="KDBDQ4u8C3aqtH" tvg-chno="18" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/hsJsu3I.png",TV NRSR
 https://n11.stv.livebox.sk/stv-tv/stv4.stream/playlist.m3u8
-#EXTINF:0001 tvg-id="1tDjHburDgCdnv" tvg-chno="19" group-title="famelack (sk) [sk] [False]" tvg-logo="", TV Panorama
+#EXTINF:-1 tvg-id="1tDjHburDgCdnv" tvg-chno="19" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/0YtCG4Y.png",TV Panorama
 https://public.live.rebit.tv/live/20750f0b-e12d-4915-a4c3-47c5db9ccbf6/main.m3u8
-#EXTINF:0001 tvg-id="s8dQmT1y3SopUY" tvg-chno="20" group-title="famelack (sk) [sk] [False]" tvg-logo="", TV Povazie
+#EXTINF:-1 tvg-id="s8dQmT1y3SopUY" tvg-chno="20" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/JRD9YIY.png",TV Povazie
 https://dash3.antik.sk/live/test_povazie/playlist.m3u8
-#EXTINF:0001 tvg-id="WVRilFjwdG21N5" tvg-chno="21" group-title="famelack (sk) [sk] [False]" tvg-logo="", TV Ruzinov
+#EXTINF:-1 tvg-id="WVRilFjwdG21N5" tvg-chno="21" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/bUGuntH.png",TV Ruzinov
 https://lb.streaming.sk/tvruzinov/stream/playlist.m3u8
-#EXTINF:0001 tvg-id="eX6VWtWd3zsQ1v" tvg-chno="22" group-title="famelack (sk) [sk] [False]" tvg-logo="", TV8
+#EXTINF:-1 tvg-id="eX6VWtWd3zsQ1v" tvg-chno="22" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/Z7URrp1.png",TV8
 https://dash3.antik.sk/live/test_osem/playlist.m3u8
-#EXTINF:0001 tvg-id="B5WV8O5RRK6OVb" tvg-chno="23" group-title="famelack (sk) [sk] [False]" tvg-logo="", TV9
+#EXTINF:-1 tvg-id="B5WV8O5RRK6OVb" tvg-chno="23" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/Sco4x8t.png",TV9
 https://dash4.antik.sk/live/test_tv9/playlist.m3u8
-#EXTINF:0001 tvg-id="lY0NSe1C5uyuBW" tvg-chno="24" group-title="famelack (sk) [sk] [False]" tvg-logo="", TVT
+#EXTINF:-1 tvg-id="lY0NSe1C5uyuBW" tvg-chno="24" group-title="斯洛伐克" tvg-logo="",TVT
 https://5ca49f2417d90.streamlock.net/live/turzovka/playlist.m3u8
-#EXTINF:0001 tvg-id="5vF3N7IdinbhWc" tvg-chno="25" group-title="famelack (sk) [sk] [False]" tvg-logo="", Zapadoslovenska TV
+#EXTINF:-1 tvg-id="5vF3N7IdinbhWc" tvg-chno="25" group-title="斯洛伐克" tvg-logo="https://i.imgur.com/D72Y1IB.png",Zapadoslovenska TV
 https://dash2.antik.sk/live/test_zapadoslovenska/playlist.m3u8

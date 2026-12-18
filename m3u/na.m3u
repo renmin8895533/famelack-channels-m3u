@@ -1,3 +1,3 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="bPZnKZBJpINge0" tvg-chno="1" group-title="famelack (na) [na] [False]" tvg-logo="", Tjil TV
+#EXTINF:-1 tvg-id="bPZnKZBJpINge0" tvg-chno="1" group-title="纳米比亚" tvg-logo="https://i.imgur.com/iBbawJ0.png",Tjil TV
 https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8

@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="eWcAacxOlAmIXH" tvg-chno="1" group-title="famelack (is) [is] [False]" tvg-logo="", K100
+#EXTINF:-1 tvg-id="eWcAacxOlAmIXH" tvg-chno="1" group-title="冰岛" tvg-logo="https://i.imgur.com/tv60ogG.png",K100
 https://k100streymi.mbl.is/beint/k100/index.m3u8
-#EXTINF:0001 tvg-id="jyTWdinG00DuQy" tvg-chno="2" group-title="famelack (is) [is] [False]" tvg-logo="", RUV
+#EXTINF:-1 tvg-id="jyTWdinG00DuQy" tvg-chno="2" group-title="冰岛" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/R%C3%9AV_ohf_2019_logo.svg/960px-R%C3%9AV_ohf_2019_logo.svg.png",RUV
 https://ruv-web-live.akamaized.net/streymi/ruverl/ruverl.m3u8
-#EXTINF:0001 tvg-id="N9DCid3vSfoS8E" tvg-chno="3" group-title="famelack (is) [is] [False]" tvg-logo="", RUV 2
+#EXTINF:-1 tvg-id="N9DCid3vSfoS8E" tvg-chno="3" group-title="冰岛" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/R%C3%9AV_2_2019_logo.svg/960px-R%C3%9AV_2_2019_logo.svg.png",RUV 2
 https://ruvlive.akamaized.net/out/v1/2ff7673de40f419fa5164498fae89089/index.m3u8
-#EXTINF:0001 tvg-id="W8Hc7h8stwrkfe" tvg-chno="4" group-title="famelack (is) [is] [False]" tvg-logo="", Visir
+#EXTINF:-1 tvg-id="W8Hc7h8stwrkfe" tvg-chno="4" group-title="冰岛" tvg-logo="https://i.imgur.com/07Vlt6i.jpg",Visir
 https://live.visir.is/hls-live/visir.smil/playlist.m3u8

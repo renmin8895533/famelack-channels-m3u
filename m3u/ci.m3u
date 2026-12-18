@@ -1,17 +1,17 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="2tp833lGzFxz2d" tvg-chno="1" group-title="famelack (ci) [ci] [False]" tvg-logo="", 7 Info
+#EXTINF:-1 tvg-id="2tp833lGzFxz2d" tvg-chno="1" group-title="科特迪瓦" tvg-logo="https://i.imgur.com/jcl1nNR.png",7 Info
 https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
-#EXTINF:0001 tvg-id="5Fpx8ElfBBDQAX" tvg-chno="2" group-title="famelack (ci) [ci] [False]" tvg-logo="", Benie TV
+#EXTINF:-1 tvg-id="5Fpx8ElfBBDQAX" tvg-chno="2" group-title="科特迪瓦" tvg-logo="https://i.imgur.com/7FXi05e.jpeg",Benie TV
 https://tv.voozmedia.fun/benietv/index.m3u8
-#EXTINF:0001 tvg-id="9pIQ8aGJ6RFrBk" tvg-chno="3" group-title="famelack (ci) [ci] [False]" tvg-logo="", Champion TV
+#EXTINF:-1 tvg-id="9pIQ8aGJ6RFrBk" tvg-chno="3" group-title="科特迪瓦" tvg-logo="https://i.imgur.com/WjHSrHN.png",Champion TV
 https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8
-#EXTINF:0001 tvg-id="UtQIu21Wfg54RO" tvg-chno="4" group-title="famelack (ci) [ci] [False]" tvg-logo="", Ivoire Channel
+#EXTINF:-1 tvg-id="UtQIu21Wfg54RO" tvg-chno="4" group-title="科特迪瓦" tvg-logo="https://i.imgur.com/gKbNqQv.png",Ivoire Channel
 https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
-#EXTINF:0001 tvg-id="tmyWgccdmOYhkf" tvg-chno="5" group-title="famelack (ci) [ci] [False]" tvg-logo="", Miracle TV+
+#EXTINF:-1 tvg-id="tmyWgccdmOYhkf" tvg-chno="5" group-title="科特迪瓦" tvg-logo="https://i.imgur.com/AQ60OYO.png",Miracle TV+
 https://strhlslb01.streamakaci.tv/str_mtv_mtv/str_mtv_multi/playlist.m3u8
-#EXTINF:0001 tvg-id="TXUC0mu2fNdDhw" tvg-chno="6" group-title="famelack (ci) [ci] [False]" tvg-logo="", NTV
+#EXTINF:-1 tvg-id="TXUC0mu2fNdDhw" tvg-chno="6" group-title="科特迪瓦" tvg-logo="https://i.imgur.com/qqLXdHz.png",NTV
 https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
-#EXTINF:0001 tvg-id="GBJpPekoZ4L9si" tvg-chno="7" group-title="famelack (ci) [ci] [False]" tvg-logo="", RTVC
+#EXTINF:-1 tvg-id="GBJpPekoZ4L9si" tvg-chno="7" group-title="科特迪瓦" tvg-logo="https://i.imgur.com/oXuSkHz.png",RTVC
 https://cdn140m.panaccess.com/HLS/RTVC/index.m3u8
-#EXTINF:0001 tvg-id="wWsqlzmnqewLvX" tvg-chno="8" group-title="famelack (ci) [ci] [False]" tvg-logo="", TV Al Bayane
+#EXTINF:-1 tvg-id="wWsqlzmnqewLvX" tvg-chno="8" group-title="科特迪瓦" tvg-logo="https://i.imgur.com/Xs9oEG8.png",TV Al Bayane
 https://api.albayane.ci/streams/tv/playlist.m3u8

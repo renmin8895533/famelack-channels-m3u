@@ -1,9 +1,9 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="82MILM604jQBn0" tvg-chno="1" group-title="famelack (cw) [cw] [False]" tvg-logo="", Bonce TV
+#EXTINF:-1 tvg-id="82MILM604jQBn0" tvg-chno="1" group-title="库拉索" tvg-logo="https://i.imgur.com/7cVkllH.png",Bonce TV
 https://seswa.bonce.tv/hls/bonceswa.m3u8
-#EXTINF:0001 tvg-id="v93ebn16BuTtbK" tvg-chno="2" group-title="famelack (cw) [cw] [False]" tvg-logo="", Hype Radio TV
+#EXTINF:-1 tvg-id="v93ebn16BuTtbK" tvg-chno="2" group-title="库拉索" tvg-logo="https://i.imgur.com/yYAW34T.png",Hype Radio TV
 https://stream.hyperadio.nl/tv/master.m3u8
-#EXTINF:0001 tvg-id="5yCz2cpTabs54O" tvg-chno="3" group-title="famelack (cw) [cw] [False]" tvg-logo="", TV Direct 13
+#EXTINF:-1 tvg-id="5yCz2cpTabs54O" tvg-chno="3" group-title="库拉索" tvg-logo="https://i.imgur.com/T2IbQqv.png",TV Direct 13
 https://oqgdrog4d4rm-hls-live.5centscdn.com/tvdirect/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:0001 tvg-id="tPLF3mRJvdIAUq" tvg-chno="4" group-title="famelack (cw) [cw] [False]" tvg-logo="", VAM TV
+#EXTINF:-1 tvg-id="tPLF3mRJvdIAUq" tvg-chno="4" group-title="库拉索" tvg-logo="https://i.imgur.com/CD1PffA.png",VAM TV
 https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8

@@ -1,253 +1,253 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="0DxYL5OpmCaJwV" tvg-chno="1" group-title="famelack (ar) [ar] [False]" tvg-logo="", 5tv
+#EXTINF:-1 tvg-id="0DxYL5OpmCaJwV" tvg-chno="1" group-title="阿根廷" tvg-logo="https://i.imgur.com/mSn7ACs.png",5tv
 https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
-#EXTINF:0001 tvg-id="OuXJk2O3QtFOgh" tvg-chno="2" group-title="famelack (ar) [ar] [False]" tvg-logo="", 24/7 Canal de Noticias
+#EXTINF:-1 tvg-id="OuXJk2O3QtFOgh" tvg-chno="2" group-title="阿根廷" tvg-logo="https://i.imgur.com/4hDCB1M.png",24/7 Canal de Noticias
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
-#EXTINF:0001 tvg-id="6TyyIy5d3GAMq5" tvg-chno="3" group-title="famelack (ar) [ar] [False]" tvg-logo="", ABTV Bariloche
+#EXTINF:-1 tvg-id="6TyyIy5d3GAMq5" tvg-chno="3" group-title="阿根廷" tvg-logo="https://i.imgur.com/l4TSfDr.png",ABTV Bariloche
 https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
-#EXTINF:0001 tvg-id="SxGvKFIOfyeJ8r" tvg-chno="4" group-title="famelack (ar) [ar] [False]" tvg-logo="", Aire de Santa Fe
+#EXTINF:-1 tvg-id="SxGvKFIOfyeJ8r" tvg-chno="4" group-title="阿根廷" tvg-logo="https://files.catbox.moe/9tm8wx.png",Aire de Santa Fe
 https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
-#EXTINF:0001 tvg-id="2dDtYKwPPHApXm" tvg-chno="5" group-title="famelack (ar) [ar] [False]" tvg-logo="", AlternaTV
+#EXTINF:-1 tvg-id="2dDtYKwPPHApXm" tvg-chno="5" group-title="阿根廷" tvg-logo="https://tv.alterna.ar/alternatv.png",AlternaTV
 https://tv.alterna.ar/web/live.m3u8
-#EXTINF:0001 tvg-id="15Vz8ZQ1vsy3Sy" tvg-chno="6" group-title="famelack (ar) [ar] [False]" tvg-logo="", Argentinisima Satelital
+#EXTINF:-1 tvg-id="15Vz8ZQ1vsy3Sy" tvg-chno="6" group-title="阿根廷" tvg-logo="https://i.imgur.com/xFgJawa.png",Argentinisima Satelital
 https://stream1.sersat.com/hls/argentinisima.m3u8
-#EXTINF:0001 tvg-id="8aOL80SsOYTuYe" tvg-chno="7" group-title="famelack (ar) [ar] [False]" tvg-logo="", Azahares Radiovisual Multimedia
+#EXTINF:-1 tvg-id="8aOL80SsOYTuYe" tvg-chno="7" group-title="阿根廷" tvg-logo="https://i.imgur.com/g1BFoSs.png",Azahares Radiovisual Multimedia
 https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
-#EXTINF:0001 tvg-id="o15OiPkM4jxoZp" tvg-chno="8" group-title="famelack (ar) [ar] [False]" tvg-logo="", Bayres TV
+#EXTINF:-1 tvg-id="o15OiPkM4jxoZp" tvg-chno="8" group-title="阿根廷" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png",Bayres TV
 https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
-#EXTINF:0001 tvg-id="SHCgFbO79Hh4Z8" tvg-chno="9" group-title="famelack (ar) [ar] [False]" tvg-logo="", Beats Radio
+#EXTINF:-1 tvg-id="SHCgFbO79Hh4Z8" tvg-chno="9" group-title="阿根廷" tvg-logo="https://i.imgur.com/zkNUO5p.png",Beats Radio
 https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
-#EXTINF:0001 tvg-id="vjx9cYbBe3zOX1" tvg-chno="10" group-title="famelack (ar) [ar] [False]" tvg-logo="", Bragado TV
+#EXTINF:-1 tvg-id="vjx9cYbBe3zOX1" tvg-chno="10" group-title="阿根廷" tvg-logo="https://i.imgur.com/xP88fKG.png",Bragado TV
 https://vivo.solumedia.com:19360/bragadato/bragadato.m3u8
-#EXTINF:0001 tvg-id="7b5TjPCfAQClP0" tvg-chno="11" group-title="famelack (ar) [ar] [False]" tvg-logo="", BVC
+#EXTINF:-1 tvg-id="7b5TjPCfAQClP0" tvg-chno="11" group-title="阿根廷" tvg-logo="https://i.imgur.com/I06TSx0.png",BVC
 https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
-#EXTINF:0001 tvg-id="E4hNnqL8PG669C" tvg-chno="12" group-title="famelack (ar) [ar] [False]" tvg-logo="", Cable Imagen Armstrong
+#EXTINF:-1 tvg-id="E4hNnqL8PG669C" tvg-chno="12" group-title="阿根廷" tvg-logo="https://i.imgur.com/U9NuJQC.png",Cable Imagen Armstrong
 https://stream.arcast.com.ar/casse/casse/playlist.m3u8
-#EXTINF:0001 tvg-id="CLWKjUa2Z9Mh15" tvg-chno="13" group-title="famelack (ar) [ar] [False]" tvg-logo="", Cadena103.TV
+#EXTINF:-1 tvg-id="CLWKjUa2Z9Mh15" tvg-chno="13" group-title="阿根廷" tvg-logo="https://i.imgur.com/vBsry35.png",Cadena103.TV
 https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8
-#EXTINF:0001 tvg-id="DpnzXicEKSJJa1" tvg-chno="14" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 2 Gualeguay
+#EXTINF:-1 tvg-id="DpnzXicEKSJJa1" tvg-chno="14" group-title="阿根廷" tvg-logo="https://i.imgur.com/TOlncyp.png",Canal 2 Gualeguay
 https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
-#EXTINF:0001 tvg-id="IWvykabh19mF8z" tvg-chno="15" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 2 Mar del Plata
+#EXTINF:-1 tvg-id="IWvykabh19mF8z" tvg-chno="15" group-title="阿根廷" tvg-logo="https://i.imgur.com/wlKFPBW.jpeg",Canal 2 Mar del Plata
 https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
-#EXTINF:0001 tvg-id="dP9dVYSF14RSuM" tvg-chno="16" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 2 Misiones
+#EXTINF:-1 tvg-id="dP9dVYSF14RSuM" tvg-chno="16" group-title="阿根廷" tvg-logo="https://i.imgur.com/YqTNXDf.png",Canal 2 Misiones
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
-#EXTINF:0001 tvg-id="VpgtgckDtqTAhJ" tvg-chno="17" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 2 NexTV Rafaela
+#EXTINF:-1 tvg-id="VpgtgckDtqTAhJ" tvg-chno="17" group-title="阿根廷" tvg-logo="https://i.imgur.com/hgj3CaR.jpeg",Canal 2 NexTV Rafaela
 https://edge.enhdtv.com/nexthd/index.m3u8
-#EXTINF:0001 tvg-id="KMxUj9qmliXrXn" tvg-chno="18" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 3 Arroyito
+#EXTINF:-1 tvg-id="KMxUj9qmliXrXn" tvg-chno="18" group-title="阿根廷" tvg-logo="https://i.imgur.com/FHVdMwg.jpeg",Canal 3 Arroyito
 https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8
-#EXTINF:0001 tvg-id="MH4oTx0ElnuqXt" tvg-chno="19" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 3 La Pampa
+#EXTINF:-1 tvg-id="MH4oTx0ElnuqXt" tvg-chno="19" group-title="阿根廷" tvg-logo="https://i.imgur.com/SsNFudZ.png",Canal 3 La Pampa
 https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
-#EXTINF:0001 tvg-id="HiSqdLo7Vz02nV" tvg-chno="20" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 3 Las Heras
+#EXTINF:-1 tvg-id="HiSqdLo7Vz02nV" tvg-chno="20" group-title="阿根廷" tvg-logo="https://i.imgur.com/bd2afET.png",Canal 3 Las Heras
 https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
-#EXTINF:0001 tvg-id="orfuIaNTEmG6BY" tvg-chno="21" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 3 Pinamar
+#EXTINF:-1 tvg-id="orfuIaNTEmG6BY" tvg-chno="21" group-title="阿根廷" tvg-logo="https://i.imgur.com/IABFaH1.png",Canal 3 Pinamar
 https://intelincloud01.com.ar/hls/cn3/index.m3u8
-#EXTINF:0001 tvg-id="kmjpquId56QTiI" tvg-chno="22" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 4 Esquel
+#EXTINF:-1 tvg-id="kmjpquId56QTiI" tvg-chno="22" group-title="阿根廷" tvg-logo="https://i.imgur.com/6kbOr16.png",Canal 4 Esquel
 https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
-#EXTINF:0001 tvg-id="D3rtXC7Gev4etZ" tvg-chno="23" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 4 Posadas
+#EXTINF:-1 tvg-id="D3rtXC7Gev4etZ" tvg-chno="23" group-title="阿根廷" tvg-logo="https://i.imgur.com/tElJr3e.png",Canal 4 Posadas
 https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8
-#EXTINF:0001 tvg-id="j1Mx0NYk5KtzPX" tvg-chno="24" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 4 San Juan
+#EXTINF:-1 tvg-id="j1Mx0NYk5KtzPX" tvg-chno="24" group-title="阿根廷" tvg-logo="https://i.imgur.com/MsCnwRA.png",Canal 4 San Juan
 https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
-#EXTINF:0001 tvg-id="5VJcSR2emAtR9y" tvg-chno="25" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 4 Teleaire
+#EXTINF:-1 tvg-id="5VJcSR2emAtR9y" tvg-chno="25" group-title="阿根廷" tvg-logo="https://i.imgur.com/XyiNvbY.png",Canal 4 Teleaire
 https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8
-#EXTINF:0001 tvg-id="UDMd7kyyZOsiGV" tvg-chno="26" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 4 Villa Dolores
+#EXTINF:-1 tvg-id="UDMd7kyyZOsiGV" tvg-chno="26" group-title="阿根廷" tvg-logo="https://i.imgur.com/ZKSnGfw.png",Canal 4 Villa Dolores
 https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8
-#EXTINF:0001 tvg-id="5btDuTFed3BZvV" tvg-chno="27" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 5 Del Pueblo
+#EXTINF:-1 tvg-id="5btDuTFed3BZvV" tvg-chno="27" group-title="阿根廷" tvg-logo="https://i.ibb.co/XzcYYMc/Canal-5-alcorta-ver.jpg",Canal 5 Del Pueblo
 https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8
-#EXTINF:0001 tvg-id="Qltnj6pxW46J3l" tvg-chno="28" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 5 Santa Fe
+#EXTINF:-1 tvg-id="Qltnj6pxW46J3l" tvg-chno="28" group-title="阿根廷" tvg-logo="https://i.imgur.com/WX0esjQ.png",Canal 5 Santa Fe
 https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
-#EXTINF:0001 tvg-id="Lp6abhRcVXYInw" tvg-chno="29" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 5 TV Chepes
+#EXTINF:-1 tvg-id="Lp6abhRcVXYInw" tvg-chno="29" group-title="阿根廷" tvg-logo="https://i.imgur.com/AzEqroq.png",Canal 5 TV Chepes
 https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8
-#EXTINF:0001 tvg-id="RjGzeK99LgjrbF" tvg-chno="30" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 6 Posadas
+#EXTINF:-1 tvg-id="RjGzeK99LgjrbF" tvg-chno="30" group-title="阿根廷" tvg-logo="https://i.imgur.com/OamBiS5.png",Canal 6 Posadas
 https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
-#EXTINF:0001 tvg-id="1Lh8QNqMEer0yM" tvg-chno="31" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 7 Jujuy
+#EXTINF:-1 tvg-id="1Lh8QNqMEer0yM" tvg-chno="31" group-title="阿根廷" tvg-logo="https://i.imgur.com/K0jk8p4.png",Canal 7 Jujuy
 https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
-#EXTINF:0001 tvg-id="k2LkhDSkZpJMsq" tvg-chno="32" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 7 Neuquen
+#EXTINF:-1 tvg-id="k2LkhDSkZpJMsq" tvg-chno="32" group-title="阿根廷" tvg-logo="https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png",Canal 7 Neuquen
 https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
-#EXTINF:0001 tvg-id="WYgIM57T6cgvaF" tvg-chno="33" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 7 Salta
+#EXTINF:-1 tvg-id="WYgIM57T6cgvaF" tvg-chno="33" group-title="阿根廷" tvg-logo="https://i.imgur.com/CudG6sl.png",Canal 7 Salta
 https://vivo.solumedia.com:19360/canal7salta/canal7salta.m3u8
-#EXTINF:0001 tvg-id="UIHReaVroSbp3f" tvg-chno="34" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 7 TV
+#EXTINF:-1 tvg-id="UIHReaVroSbp3f" tvg-chno="34" group-title="阿根廷" tvg-logo="https://i.imgur.com/iJMH0UK.png",Canal 7 TV
 https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
-#EXTINF:0001 tvg-id="Cs5KBo5YCWbQ9V" tvg-chno="35" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 9 Link
+#EXTINF:-1 tvg-id="Cs5KBo5YCWbQ9V" tvg-chno="35" group-title="阿根廷" tvg-logo="https://audios.radiosnet.com.ar/imgwikidat/img_cuerpo/canal+9+buenos+aires9.jpg",Canal 9 Link
 https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="SqghNOXg1M31wz" tvg-chno="36" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 10 Goya
+#EXTINF:-1 tvg-id="SqghNOXg1M31wz" tvg-chno="36" group-title="阿根廷" tvg-logo="https://i.ibb.co/cySdXxP/unnamed-5.png",Canal 10 Goya
 https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8
-#EXTINF:0001 tvg-id="pGg9E7GpQgpIle" tvg-chno="37" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 11 de la Costa
+#EXTINF:-1 tvg-id="pGg9E7GpQgpIle" tvg-chno="37" group-title="阿根廷" tvg-logo="https://i.imgur.com/yYExcq1.jpg",Canal 11 de la Costa
 https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
-#EXTINF:0001 tvg-id="PuW297EqMbYniL" tvg-chno="38" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 11 Machagai
+#EXTINF:-1 tvg-id="PuW297EqMbYniL" tvg-chno="38" group-title="阿根廷" tvg-logo="https://i.imgur.com/1pXrcdO.jpg",Canal 11 Machagai
 https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8
-#EXTINF:0001 tvg-id="HjPaiHXe3m9QvC" tvg-chno="39" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 12 Venado Tuerto
+#EXTINF:-1 tvg-id="HjPaiHXe3m9QvC" tvg-chno="39" group-title="阿根廷" tvg-logo="https://i.imgur.com/b93YC0V.jpeg",Canal 12 Venado Tuerto
 https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8
-#EXTINF:0001 tvg-id="1qHKipk7DPiuoD" tvg-chno="40" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 20 Villa Maria
+#EXTINF:-1 tvg-id="1qHKipk7DPiuoD" tvg-chno="40" group-title="阿根廷" tvg-logo="https://i.imgur.com/PaQH5JM.png",Canal 20 Villa Maria
 https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8
-#EXTINF:0001 tvg-id="urMZ5Xb5qp5veO" tvg-chno="41" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 21 TV
+#EXTINF:-1 tvg-id="urMZ5Xb5qp5veO" tvg-chno="41" group-title="阿根廷" tvg-logo="https://i.imgur.com/Am7yMXg.png",Canal 21 TV
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
-#EXTINF:0001 tvg-id="O7iLCv0ja7EK6w" tvg-chno="42" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 22
+#EXTINF:-1 tvg-id="O7iLCv0ja7EK6w" tvg-chno="42" group-title="阿根廷" tvg-logo="https://i.imgur.com/R4wXVxf.png",Canal 22
 https://media.cdnvid.com/public/7c3g8h159tip.m3u8
-#EXTINF:0001 tvg-id="IKwTslDp6GIv1l" tvg-chno="43" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 26
+#EXTINF:-1 tvg-id="IKwTslDp6GIv1l" tvg-chno="43" group-title="阿根廷" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png",Canal 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
-#EXTINF:0001 tvg-id="a0DjassRF4smwf" tvg-chno="44" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 50 Morteros
+#EXTINF:-1 tvg-id="a0DjassRF4smwf" tvg-chno="44" group-title="阿根廷" tvg-logo="https://i.imgur.com/IDhgBav.png",Canal 50 Morteros
 https://online.coopmorteros.coop/canal50/vivo.m3u8
-#EXTINF:0001 tvg-id="v7fuzMjUcfiKGk" tvg-chno="45" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 79 La Costa
+#EXTINF:-1 tvg-id="v7fuzMjUcfiKGk" tvg-chno="45" group-title="阿根廷" tvg-logo="https://i.imgur.com/HYuSqJy.png",Canal 79 La Costa
 https://streamconex.com:19360/lacosta/lacosta.m3u8
-#EXTINF:0001 tvg-id="2e5tE1tEuJnQJw" tvg-chno="46" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 79 Mar del Plata
+#EXTINF:-1 tvg-id="2e5tE1tEuJnQJw" tvg-chno="46" group-title="阿根廷" tvg-logo="https://files.catbox.moe/bt6ltn.jpg",Canal 79 Mar del Plata
 https://streamconex.com:19360/mardelplata/mardelplata.m3u8
-#EXTINF:0001 tvg-id="DGdrDzPisNgZkI" tvg-chno="47" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 79 Puan
+#EXTINF:-1 tvg-id="DGdrDzPisNgZkI" tvg-chno="47" group-title="阿根廷" tvg-logo="https://i.imgur.com/HYuSqJy.png",Canal 79 Puan
 https://streamconex.com:19360/puan/puan.m3u8
-#EXTINF:0001 tvg-id="MaonGrlqkdtlLv" tvg-chno="48" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 79 Santa Clara del Mar
+#EXTINF:-1 tvg-id="MaonGrlqkdtlLv" tvg-chno="48" group-title="阿根廷" tvg-logo="https://i.imgur.com/I93ypGY.png",Canal 79 Santa Clara del Mar
 https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8
-#EXTINF:0001 tvg-id="dsRy8tOTgBsAJD" tvg-chno="49" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 79 Villa Maza
+#EXTINF:-1 tvg-id="dsRy8tOTgBsAJD" tvg-chno="49" group-title="阿根廷" tvg-logo="https://i.imgur.com/HYuSqJy.png",Canal 79 Villa Maza
 https://streamconex.com:19360/villamaza/villamaza.m3u8
-#EXTINF:0001 tvg-id="16ZV6lbP1V61Qg" tvg-chno="50" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal 99 Miramar
+#EXTINF:-1 tvg-id="16ZV6lbP1V61Qg" tvg-chno="50" group-title="阿根廷" tvg-logo="https://i.imgur.com/PblsZxz.jpeg",Canal 99 Miramar
 https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
-#EXTINF:0001 tvg-id="H9rpBJnqUmZoJB" tvg-chno="51" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal Orbe 21
+#EXTINF:-1 tvg-id="H9rpBJnqUmZoJB" tvg-chno="51" group-title="阿根廷" tvg-logo="https://i.imgur.com/USD6Wn8.png",Canal Orbe 21
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
-#EXTINF:0001 tvg-id="Rexjgi9hzCbRd0" tvg-chno="52" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal Provincial
+#EXTINF:-1 tvg-id="Rexjgi9hzCbRd0" tvg-chno="52" group-title="阿根廷" tvg-logo="https://i.imgur.com/bXHHtcb.png",Canal Provincial
 https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
-#EXTINF:0001 tvg-id="lEav7DEwkvbo0f" tvg-chno="53" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal Pulpo TV
+#EXTINF:-1 tvg-id="lEav7DEwkvbo0f" tvg-chno="53" group-title="阿根廷" tvg-logo="https://new.opencaster.com/uploads/logos/logo_306_1756336707.png",Canal Pulpo TV
 https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
-#EXTINF:0001 tvg-id="cr7dUtjS9IvgbI" tvg-chno="54" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal Santa Maria
+#EXTINF:-1 tvg-id="cr7dUtjS9IvgbI" tvg-chno="54" group-title="阿根廷" tvg-logo="https://www.canalsantamaria.com.ar/images/santamaria_logo.jpg",Canal Santa Maria
 https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8
-#EXTINF:0001 tvg-id="gIVpxumuFFQfY2" tvg-chno="55" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal Showsport
+#EXTINF:-1 tvg-id="gIVpxumuFFQfY2" tvg-chno="55" group-title="阿根廷" tvg-logo="https://i.imgur.com/0L9tW3Z.png",Canal Showsport
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
-#EXTINF:0001 tvg-id="5RVA7yz4BPlJbJ" tvg-chno="56" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal TDC
+#EXTINF:-1 tvg-id="5RVA7yz4BPlJbJ" tvg-chno="56" group-title="阿根廷" tvg-logo="https://i.imgur.com/nPG38B2.png",Canal TDC
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
-#EXTINF:0001 tvg-id="TAS6xjp5V4DYwH" tvg-chno="57" group-title="famelack (ar) [ar] [False]" tvg-logo="", Canal Universidad
+#EXTINF:-1 tvg-id="TAS6xjp5V4DYwH" tvg-chno="57" group-title="阿根廷" tvg-logo="https://files.catbox.moe/n1b27y.png",Canal Universidad
 https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8
-#EXTINF:0001 tvg-id="cgvTkLP9OSObzh" tvg-chno="58" group-title="famelack (ar) [ar] [False]" tvg-logo="", Caras TV
+#EXTINF:-1 tvg-id="cgvTkLP9OSObzh" tvg-chno="58" group-title="阿根廷" tvg-logo="https://i.imgur.com/7dl4yQY.jpeg",Caras TV
 https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="vUd9BZTcBgBOm3" tvg-chno="59" group-title="famelack (ar) [ar] [False]" tvg-logo="", Catamarca TV
+#EXTINF:-1 tvg-id="vUd9BZTcBgBOm3" tvg-chno="59" group-title="阿根廷" tvg-logo="https://i.imgur.com/CEuPoqG.png",Catamarca TV
 https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
-#EXTINF:0001 tvg-id="TyUx4dR3i3hPtN" tvg-chno="60" group-title="famelack (ar) [ar] [False]" tvg-logo="", Celta TV
+#EXTINF:-1 tvg-id="TyUx4dR3i3hPtN" tvg-chno="60" group-title="阿根廷" tvg-logo="https://i.imgur.com/rwoIF4w.png",Celta TV
 https://vivo.solumedia.com:19360/celta/celta.m3u8
-#EXTINF:0001 tvg-id="YK4jerPW8Ia03w" tvg-chno="61" group-title="famelack (ar) [ar] [False]" tvg-logo="", Chaco TV
+#EXTINF:-1 tvg-id="YK4jerPW8Ia03w" tvg-chno="61" group-title="阿根廷" tvg-logo="",Chaco TV
 https://wowzasrv.chaco.gov.ar/Streamtv/chacotv/playlist.m3u8
-#EXTINF:0001 tvg-id="sYvKtrPKv77vYD" tvg-chno="62" group-title="famelack (ar) [ar] [False]" tvg-logo="", Chacra TV
+#EXTINF:-1 tvg-id="sYvKtrPKv77vYD" tvg-chno="62" group-title="阿根廷" tvg-logo="https://i.imgur.com/gy7AEfO.png",Chacra TV
 https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
-#EXTINF:0001 tvg-id="gwy1ac4V2q1IQ8" tvg-chno="63" group-title="famelack (ar) [ar] [False]" tvg-logo="", Chamame TV
+#EXTINF:-1 tvg-id="gwy1ac4V2q1IQ8" tvg-chno="63" group-title="阿根廷" tvg-logo="https://i.imgur.com/JigzJck.png",Chamame TV
 https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
-#EXTINF:0001 tvg-id="LF6pZoScIFxw9W" tvg-chno="64" group-title="famelack (ar) [ar] [False]" tvg-logo="", Ciudad TV Resistencia
+#EXTINF:-1 tvg-id="LF6pZoScIFxw9W" tvg-chno="64" group-title="阿根廷" tvg-logo="https://i.imgur.com/oL8SMTL.png",Ciudad TV Resistencia
 https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8
-#EXTINF:0001 tvg-id="4EvTOsIv6UsT6I" tvg-chno="65" group-title="famelack (ar) [ar] [False]" tvg-logo="", CNM Noticias
+#EXTINF:-1 tvg-id="4EvTOsIv6UsT6I" tvg-chno="65" group-title="阿根廷" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png",CNM Noticias
 https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
-#EXTINF:0001 tvg-id="2AGk1JCz9glYtB" tvg-chno="66" group-title="famelack (ar) [ar] [False]" tvg-logo="", Correa Radiovision
+#EXTINF:-1 tvg-id="2AGk1JCz9glYtB" tvg-chno="66" group-title="阿根廷" tvg-logo="https://i.imgur.com/bNCGzjf.jpeg",Correa Radiovision
 https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
-#EXTINF:0001 tvg-id="c2k5mg9wITshic" tvg-chno="67" group-title="famelack (ar) [ar] [False]" tvg-logo="", Corrientes TV
+#EXTINF:-1 tvg-id="c2k5mg9wITshic" tvg-chno="67" group-title="阿根廷" tvg-logo="https://i.imgur.com/7PBkvRp.png",Corrientes TV
 https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
-#EXTINF:0001 tvg-id="mrbOEcmtP5KVxY" tvg-chno="68" group-title="famelack (ar) [ar] [False]" tvg-logo="", Cosmos Tv
+#EXTINF:-1 tvg-id="mrbOEcmtP5KVxY" tvg-chno="68" group-title="阿根廷" tvg-logo="https://cdn4.fmcosmos.com/s4/2025/11/03/fmcosmos/images/15/92/159284_a18e887e336fef3bc6b188314a173ce10cbe5157966e839517e2b0428d7aed46/xs.webp",Cosmos Tv
 https://canaletaplus.com:3922/live/cosmoslive.m3u8
-#EXTINF:0001 tvg-id="9kZgL2i3JTnTNn" tvg-chno="69" group-title="famelack (ar) [ar] [False]" tvg-logo="", Cumbia Mix
+#EXTINF:-1 tvg-id="9kZgL2i3JTnTNn" tvg-chno="69" group-title="阿根廷" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6901dfd41a05195b77301d7b/b306e57e4_Logo-TV-C.png",Cumbia Mix
 https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
-#EXTINF:0001 tvg-id="WyQIvG6nRolbpZ" tvg-chno="70" group-title="famelack (ar) [ar] [False]" tvg-logo="", Disney Channel Latin America Panregional HD
+#EXTINF:-1 tvg-id="WyQIvG6nRolbpZ" tvg-chno="70" group-title="阿根廷" tvg-logo="",Disney Channel Latin America Panregional HD
 https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
-#EXTINF:0001 tvg-id="aDVjvDueowqzIg" tvg-chno="71" group-title="famelack (ar) [ar] [False]" tvg-logo="", Disney Jr. Latin America South
+#EXTINF:-1 tvg-id="aDVjvDueowqzIg" tvg-chno="71" group-title="阿根廷" tvg-logo="",Disney Jr. Latin America South
 https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-#EXTINF:0001 tvg-id="NC7SqlAIbLjEQr" tvg-chno="72" group-title="famelack (ar) [ar] [False]" tvg-logo="", Eco TV
+#EXTINF:-1 tvg-id="NC7SqlAIbLjEQr" tvg-chno="72" group-title="阿根廷" tvg-logo="https://i.imgur.com/V2ldYVd.jpg",Eco TV
 https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8
-#EXTINF:0001 tvg-id="wntm45mKoFnf41" tvg-chno="73" group-title="famelack (ar) [ar] [False]" tvg-logo="", El Gourmet Panregional
+#EXTINF:-1 tvg-id="wntm45mKoFnf41" tvg-chno="73" group-title="阿根廷" tvg-logo="",El Gourmet Panregional
 https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8
-#EXTINF:0001 tvg-id="Y8AFU7NIgn2ZOP" tvg-chno="74" group-title="famelack (ar) [ar] [False]" tvg-logo="", El Gourmet South
+#EXTINF:-1 tvg-id="Y8AFU7NIgn2ZOP" tvg-chno="74" group-title="阿根廷" tvg-logo="",El Gourmet South
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
-#EXTINF:0001 tvg-id="X9ATJYyXN8dAHC" tvg-chno="75" group-title="famelack (ar) [ar] [False]" tvg-logo="", El Trece Internacional Latin America
+#EXTINF:-1 tvg-id="X9ATJYyXN8dAHC" tvg-chno="75" group-title="阿根廷" tvg-logo="https://i.imgur.com/Vo6prbh.png",El Trece Internacional Latin America
 https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
-#EXTINF:0001 tvg-id="VX5kVJoRiCmbKU" tvg-chno="76" group-title="famelack (ar) [ar] [False]" tvg-logo="", Europa Europa
+#EXTINF:-1 tvg-id="VX5kVJoRiCmbKU" tvg-chno="76" group-title="阿根廷" tvg-logo="https://i.imgur.com/w5SOfyJ.png",Europa Europa
 https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
-#EXTINF:0001 tvg-id="MktnxFIU1yN5RA" tvg-chno="77" group-title="famelack (ar) [ar] [False]" tvg-logo="", Film & Arts
+#EXTINF:-1 tvg-id="MktnxFIU1yN5RA" tvg-chno="77" group-title="阿根廷" tvg-logo="https://i.imgur.com/ukdmEKD.png",Film & Arts
 https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8
-#EXTINF:0001 tvg-id="MzJbIfUKCeqrsU" tvg-chno="78" group-title="famelack (ar) [ar] [False]" tvg-logo="", Folcloreando TV
+#EXTINF:-1 tvg-id="MzJbIfUKCeqrsU" tvg-chno="78" group-title="阿根廷" tvg-logo="https://folcloreando.com/wp-content/uploads/elementor/thumbs/logo-qvcz16ulfxe7qqvftihvlcoku8l2hux59qcndiy3qo.png",Folcloreando TV
 https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
-#EXTINF:0001 tvg-id="4Jx43q3AoFe9Yv" tvg-chno="79" group-title="famelack (ar) [ar] [False]" tvg-logo="", Garage TV Latin America
+#EXTINF:-1 tvg-id="4Jx43q3AoFe9Yv" tvg-chno="79" group-title="阿根廷" tvg-logo="https://i.imgur.com/FqFxog1.png",Garage TV Latin America
 https://stream1.sersat.com/hls/garagetv.m3u8
-#EXTINF:0001 tvg-id="05SDuHyb6rt5nK" tvg-chno="80" group-title="famelack (ar) [ar] [False]" tvg-logo="", Itel TV Canal 2
+#EXTINF:-1 tvg-id="05SDuHyb6rt5nK" tvg-chno="80" group-title="阿根廷" tvg-logo="https://i.imgur.com/OxmpRDx.png",Itel TV Canal 2
 https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
-#EXTINF:0001 tvg-id="ijWQA3s6NT8hZx" tvg-chno="81" group-title="famelack (ar) [ar] [False]" tvg-logo="", Kpop Mix
+#EXTINF:-1 tvg-id="ijWQA3s6NT8hZx" tvg-chno="81" group-title="阿根廷" tvg-logo="https://tvomix.com/Logos/Kpopmix.png",Kpop Mix
 https://cloud.tvomix.com/KPOPMIX/index.m3u8
-#EXTINF:0001 tvg-id="sYySyZ6SawKV9K" tvg-chno="82" group-title="famelack (ar) [ar] [False]" tvg-logo="", La 100
+#EXTINF:-1 tvg-id="sYySyZ6SawKV9K" tvg-chno="82" group-title="阿根廷" tvg-logo="https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png",La 100
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
-#EXTINF:0001 tvg-id="4QXgwdYwMkY8d0" tvg-chno="83" group-title="famelack (ar) [ar] [False]" tvg-logo="", LAMIL35 TV
+#EXTINF:-1 tvg-id="4QXgwdYwMkY8d0" tvg-chno="83" group-title="阿根廷" tvg-logo="",LAMIL35 TV
 https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
-#EXTINF:0001 tvg-id="mZmnLqHFT8usTq" tvg-chno="84" group-title="famelack (ar) [ar] [False]" tvg-logo="", Litus TV
+#EXTINF:-1 tvg-id="mZmnLqHFT8usTq" tvg-chno="84" group-title="阿根廷" tvg-logo="https://i.imgur.com/QIGSf4L.png",Litus TV
 https://edge.enhdtv.com/litustv/index.m3u8
-#EXTINF:0001 tvg-id="m722eugqEbFaw2" tvg-chno="85" group-title="famelack (ar) [ar] [False]" tvg-logo="", Mas FM
+#EXTINF:-1 tvg-id="m722eugqEbFaw2" tvg-chno="85" group-title="阿根廷" tvg-logo="https://i.imgur.com/TJ4gWQM.png",Mas FM
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
-#EXTINF:0001 tvg-id="nuoLE51tcZs1oV" tvg-chno="86" group-title="famelack (ar) [ar] [False]" tvg-logo="", Mercurio Noticias
+#EXTINF:-1 tvg-id="nuoLE51tcZs1oV" tvg-chno="86" group-title="阿根廷" tvg-logo="https://i.imgur.com/sfd87LX.png",Mercurio Noticias
 https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
-#EXTINF:0001 tvg-id="hUmeKtS1x9uzCD" tvg-chno="87" group-title="famelack (ar) [ar] [True]" tvg-logo="", Metro TV
+#EXTINF:-1 tvg-id="hUmeKtS1x9uzCD" tvg-chno="87" group-title="阿根廷" tvg-logo="https://i.imgur.com/7f7M7zl.png",Metro TV
 https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
-#EXTINF:0001 tvg-id="jhtVZGk1rHoaP8" tvg-chno="88" group-title="famelack (ar) [ar] [False]" tvg-logo="", Misiones Cuatro
+#EXTINF:-1 tvg-id="jhtVZGk1rHoaP8" tvg-chno="88" group-title="阿根廷" tvg-logo="https://i.imgur.com/HXRpRlK.png",Misiones Cuatro
 https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
-#EXTINF:0001 tvg-id="yurfvvnKGexwJR" tvg-chno="89" group-title="famelack (ar) [ar] [False]" tvg-logo="", Multivision Federal
+#EXTINF:-1 tvg-id="yurfvvnKGexwJR" tvg-chno="89" group-title="阿根廷" tvg-logo="https://i.imgur.com/jX0lqy3.png",Multivision Federal
 https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
-#EXTINF:0001 tvg-id="83vfpPczQc0o3d" tvg-chno="90" group-title="famelack (ar) [ar] [False]" tvg-logo="", Neo TV
+#EXTINF:-1 tvg-id="83vfpPczQc0o3d" tvg-chno="90" group-title="阿根廷" tvg-logo="https://i.imgur.com/Xtu85tb.png",Neo TV
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
-#EXTINF:0001 tvg-id="xVaEKcGj3VuSQR" tvg-chno="91" group-title="famelack (ar) [ar] [False]" tvg-logo="", Neox TV
+#EXTINF:-1 tvg-id="xVaEKcGj3VuSQR" tvg-chno="91" group-title="阿根廷" tvg-logo="https://i.imgur.com/eIX71c9.png",Neox TV
 https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
-#EXTINF:0001 tvg-id="nCjEym27rIb7Sc" tvg-chno="92" group-title="famelack (ar) [ar] [False]" tvg-logo="", NET TV
+#EXTINF:-1 tvg-id="nCjEym27rIb7Sc" tvg-chno="92" group-title="阿根廷" tvg-logo="https://i.imgur.com/IhJ0BjF.png",NET TV
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="yzztzhg09dFhfS" tvg-chno="93" group-title="famelack (ar) [ar] [False]" tvg-logo="", NG Federal
+#EXTINF:-1 tvg-id="yzztzhg09dFhfS" tvg-chno="93" group-title="阿根廷" tvg-logo="https://i.imgur.com/lJCIqYn.png",NG Federal
 https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8
-#EXTINF:0001 tvg-id="Qr9hVGq64gpwew" tvg-chno="94" group-title="famelack (ar) [ar] [False]" tvg-logo="", Power Max Radio TV
+#EXTINF:-1 tvg-id="Qr9hVGq64gpwew" tvg-chno="94" group-title="阿根廷" tvg-logo="https://i.ibb.co/qgZLYDj/channels4-profile-6.jpg",Power Max Radio TV
 https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
-#EXTINF:0001 tvg-id="Z1F9m21kKl0zlA" tvg-chno="95" group-title="famelack (ar) [ar] [False]" tvg-logo="", PowerHD
+#EXTINF:-1 tvg-id="Z1F9m21kKl0zlA" tvg-chno="95" group-title="阿根廷" tvg-logo="https://i.imgur.com/15gMDG0.png",PowerHD
 https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
-#EXTINF:0001 tvg-id="QmvgLyo0N1bfDV" tvg-chno="96" group-title="famelack (ar) [ar] [False]" tvg-logo="", Primired
+#EXTINF:-1 tvg-id="QmvgLyo0N1bfDV" tvg-chno="96" group-title="阿根廷" tvg-logo="https://primired.vercel.app/imgs/primired-logo.png",Primired
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:0001 tvg-id="lZMchC4pPeJ7j5" tvg-chno="97" group-title="famelack (ar) [ar] [False]" tvg-logo="", Quantica TV
+#EXTINF:-1 tvg-id="lZMchC4pPeJ7j5" tvg-chno="97" group-title="阿根廷" tvg-logo="https://i.imgur.com/6f8EYC2.jpeg",Quantica TV
 https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
-#EXTINF:0001 tvg-id="Xt24rqtDs7DtGk" tvg-chno="98" group-title="famelack (ar) [ar] [False]" tvg-logo="", Radio Conexion Web TV
+#EXTINF:-1 tvg-id="Xt24rqtDs7DtGk" tvg-chno="98" group-title="阿根廷" tvg-logo="https://i.imgur.com/pXS38zo.png",Radio Conexion Web TV
 https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
-#EXTINF:0001 tvg-id="YZNJQxNPpbe4vn" tvg-chno="99" group-title="famelack (ar) [ar] [False]" tvg-logo="", Radio Realpolitik
+#EXTINF:-1 tvg-id="YZNJQxNPpbe4vn" tvg-chno="99" group-title="阿根廷" tvg-logo="https://i.imgur.com/L9KCdTX.png",Radio Realpolitik
 https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
-#EXTINF:0001 tvg-id="ZndXA4jhlJE41i" tvg-chno="100" group-title="famelack (ar) [ar] [False]" tvg-logo="", Radio TV Neuquen
+#EXTINF:-1 tvg-id="ZndXA4jhlJE41i" tvg-chno="100" group-title="阿根廷" tvg-logo="https://i.imgur.com/HXBLozl.png",Radio TV Neuquen
 https://media.neuquen.gov.ar/rtn/television/playlist.m3u8
-#EXTINF:0001 tvg-id="Hx90u1anKdO6J6" tvg-chno="101" group-title="famelack (ar) [ar] [False]" tvg-logo="", Radio UP
+#EXTINF:-1 tvg-id="Hx90u1anKdO6J6" tvg-chno="101" group-title="阿根廷" tvg-logo="https://radioup.com.ar/wp-content/uploads/2025/06/logo-radioup-footer.png",Radio UP
 https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8
-#EXTINF:0001 tvg-id="OHcrWMUWjd8Gk0" tvg-chno="102" group-title="famelack (ar) [ar] [False]" tvg-logo="", Retroclub
+#EXTINF:-1 tvg-id="OHcrWMUWjd8Gk0" tvg-chno="102" group-title="阿根廷" tvg-logo="https://i.ibb.co/5ZpmjN4/retroclub.png",Retroclub
 https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
-#EXTINF:0001 tvg-id="hsjdwZKuRgc1SI" tvg-chno="103" group-title="famelack (ar) [ar] [False]" tvg-logo="", RTN
+#EXTINF:-1 tvg-id="hsjdwZKuRgc1SI" tvg-chno="103" group-title="阿根廷" tvg-logo="https://i.imgur.com/8xqYg4C.png",RTN
 https://media.neuquen.gov.ar/rtn/television/media.m3u8
-#EXTINF:0001 tvg-id="ZVdZUGsT6T6GhO" tvg-chno="104" group-title="famelack (ar) [ar] [False]" tvg-logo="", Senillosa TV
+#EXTINF:-1 tvg-id="ZVdZUGsT6T6GhO" tvg-chno="104" group-title="阿根廷" tvg-logo="https://yt3.ggpht.com/ytc/AKedOLTrvk7gv0uCQ8QdGREqv6Rtzm4F6UMetdxKub6D=s400-c-k-c0x00ffffff-no-rj",Senillosa TV
 https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8
-#EXTINF:0001 tvg-id="rPtKuLjPt7QNrN" tvg-chno="105" group-title="famelack (ar) [ar] [False]" tvg-logo="", Sicardi TV
+#EXTINF:-1 tvg-id="rPtKuLjPt7QNrN" tvg-chno="105" group-title="阿根廷" tvg-logo="https://i.imgur.com/W2EUIL2.png",Sicardi TV
 https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
-#EXTINF:0001 tvg-id="xizVh4f6gDU2kH" tvg-chno="106" group-title="famelack (ar) [ar] [False]" tvg-logo="", Solive TV
+#EXTINF:-1 tvg-id="xizVh4f6gDU2kH" tvg-chno="106" group-title="阿根廷" tvg-logo="https://i.imgur.com/dyUxugT.png",Solive TV
 https://stmv6.voxtvhd.com.br/solivetv/solivetv/playlist.m3u8
-#EXTINF:0001 tvg-id="SSoOSkjRFo0LeQ" tvg-chno="107" group-title="famelack (ar) [ar] [False]" tvg-logo="", Space Panregional
+#EXTINF:-1 tvg-id="SSoOSkjRFo0LeQ" tvg-chno="107" group-title="阿根廷" tvg-logo="",Space Panregional
 https://cdnbarinas.tvzamora.com/space/index.m3u8
-#EXTINF:0001 tvg-id="4mdYQiNJkinqB7" tvg-chno="108" group-title="famelack (ar) [ar] [False]" tvg-logo="", T5 Satelital
+#EXTINF:-1 tvg-id="4mdYQiNJkinqB7" tvg-chno="108" group-title="阿根廷" tvg-logo="https://i.imgur.com/ZcD0rUP.png",T5 Satelital
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
-#EXTINF:0001 tvg-id="lwUs8vce39cW6q" tvg-chno="109" group-title="famelack (ar) [ar] [False]" tvg-logo="", Tele Posadas
+#EXTINF:-1 tvg-id="lwUs8vce39cW6q" tvg-chno="109" group-title="阿根廷" tvg-logo="",Tele Posadas
 https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
-#EXTINF:0001 tvg-id="QpYKoJRe3gz2P0" tvg-chno="110" group-title="famelack (ar) [ar] [False]" tvg-logo="", Telefe
+#EXTINF:-1 tvg-id="QpYKoJRe3gz2P0" tvg-chno="110" group-title="阿根廷" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png",Telefe
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8
-#EXTINF:0001 tvg-id="rMuHd71jVt63rI" tvg-chno="111" group-title="famelack (ar) [ar] [False]" tvg-logo="", Telemax
+#EXTINF:-1 tvg-id="rMuHd71jVt63rI" tvg-chno="111" group-title="阿根廷" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png",Telemax
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
-#EXTINF:0001 tvg-id="KqdPHNGkrFTBeG" tvg-chno="112" group-title="famelack (ar) [ar] [False]" tvg-logo="", Telesol
+#EXTINF:-1 tvg-id="KqdPHNGkrFTBeG" tvg-chno="112" group-title="阿根廷" tvg-logo="https://i.imgur.com/79sTxtP.png",Telesol
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
-#EXTINF:0001 tvg-id="egNKr73ijgNhlA" tvg-chno="113" group-title="famelack (ar) [ar] [False]" tvg-logo="", Telpin TV Canal 2 HD
+#EXTINF:-1 tvg-id="egNKr73ijgNhlA" tvg-chno="113" group-title="阿根廷" tvg-logo="https://i.imgur.com/qcVSZvo.png",Telpin TV Canal 2 HD
 https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8
-#EXTINF:0001 tvg-id="CrbLDK4J6DlzaV" tvg-chno="114" group-title="famelack (ar) [ar] [False]" tvg-logo="", TV Canal 72
+#EXTINF:-1 tvg-id="CrbLDK4J6DlzaV" tvg-chno="114" group-title="阿根廷" tvg-logo="https://tvcanal72.com.ar/wp-content/uploads/2022/08/LOGO-CANAL-72-1-1024x256.png",TV Canal 72
 https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
-#EXTINF:0001 tvg-id="Aq3NehcnZez39K" tvg-chno="115" group-title="famelack (ar) [ar] [False]" tvg-logo="", TV Publica Fueguina
+#EXTINF:-1 tvg-id="Aq3NehcnZez39K" tvg-chno="115" group-title="阿根廷" tvg-logo="https://i.imgur.com/4dUvFqa.png",TV Publica Fueguina
 https://nd106.republicaservers.com/hls/c8094/index.m3u8
-#EXTINF:0001 tvg-id="lz2AEaZjXqIAQp" tvg-chno="116" group-title="famelack (ar) [ar] [False]" tvg-logo="", TV Publica Marcos Paz
+#EXTINF:-1 tvg-id="lz2AEaZjXqIAQp" tvg-chno="116" group-title="阿根廷" tvg-logo="https://i.imgur.com/CRmY4Oi.png",TV Publica Marcos Paz
 https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
-#EXTINF:0001 tvg-id="EKNDDi7VGJbPZ6" tvg-chno="117" group-title="famelack (ar) [ar] [False]" tvg-logo="", TyC Sports
+#EXTINF:-1 tvg-id="EKNDDi7VGJbPZ6" tvg-chno="117" group-title="阿根廷" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",TyC Sports
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:0001 tvg-id="3ZLaMvkVe8VBbx" tvg-chno="118" group-title="famelack (ar) [ar] [False]" tvg-logo="", Unife TV
+#EXTINF:-1 tvg-id="3ZLaMvkVe8VBbx" tvg-chno="118" group-title="阿根廷" tvg-logo="https://i.imgur.com/TLM592m.png",Unife TV
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
-#EXTINF:0001 tvg-id="HowIZnmgVTXqy2" tvg-chno="119" group-title="famelack (ar) [ar] [False]" tvg-logo="", Uniteve
+#EXTINF:-1 tvg-id="HowIZnmgVTXqy2" tvg-chno="119" group-title="阿根廷" tvg-logo="https://pbs.twimg.com/profile_images/720276300888453120/a_SDOmBc_400x400.jpg",Uniteve
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
-#EXTINF:0001 tvg-id="BCglO22FLrAJM4" tvg-chno="120" group-title="famelack (ar) [ar] [False]" tvg-logo="", Urban Mix
+#EXTINF:-1 tvg-id="BCglO22FLrAJM4" tvg-chno="120" group-title="阿根廷" tvg-logo="https://tvomix.com/Logos/Urbanmix.png",Urban Mix
 https://cloud.tvomix.com/URBANMIX/index.m3u8
-#EXTINF:0001 tvg-id="Kvszrbp2Kjpk1r" tvg-chno="121" group-title="famelack (ar) [ar] [False]" tvg-logo="", Villa Mantero TV
+#EXTINF:-1 tvg-id="Kvszrbp2Kjpk1r" tvg-chno="121" group-title="阿根廷" tvg-logo="https://i.imgur.com/mmEenTm.png",Villa Mantero TV
 https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
-#EXTINF:0001 tvg-id="wwa4Rk6raNFsPZ" tvg-chno="122" group-title="famelack (ar) [ar] [False]" tvg-logo="", VIVE TV
+#EXTINF:-1 tvg-id="wwa4Rk6raNFsPZ" tvg-chno="122" group-title="阿根廷" tvg-logo="https://raw.githubusercontent.com/vivetvargentina/vive-tv/main/Logo%20512x512-04.png",VIVE TV
 https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8
-#EXTINF:0001 tvg-id="HFLT2PMog36fFQ" tvg-chno="123" group-title="famelack (ar) [ar] [False]" tvg-logo="", Xtrema Accion
+#EXTINF:-1 tvg-id="HFLT2PMog36fFQ" tvg-chno="123" group-title="阿根廷" tvg-logo="https://i.imgur.com/z5NwizH.png",Xtrema Accion
 https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
-#EXTINF:0001 tvg-id="hzA9M1g8Uiyjea" tvg-chno="124" group-title="famelack (ar) [ar] [False]" tvg-logo="", Xtrema Cartoons
+#EXTINF:-1 tvg-id="hzA9M1g8Uiyjea" tvg-chno="124" group-title="阿根廷" tvg-logo="https://i.imgur.com/X2d8y4e.png",Xtrema Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-#EXTINF:0001 tvg-id="5N50bnTr2ohfWL" tvg-chno="125" group-title="famelack (ar) [ar] [False]" tvg-logo="", Xtrema Cine Clasico
+#EXTINF:-1 tvg-id="5N50bnTr2ohfWL" tvg-chno="125" group-title="阿根廷" tvg-logo="https://i.imgur.com/j91M4Yf.png",Xtrema Cine Clasico
 https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
-#EXTINF:0001 tvg-id="tLsh4FQYcu5iT0" tvg-chno="126" group-title="famelack (ar) [ar] [False]" tvg-logo="", Xtrema Terror
+#EXTINF:-1 tvg-id="tLsh4FQYcu5iT0" tvg-chno="126" group-title="阿根廷" tvg-logo="https://i.imgur.com/FcaTUym.png",Xtrema Terror
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8

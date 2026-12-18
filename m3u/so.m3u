@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="Tw6WZiBaZrB9HH" tvg-chno="1" group-title="famelack (so) [so] [False]" tvg-logo="", Jubbaland TV
+#EXTINF:-1 tvg-id="Tw6WZiBaZrB9HH" tvg-chno="1" group-title="索马里" tvg-logo="https://i.imgur.com/SEgEYjV.png",Jubbaland TV
 https://cdn.mediavisionuk.com:9000/jubbaldntv/index.m3u8
-#EXTINF:0001 tvg-id="WZDqQ7ergmYqtD" tvg-chno="2" group-title="famelack (so) [so] [False]" tvg-logo="", Saab TV
+#EXTINF:-1 tvg-id="WZDqQ7ergmYqtD" tvg-chno="2" group-title="索马里" tvg-logo="https://i.imgur.com/JEC1J89.png",Saab TV
 https://cd198.anystream.uk:9092/iqapp/s03btv/playlist.m3u8

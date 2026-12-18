@@ -1,115 +1,115 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="ZanYJ2vfXnSlmk" tvg-chno="1" group-title="famelack (il) [il] [False]" tvg-logo="", 5Gold
+#EXTINF:-1 tvg-id="ZanYJ2vfXnSlmk" tvg-chno="1" group-title="以色列" tvg-logo="https://i.imgur.com/zFLRfXh.png",5Gold
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="H0o6v8eE0n9YMt" tvg-chno="2" group-title="famelack (il) [il] [False]" tvg-logo="", 5Live
+#EXTINF:-1 tvg-id="H0o6v8eE0n9YMt" tvg-chno="2" group-title="以色列" tvg-logo="https://i.imgur.com/0yr3yvd.png",5Live
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="t6PCF2kvsvMDhP" tvg-chno="3" group-title="famelack (il) [il] [False]" tvg-logo="", 5Max
+#EXTINF:-1 tvg-id="t6PCF2kvsvMDhP" tvg-chno="3" group-title="以色列" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png",5Max
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="KlLY27uzQ3F3g8" tvg-chno="4" group-title="famelack (il) [il] [False]" tvg-logo="", 5Plus
+#EXTINF:-1 tvg-id="KlLY27uzQ3F3g8" tvg-chno="4" group-title="以色列" tvg-logo="https://i.imgur.com/L3RA9Lv.png",5Plus
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="TSUySSswFBAHkn" tvg-chno="5" group-title="famelack (il) [il] [False]" tvg-logo="", 5Sport
+#EXTINF:-1 tvg-id="TSUySSswFBAHkn" tvg-chno="5" group-title="以色列" tvg-logo="https://i.imgur.com/dRVsB89.png",5Sport
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="me8kbxGARYR2Qj" tvg-chno="6" group-title="famelack (il) [il] [False]" tvg-logo="", 5Sport 4K
+#EXTINF:-1 tvg-id="me8kbxGARYR2Qj" tvg-chno="6" group-title="以色列" tvg-logo="https://i.imgur.com/Msfhpqd.png",5Sport 4K
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="FMv8xIVAbtYrvw" tvg-chno="7" group-title="famelack (il) [il] [False]" tvg-logo="", 5Stars
+#EXTINF:-1 tvg-id="FMv8xIVAbtYrvw" tvg-chno="7" group-title="以色列" tvg-logo="https://i.imgur.com/IQtAKIa.png",5Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="BYyWc810Nco1O9" tvg-chno="8" group-title="famelack (il) [il] [False]" tvg-logo="", A+ Kids
+#EXTINF:-1 tvg-id="BYyWc810Nco1O9" tvg-chno="8" group-title="以色列" tvg-logo="https://imgur.com/ZUVvwC0.png",A+ Kids
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="bxBN5jknhS0mp6" tvg-chno="9" group-title="famelack (il) [il] [False]" tvg-logo="", Angel TV Hebrew
+#EXTINF:-1 tvg-id="bxBN5jknhS0mp6" tvg-chno="9" group-title="以色列" tvg-logo="",Angel TV Hebrew
 https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8
-#EXTINF:0001 tvg-id="pAnUqPbUOv09Ub" tvg-chno="10" group-title="famelack (il) [il] [False]" tvg-logo="", Arutz HaYeladim
+#EXTINF:-1 tvg-id="pAnUqPbUOv09Ub" tvg-chno="10" group-title="以色列" tvg-logo="https://i.imgur.com/n1KusFW.png",Arutz HaYeladim
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="zv14uE2RmNcbXF" tvg-chno="11" group-title="famelack (il) [il] [False]" tvg-logo="", Beautyz
+#EXTINF:-1 tvg-id="zv14uE2RmNcbXF" tvg-chno="11" group-title="以色列" tvg-logo="https://cbilling-tv.app/logos/d1ac0595dc05.webp",Beautyz
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="dpKdP2YlAMxUwm" tvg-chno="12" group-title="famelack (il) [il] [False]" tvg-logo="", Channel 9
+#EXTINF:-1 tvg-id="dpKdP2YlAMxUwm" tvg-chno="12" group-title="以色列" tvg-logo="https://i.imgur.com/pttM3KQ.png",Channel 9
 https://contact.gostreaming.tv/Con-11/index.m3u8
-#EXTINF:0001 tvg-id="OxqDpNnYgAPFde" tvg-chno="13" group-title="famelack (il) [il] [False]" tvg-logo="", Channel 13
+#EXTINF:-1 tvg-id="OxqDpNnYgAPFde" tvg-chno="13" group-title="以色列" tvg-logo="https://i.imgur.com/eFM3bTq.png",Channel 13
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="SVr5DBKv8ncctB" tvg-chno="14" group-title="famelack (il) [il] [False]" tvg-logo="", Channel 16
+#EXTINF:-1 tvg-id="SVr5DBKv8ncctB" tvg-chno="14" group-title="以色列" tvg-logo="https://ch16israel.vod.immergo.tv/ch16israel/uploaded/bfbd4781-67a7-437e-8f7e-898a5cbc4ab4.png",Channel 16
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="STy5frde9udMDk" tvg-chno="15" group-title="famelack (il) [il] [False]" tvg-logo="", Channel 24
+#EXTINF:-1 tvg-id="STy5frde9udMDk" tvg-chno="15" group-title="以色列" tvg-logo="https://i.imgur.com/WLs67QI.png",Channel 24
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="Lt3uEWh9cEskPf" tvg-chno="16" group-title="famelack (il) [il] [False]" tvg-logo="", Comedy Channel
+#EXTINF:-1 tvg-id="Lt3uEWh9cEskPf" tvg-chno="16" group-title="以色列" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fc0d8109a18a4db3b585f154d32bd5b1/version/93/width/288/height/153/",Comedy Channel
 https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
-#EXTINF:0001 tvg-id="fqHFORbMltR5lg" tvg-chno="17" group-title="famelack (il) [il] [False]" tvg-logo="", Daily Drama Channel
+#EXTINF:-1 tvg-id="fqHFORbMltR5lg" tvg-chno="17" group-title="以色列" tvg-logo="https://i.imgur.com/KwiMqHN.png",Daily Drama Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="AEI25V9YUrQuzG" tvg-chno="18" group-title="famelack (il) [il] [False]" tvg-logo="", Economy Channel
+#EXTINF:-1 tvg-id="AEI25V9YUrQuzG" tvg-chno="18" group-title="以色列" tvg-logo="https://tv10.co.il/wp-content/uploads/2024/01/logotv10-1.png",Economy Channel
 https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="LNH1XStU6Atu8V" tvg-chno="19" group-title="famelack (il) [il] [False]" tvg-logo="", Eretz Nehederet
+#EXTINF:-1 tvg-id="LNH1XStU6Atu8V" tvg-chno="19" group-title="以色列" tvg-logo="https://antifriz.tv/storage/images/channel_logos/ce3919cce3112574510488fb00ec4a7a.png",Eretz Nehederet
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="ktlYRPxBcG9QHV" tvg-chno="20" group-title="famelack (il) [il] [False]" tvg-logo="", FOMO
+#EXTINF:-1 tvg-id="ktlYRPxBcG9QHV" tvg-chno="20" group-title="以色列" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/fomo-logo-1024x576.png",FOMO
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="8Nr0qRqWClGSWP" tvg-chno="21" group-title="famelack (il) [il] [False]" tvg-logo="", Foody
+#EXTINF:-1 tvg-id="8Nr0qRqWClGSWP" tvg-chno="21" group-title="以色列" tvg-logo="https://images.open-epg.com/18748363.png",Foody
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="cQo9e1nv3dH8hW" tvg-chno="22" group-title="famelack (il) [il] [False]" tvg-logo="", FreeTV Movies 10 Stars
+#EXTINF:-1 tvg-id="cQo9e1nv3dH8hW" tvg-chno="22" group-title="以色列" tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png",FreeTV Movies 10 Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="yyLnM250L7SPom" tvg-chno="23" group-title="famelack (il) [il] [False]" tvg-logo="", FreeTV Movies Feel Good
+#EXTINF:-1 tvg-id="yyLnM250L7SPom" tvg-chno="23" group-title="以色列" tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="VA3cqCrSqxmpeS" tvg-chno="24" group-title="famelack (il) [il] [False]" tvg-logo="", Hala TV
+#EXTINF:-1 tvg-id="VA3cqCrSqxmpeS" tvg-chno="24" group-title="以色列" tvg-logo="https://i.imgur.com/028M4Ew.png",Hala TV
 https://stream.panet.com/edge/halaTV/playlist.m3u8
-#EXTINF:0001 tvg-id="pQUGWp5bwsAJ2Q" tvg-chno="25" group-title="famelack (il) [il] [False]" tvg-logo="", Hidabroot
+#EXTINF:-1 tvg-id="pQUGWp5bwsAJ2Q" tvg-chno="25" group-title="以色列" tvg-logo="https://i.imgur.com/CTH4Hu2.png",Hidabroot
 https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
-#EXTINF:0001 tvg-id="ye1tX7fV9TIdI5" tvg-chno="26" group-title="famelack (il) [il] [False]" tvg-logo="", i24NEWS Arabic
+#EXTINF:-1 tvg-id="ye1tX7fV9TIdI5" tvg-chno="26" group-title="以色列" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png",i24NEWS Arabic
 https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8
-#EXTINF:0001 tvg-id="tOyBGQxDVqm1lo" tvg-chno="27" group-title="famelack (il) [il] [False]" tvg-logo="", i24NEWS English World
+#EXTINF:-1 tvg-id="tOyBGQxDVqm1lo" tvg-chno="27" group-title="以色列" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png",i24NEWS English World
 https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
-#EXTINF:0001 tvg-id="hgsDmRmks0VdPt" tvg-chno="28" group-title="famelack (il) [il] [False]" tvg-logo="", i24NEWS French
+#EXTINF:-1 tvg-id="hgsDmRmks0VdPt" tvg-chno="28" group-title="以色列" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png",i24NEWS French
 https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
-#EXTINF:0001 tvg-id="2bXbe76msjX006" tvg-chno="29" group-title="famelack (il) [il] [False]" tvg-logo="", i24NEWS Hebrew
+#EXTINF:-1 tvg-id="2bXbe76msjX006" tvg-chno="29" group-title="以色列" tvg-logo="https://www.i24news.tv/images/favicon.png",i24NEWS Hebrew
 https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
-#EXTINF:0001 tvg-id="DAN4TzoPFB8tex" tvg-chno="30" group-title="famelack (il) [il] [False]" tvg-logo="", Junior
+#EXTINF:-1 tvg-id="DAN4TzoPFB8tex" tvg-chno="30" group-title="以色列" tvg-logo="https://i.imgur.com/w8fYTnw.png",Junior
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="C4dIuiVOqNKLrn" tvg-chno="31" group-title="famelack (il) [il] [False]" tvg-logo="", Kabbalah for the People Israel
+#EXTINF:-1 tvg-id="C4dIuiVOqNKLrn" tvg-chno="31" group-title="以色列" tvg-logo="https://i.imgur.com/VxAHOgr.png",Kabbalah for the People Israel
 https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
-#EXTINF:0001 tvg-id="LhZndlIRjXe2MN" tvg-chno="32" group-title="famelack (il) [il] [False]" tvg-logo="", Kan 11
+#EXTINF:-1 tvg-id="LhZndlIRjXe2MN" tvg-chno="32" group-title="以色列" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png",Kan 11
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="sxcOVBdgNZ3j3j" tvg-chno="33" group-title="famelack (il) [il] [False]" tvg-logo="", Kan Educational
+#EXTINF:-1 tvg-id="sxcOVBdgNZ3j3j" tvg-chno="33" group-title="以色列" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/KanHinuchit.svg/960px-KanHinuchit.svg.png",Kan Educational
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="UmcRq72YoJy6Dg" tvg-chno="34" group-title="famelack (il) [il] [False]" tvg-logo="", Karaoke Channel
+#EXTINF:-1 tvg-id="UmcRq72YoJy6Dg" tvg-chno="34" group-title="以色列" tvg-logo="https://www.karaoketv.co.il/images/logo.png",Karaoke Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="Y1iibzqBP4JtcH" tvg-chno="35" group-title="famelack (il) [il] [False]" tvg-logo="", Keshet 12
+#EXTINF:-1 tvg-id="Y1iibzqBP4JtcH" tvg-chno="35" group-title="以色列" tvg-logo="",Keshet 12
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="pXFYh4j5PohrH6" tvg-chno="36" group-title="famelack (il) [il] [False]" tvg-logo="", Knesset Channel
+#EXTINF:-1 tvg-id="pXFYh4j5PohrH6" tvg-chno="36" group-title="以色列" tvg-logo="https://i.imgur.com/QXB1jv8.png",Knesset Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="VbZ8w3CB16yED3" tvg-chno="37" group-title="famelack (il) [il] [False]" tvg-logo="", Logi
+#EXTINF:-1 tvg-id="VbZ8w3CB16yED3" tvg-chno="37" group-title="以色列" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/logi-logo-1024x1024.png",Logi
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="hbcJB1RCRT6pmz" tvg-chno="38" group-title="famelack (il) [il] [False]" tvg-logo="", Makan 33
+#EXTINF:-1 tvg-id="hbcJB1RCRT6pmz" tvg-chno="38" group-title="以色列" tvg-logo="https://i.imgur.com/RVtQTed.png",Makan 33
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="lNcF5Y9hAvbzcT" tvg-chno="39" group-title="famelack (il) [il] [False]" tvg-logo="", Music IL
+#EXTINF:-1 tvg-id="lNcF5Y9hAvbzcT" tvg-chno="39" group-title="以色列" tvg-logo="https://i.imgur.com/tTVOc31.png",Music IL
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="9JfMUyW3Js7KeX" tvg-chno="40" group-title="famelack (il) [il] [False]" tvg-logo="", Now 14
+#EXTINF:-1 tvg-id="9JfMUyW3Js7KeX" tvg-chno="40" group-title="以色列" tvg-logo="https://i.imgur.com/Iq2Kb69.png",Now 14
 https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="U0Luj4dEMgU1Sf" tvg-chno="41" group-title="famelack (il) [il] [False]" tvg-logo="", One
+#EXTINF:-1 tvg-id="U0Luj4dEMgU1Sf" tvg-chno="41" group-title="以色列" tvg-logo="",One
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="Fj8CbrX1zlNIod" tvg-chno="42" group-title="famelack (il) [il] [False]" tvg-logo="", One 2
+#EXTINF:-1 tvg-id="Fj8CbrX1zlNIod" tvg-chno="42" group-title="以色列" tvg-logo="https://i.imgur.com/JQLhYEs.png",One 2
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="SZbaO00DHVYGe5" tvg-chno="43" group-title="famelack (il) [il] [False]" tvg-logo="", One Doco
+#EXTINF:-1 tvg-id="SZbaO00DHVYGe5" tvg-chno="43" group-title="以色列" tvg-logo="https://images.open-epg.com/18748370.png",One Doco
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="I1rQEVXUzGVOkd" tvg-chno="44" group-title="famelack (il) [il] [False]" tvg-logo="", One Edge
+#EXTINF:-1 tvg-id="I1rQEVXUzGVOkd" tvg-chno="44" group-title="以色列" tvg-logo="https://images.open-epg.com/x1761.png",One Edge
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="ciCA6ddv9ePCi9" tvg-chno="45" group-title="famelack (il) [il] [False]" tvg-logo="", Patefona TV
+#EXTINF:-1 tvg-id="ciCA6ddv9ePCi9" tvg-chno="45" group-title="以色列" tvg-logo="https://patefona.com/img/icon-512.png",Patefona TV
 https://tv.patefona.com/tv/live.m3u8
-#EXTINF:0001 tvg-id="s6KqEYALMNuA7D" tvg-chno="46" group-title="famelack (il) [il] [False]" tvg-logo="", Pele
+#EXTINF:-1 tvg-id="s6KqEYALMNuA7D" tvg-chno="46" group-title="以色列" tvg-logo="https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png",Pele
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="Hxae52Aj0AzH2Z" tvg-chno="47" group-title="famelack (il) [il] [False]" tvg-logo="", Reality Channel
+#EXTINF:-1 tvg-id="Hxae52Aj0AzH2Z" tvg-chno="47" group-title="以色列" tvg-logo="https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png",Reality Channel
 https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8
-#EXTINF:0001 tvg-id="PwxX5MC0nS0V8n" tvg-chno="48" group-title="famelack (il) [il] [False]" tvg-logo="", Savri Maranan
+#EXTINF:-1 tvg-id="PwxX5MC0nS0V8n" tvg-chno="48" group-title="以色列" tvg-logo="https://antifriz.tv/storage/images/channel_logos/bc02989685ba135777c0821ef835e4bb.png",Savri Maranan
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="tHJWXIh983bKTp" tvg-chno="49" group-title="famelack (il) [il] [False]" tvg-logo="", Shelanu.TV
+#EXTINF:-1 tvg-id="tHJWXIh983bKTp" tvg-chno="49" group-title="以色列" tvg-logo="https://i.imgur.com/UVz2Ojq.png",Shelanu.TV
 https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8
-#EXTINF:0001 tvg-id="MGCoP3JrIwAZLl" tvg-chno="50" group-title="famelack (il) [il] [False]" tvg-logo="", The Israeli Network
+#EXTINF:-1 tvg-id="MGCoP3JrIwAZLl" tvg-chno="50" group-title="以色列" tvg-logo="https://i.imgur.com/wOsArb9.png",The Israeli Network
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="UdC2PI8zBRDRg1" tvg-chno="51" group-title="famelack (il) [il] [False]" tvg-logo="", Vacation Channel
+#EXTINF:-1 tvg-id="UdC2PI8zBRDRg1" tvg-chno="51" group-title="以色列" tvg-logo="https://static.g-cdn.app/streams/vacation-channel-il-hd.png",Vacation Channel
 https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index_2.m3u8
-#EXTINF:0001 tvg-id="BCB3d3cZbppqn7" tvg-chno="52" group-title="famelack (il) [il] [False]" tvg-logo="", Vamos
+#EXTINF:-1 tvg-id="BCB3d3cZbppqn7" tvg-chno="52" group-title="以色列" tvg-logo="https://antifriz.tv/storage/images/channel_logos/111d3098412cb6a5441bd9357cd16802.png",Vamos
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="1NBj5Vy5zIOOtQ" tvg-chno="53" group-title="famelack (il) [il] [False]" tvg-logo="", Viva Istanbul
+#EXTINF:-1 tvg-id="1NBj5Vy5zIOOtQ" tvg-chno="53" group-title="以色列" tvg-logo="https://cdn.epg.one/img2/88006.png",Viva Istanbul
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="jgnDMGs6YwBwIs" tvg-chno="54" group-title="famelack (il) [il] [False]" tvg-logo="", Viva Telenovelas
+#EXTINF:-1 tvg-id="jgnDMGs6YwBwIs" tvg-chno="54" group-title="以色列" tvg-logo="https://static.g-cdn.app/streams/viva-il.png",Viva Telenovelas
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="o2WccnI2GeknPt" tvg-chno="55" group-title="famelack (il) [il] [False]" tvg-logo="", Yalduti
+#EXTINF:-1 tvg-id="o2WccnI2GeknPt" tvg-chno="55" group-title="以色列" tvg-logo="https://i.imgur.com/gzEiHXT.png",Yalduti
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="STzHn0h1yGhErj" tvg-chno="56" group-title="famelack (il) [il] [False]" tvg-logo="", Yalduti Songs
+#EXTINF:-1 tvg-id="STzHn0h1yGhErj" tvg-chno="56" group-title="以色列" tvg-logo="https://i.imgur.com/cAo4Npm.png",Yalduti Songs
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="qkuXLWkZ7LQFpL" tvg-chno="57" group-title="famelack (il) [il] [False]" tvg-logo="", Yoyo
+#EXTINF:-1 tvg-id="qkuXLWkZ7LQFpL" tvg-chno="57" group-title="以色列" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/yoyo-logo.png",Yoyo
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8

@@ -1,15 +1,15 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="JzWuJRhbU4cnog" tvg-chno="1" group-title="famelack (uy) [uy] [False]" tvg-logo="", Canal ALMA
+#EXTINF:-1 tvg-id="JzWuJRhbU4cnog" tvg-chno="1" group-title="乌拉圭" tvg-logo="https://i.imgur.com/rB7iFUF.jpg",Canal ALMA
 https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
-#EXTINF:0001 tvg-id="R3tfe3EU9e9tEc" tvg-chno="2" group-title="famelack (uy) [uy] [False]" tvg-logo="", Canal Mas
+#EXTINF:-1 tvg-id="R3tfe3EU9e9tEc" tvg-chno="2" group-title="乌拉圭" tvg-logo="https://i.imgur.com/gs1L1mW.png",Canal Mas
 https://canalmasuruguay.com/hls/master-abr.m3u8
-#EXTINF:0001 tvg-id="TyxS0DwDeprIWG" tvg-chno="3" group-title="famelack (uy) [uy] [False]" tvg-logo="", Canal Once Plus
+#EXTINF:-1 tvg-id="TyxS0DwDeprIWG" tvg-chno="3" group-title="乌拉圭" tvg-logo="https://i.imgur.com/TYiMGUD.png",Canal Once Plus
 https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
-#EXTINF:0001 tvg-id="uHViOo5d39xnRQ" tvg-chno="4" group-title="famelack (uy) [uy] [False]" tvg-logo="", Desde El Sur TV
+#EXTINF:-1 tvg-id="uHViOo5d39xnRQ" tvg-chno="4" group-title="乌拉圭" tvg-logo="https://i.imgur.com/y3vNkEU.jpeg",Desde El Sur TV
 https://stmv.gmpro.top/surtv/surtv/playlist.m3u8
-#EXTINF:0001 tvg-id="ZE3E78Hpvb2vIk" tvg-chno="5" group-title="famelack (uy) [uy] [False]" tvg-logo="", La Elegida Television
+#EXTINF:-1 tvg-id="ZE3E78Hpvb2vIk" tvg-chno="5" group-title="乌拉圭" tvg-logo="https://i.imgur.com/zdrbjDc.png",La Elegida Television
 https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8
-#EXTINF:0001 tvg-id="kgpmgnzA2u489W" tvg-chno="6" group-title="famelack (uy) [uy] [False]" tvg-logo="", Mision Vida TV
+#EXTINF:-1 tvg-id="kgpmgnzA2u489W" tvg-chno="6" group-title="乌拉圭" tvg-logo="https://i.imgur.com/8JgBuTm.png",Mision Vida TV
 https://5bf8041cb3fed.streamlock.net/zoefm/zoefm/playlist.m3u8
-#EXTINF:0001 tvg-id="wlcwrEcunpbD52" tvg-chno="7" group-title="famelack (uy) [uy] [False]" tvg-logo="", TV Universal Uruguay
+#EXTINF:-1 tvg-id="wlcwrEcunpbD52" tvg-chno="7" group-title="乌拉圭" tvg-logo="https://i.imgur.com/KD4aZ7W.jpeg",TV Universal Uruguay
 https://stream.universal.org.uy/hls/0/stream.m3u8

@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="GhPgMfQiSel48D" tvg-chno="1" group-title="famelack (gu) [gu] [False]" tvg-logo="", Star 101 FM
+#EXTINF:-1 tvg-id="GhPgMfQiSel48D" tvg-chno="1" group-title="关岛" tvg-logo="https://star101.gu/images/fb_icon.jpg",Star 101 FM
 https://live2.tensila.com/knut-v-1.choice/hls/master.m3u8
-#EXTINF:0001 tvg-id="Q7TfStWiYLe5Hr" tvg-chno="2" group-title="famelack (gu) [gu] [False]" tvg-logo="", ThePOINT
+#EXTINF:-1 tvg-id="Q7TfStWiYLe5Hr" tvg-chno="2" group-title="关岛" tvg-logo="https://i.imgur.com/68I7TWw.png",ThePOINT
 https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8

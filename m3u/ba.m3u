@@ -1,11 +1,11 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="1mg1i4tpsnA6yL" tvg-chno="1" group-title="famelack (ba) [ba] [False]" tvg-logo="", Malta
+#EXTINF:-1 tvg-id="1mg1i4tpsnA6yL" tvg-chno="1" group-title="波斯尼亚和黑塞哥维那" tvg-logo="",Malta
 https://webtvstream.bhtelecom.ba/malta.m3u8
-#EXTINF:0001 tvg-id="EVEWwSdKrqOAA0" tvg-chno="2" group-title="famelack (ba) [ba] [False]" tvg-logo="", Newsmax Balkans
+#EXTINF:-1 tvg-id="EVEWwSdKrqOAA0" tvg-chno="2" group-title="波斯尼亚和黑塞哥维那" tvg-logo="https://i.imgur.com/BXFPz8c.png",Newsmax Balkans
 https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8
-#EXTINF:0001 tvg-id="V8QFLQrHQiMeTN" tvg-chno="3" group-title="famelack (ba) [ba] [False]" tvg-logo="", RTRS plus
+#EXTINF:-1 tvg-id="V8QFLQrHQiMeTN" tvg-chno="3" group-title="波斯尼亚和黑塞哥维那" tvg-logo="https://i.imgur.com/k06WvYl.png",RTRS plus
 https://pluslive.rtrs.tv/plus/plus/playlist.m3u8
-#EXTINF:0001 tvg-id="ZZiuO9trJGMIcY" tvg-chno="4" group-title="famelack (ba) [ba] [False]" tvg-logo="", RTV HB
+#EXTINF:-1 tvg-id="ZZiuO9trJGMIcY" tvg-chno="4" group-title="波斯尼亚和黑塞哥维那" tvg-logo="https://i.imgur.com/6FNL8Iv.png",RTV HB
 https://prd-hometv-live-open.spectar.tv/ERO_1_083/playlist.m3u8
-#EXTINF:0001 tvg-id="1dAwlMTYk4YTyJ" tvg-chno="5" group-title="famelack (ba) [ba] [False]" tvg-logo="", Televizija 5
+#EXTINF:-1 tvg-id="1dAwlMTYk4YTyJ" tvg-chno="5" group-title="波斯尼亚和黑塞哥维那" tvg-logo="https://i.imgur.com/znpvJys.png",Televizija 5
 https://balkanmedia.dynu.net/hls/tv5web.m3u8

@@ -1,307 +1,307 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="svGY8beXjWs2oE" tvg-chno="1" group-title="famelack (fr) [fr] [False]" tvg-logo="", 6ter
+#EXTINF:-1 tvg-id="svGY8beXjWs2oE" tvg-chno="1" group-title="法国" tvg-logo="https://i.imgur.com/2nd5Cox.png",6ter
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="AMeDIN6ZalOnOD" tvg-chno="2" group-title="famelack (fr) [fr] [False]" tvg-logo="", AB1
+#EXTINF:-1 tvg-id="AMeDIN6ZalOnOD" tvg-chno="2" group-title="法国" tvg-logo="https://i.imgur.com/9C7UsOe.png",AB1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="AlRpkiRABso6U6" tvg-chno="3" group-title="famelack (fr) [fr] [False]" tvg-logo="", Action
+#EXTINF:-1 tvg-id="AlRpkiRABso6U6" tvg-chno="3" group-title="法国" tvg-logo="https://i.imgur.com/Zv9VsVq.png",Action
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="yjR0KcAL5erp0S" tvg-chno="4" group-title="famelack (fr) [fr] [False]" tvg-logo="", ADN TV+
+#EXTINF:-1 tvg-id="yjR0KcAL5erp0S" tvg-chno="4" group-title="法国" tvg-logo="https://i.imgur.com/HQZQyWt.png",ADN TV+
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
-#EXTINF:0001 tvg-id="JzlPxfMfmeouYm" tvg-chno="5" group-title="famelack (fr) [fr] [False]" tvg-logo="", Africa 24
+#EXTINF:-1 tvg-id="JzlPxfMfmeouYm" tvg-chno="5" group-title="法国" tvg-logo="https://africa24tv.com/wp-content/uploads/2021/09/logo.png",Africa 24
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
-#EXTINF:0001 tvg-id="QzSkQCeFOqXwg8" tvg-chno="6" group-title="famelack (fr) [fr] [False]" tvg-logo="", Africa 24 English
+#EXTINF:-1 tvg-id="QzSkQCeFOqXwg8" tvg-chno="6" group-title="法国" tvg-logo="https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png",Africa 24 English
 https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
-#EXTINF:0001 tvg-id="FsR4OMNuaQ7RDi" tvg-chno="7" group-title="famelack (fr) [fr] [False]" tvg-logo="", Africa 24 Sport
+#EXTINF:-1 tvg-id="FsR4OMNuaQ7RDi" tvg-chno="7" group-title="法国" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1",Africa 24 Sport
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
-#EXTINF:0001 tvg-id="Gmuy6SpwOogHJz" tvg-chno="8" group-title="famelack (fr) [fr] [False]" tvg-logo="", Africanews English
+#EXTINF:-1 tvg-id="Gmuy6SpwOogHJz" tvg-chno="8" group-title="法国" tvg-logo="https://a.jsrdn.com/hls/22886/africanews/extras/1080_logo.png",Africanews English
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
-#EXTINF:0001 tvg-id="JYn1ySxy92KPFz" tvg-chno="9" group-title="famelack (fr) [fr] [False]" tvg-logo="", Africanews French
+#EXTINF:-1 tvg-id="JYn1ySxy92KPFz" tvg-chno="9" group-title="法国" tvg-logo="https://i.imgur.com/5UxU4zc.png",Africanews French
 https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
-#EXTINF:0001 tvg-id="ch4ccsCUwavkz5" tvg-chno="10" group-title="famelack (fr) [fr] [False]" tvg-logo="", Air Connect TV
+#EXTINF:-1 tvg-id="ch4ccsCUwavkz5" tvg-chno="10" group-title="法国" tvg-logo="",Air Connect TV
 https://tv.airconnectradio.com/live.m3u8
-#EXTINF:0001 tvg-id="Fc5hpz0dRxh3M6" tvg-chno="11" group-title="famelack (fr) [fr] [False]" tvg-logo="", Alpe d'Huez TV
+#EXTINF:-1 tvg-id="Fc5hpz0dRxh3M6" tvg-chno="11" group-title="法国" tvg-logo="https://i.imgur.com/090tCQ5.png",Alpe d'Huez TV
 https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
-#EXTINF:0001 tvg-id="sqyRj6w6s9a5QQ" tvg-chno="12" group-title="famelack (fr) [fr] [False]" tvg-logo="", Animaux
+#EXTINF:-1 tvg-id="sqyRj6w6s9a5QQ" tvg-chno="12" group-title="法国" tvg-logo="https://i.imgur.com/FM9FVAG.png",Animaux
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="VMCmeG0FLaHmw1" tvg-chno="13" group-title="famelack (fr) [fr] [True]" tvg-logo="", arte
+#EXTINF:-1 tvg-id="VMCmeG0FLaHmw1" tvg-chno="13" group-title="法国" tvg-logo="https://i.imgur.com/ecXMjNl.png",arte
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="JnFnH1wjym57lB" tvg-chno="14" group-title="famelack (fr) [fr] [False]" tvg-logo="", Automoto la chaine
+#EXTINF:-1 tvg-id="JnFnH1wjym57lB" tvg-chno="14" group-title="法国" tvg-logo="https://i.imgur.com/ebf2uc7.png",Automoto la chaine
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="cGjSaev20uBBta" tvg-chno="15" group-title="famelack (fr) [fr] [False]" tvg-logo="", Banijay Mr Bean Animé
+#EXTINF:-1 tvg-id="cGjSaev20uBBta" tvg-chno="15" group-title="法国" tvg-logo="",Banijay Mr Bean Animé
 https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
-#EXTINF:0001 tvg-id="43AnT98rvIMgpF" tvg-chno="16" group-title="famelack (fr) [fr] [False]" tvg-logo="", BBC Top Gear France
+#EXTINF:-1 tvg-id="43AnT98rvIMgpF" tvg-chno="16" group-title="法国" tvg-logo="",BBC Top Gear France
 https://amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="dLIAh0rLx7c8Gx" tvg-chno="17" group-title="famelack (fr) [fr] [False]" tvg-logo="", Beyblade
+#EXTINF:-1 tvg-id="dLIAh0rLx7c8Gx" tvg-chno="17" group-title="法国" tvg-logo="",Beyblade
 https://amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladefr-rakutenfr/playlist.m3u8
-#EXTINF:0001 tvg-id="ZtRuovvoPbor1F" tvg-chno="18" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM Alsace
+#EXTINF:-1 tvg-id="ZtRuovvoPbor1F" tvg-chno="18" group-title="法国" tvg-logo="https://i.imgur.com/iRsbEpg.png",BFM Alsace
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="D2NSPfcewUnhFP" tvg-chno="19" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM Business
+#EXTINF:-1 tvg-id="D2NSPfcewUnhFP" tvg-chno="19" group-title="法国" tvg-logo="https://i.imgur.com/psqIHn4.png",BFM Business
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="DDHvr3WgGOizR0" tvg-chno="20" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM Cote d'Azur
+#EXTINF:-1 tvg-id="DDHvr3WgGOizR0" tvg-chno="20" group-title="法国" tvg-logo="https://i.imgur.com/iiVFvIw.png",BFM Cote d'Azur
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="zkM4VXMgzSDMPu" tvg-chno="21" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM DICI Alpes du Sud
+#EXTINF:-1 tvg-id="zkM4VXMgzSDMPu" tvg-chno="21" group-title="法国" tvg-logo="https://i.imgur.com/bV77l68.png",BFM DICI Alpes du Sud
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="QtM3ILpKuNXe1a" tvg-chno="22" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM DICI Haute-Provence
+#EXTINF:-1 tvg-id="QtM3ILpKuNXe1a" tvg-chno="22" group-title="法国" tvg-logo="https://i.imgur.com/bV77l68.png",BFM DICI Haute-Provence
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="WucjCDNL3FGULj" tvg-chno="23" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM Grand Lille
+#EXTINF:-1 tvg-id="WucjCDNL3FGULj" tvg-chno="23" group-title="法国" tvg-logo="https://i.imgur.com/HE5xP0r.png",BFM Grand Lille
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="KVXvrmoKjSKBbq" tvg-chno="24" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM Grand Littoral
+#EXTINF:-1 tvg-id="KVXvrmoKjSKBbq" tvg-chno="24" group-title="法国" tvg-logo="https://i.imgur.com/j7F9MwH.png",BFM Grand Littoral
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="em6QeVMfYDr0B0" tvg-chno="25" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM Grands Reportages
+#EXTINF:-1 tvg-id="em6QeVMfYDr0B0" tvg-chno="25" group-title="法国" tvg-logo="",BFM Grands Reportages
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_GRANDSREPORTAGES/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="QdwgxpSy3GxyBy" tvg-chno="26" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM Lyon
+#EXTINF:-1 tvg-id="QdwgxpSy3GxyBy" tvg-chno="26" group-title="法国" tvg-logo="https://i.imgur.com/0uiiZRo.png",BFM Lyon
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="c1JGnuOB8pCEI9" tvg-chno="27" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM Marseille
+#EXTINF:-1 tvg-id="c1JGnuOB8pCEI9" tvg-chno="27" group-title="法国" tvg-logo="https://i.imgur.com/h7t0l6q.png",BFM Marseille
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="cUhHOnv9aj6JeQ" tvg-chno="28" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM Normandie
+#EXTINF:-1 tvg-id="cUhHOnv9aj6JeQ" tvg-chno="28" group-title="法国" tvg-logo="https://i.imgur.com/WWWQ44G.png",BFM Normandie
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="oMWoXuzyayZcUr" tvg-chno="29" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM Tech & Co
+#EXTINF:-1 tvg-id="oMWoXuzyayZcUr" tvg-chno="29" group-title="法国" tvg-logo="https://i.imgur.com/FQ0FpXV.png",BFM Tech & Co
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="su9d0YBQVTBx5Z" tvg-chno="30" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM TV
+#EXTINF:-1 tvg-id="su9d0YBQVTBx5Z" tvg-chno="30" group-title="法国" tvg-logo="https://i.imgur.com/YJCcczD.png",BFM TV
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="9Y7R2SqI8bBKlS" tvg-chno="31" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM Var
+#EXTINF:-1 tvg-id="9Y7R2SqI8bBKlS" tvg-chno="31" group-title="法国" tvg-logo="https://i.imgur.com/vp1oVj3.png",BFM Var
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&start=LIVE
-#EXTINF:0001 tvg-id="8sVssR2O9ofmMl" tvg-chno="32" group-title="famelack (fr) [fr] [False]" tvg-logo="", BFM2
+#EXTINF:-1 tvg-id="8sVssR2O9ofmMl" tvg-chno="32" group-title="法国" tvg-logo="https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg",BFM2
 https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
-#EXTINF:0001 tvg-id="9liJNhs1fNC6iE" tvg-chno="33" group-title="famelack (fr) [fr] [False]" tvg-logo="", Brionnais TV
+#EXTINF:-1 tvg-id="9liJNhs1fNC6iE" tvg-chno="33" group-title="法国" tvg-logo="https://i.imgur.com/y94bhqX.jpg",Brionnais TV
 https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
-#EXTINF:0001 tvg-id="e6zUF4j3Utw6KG" tvg-chno="34" group-title="famelack (fr) [fr] [False]" tvg-logo="", C Star
+#EXTINF:-1 tvg-id="e6zUF4j3Utw6KG" tvg-chno="34" group-title="法国" tvg-logo="https://i.imgur.com/w4kAX1V.png",C Star
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="bOhMEpvHNwuNr8" tvg-chno="35" group-title="famelack (fr) [fr] [False]" tvg-logo="", Caillou
+#EXTINF:-1 tvg-id="bOhMEpvHNwuNr8" tvg-chno="35" group-title="法国" tvg-logo="https://i.imgur.com/RgKaoe4.png",Caillou
 https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
-#EXTINF:0001 tvg-id="tiXtRLicL19CEx" tvg-chno="36" group-title="famelack (fr) [fr] [False]" tvg-logo="", Cannes Lerins TV
+#EXTINF:-1 tvg-id="tiXtRLicL19CEx" tvg-chno="36" group-title="法国" tvg-logo="https://i.imgur.com/atlgnum.png",Cannes Lerins TV
 https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
-#EXTINF:0001 tvg-id="SyDvJ95qRIEQ4K" tvg-chno="37" group-title="famelack (fr) [fr] [False]" tvg-logo="", Chasse & Peche
+#EXTINF:-1 tvg-id="SyDvJ95qRIEQ4K" tvg-chno="37" group-title="法国" tvg-logo="https://i.imgur.com/ZIS2ZQ1.png",Chasse & Peche
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="6h59DxtixgipIc" tvg-chno="38" group-title="famelack (fr) [fr] [False]" tvg-logo="", Cine Nanar
+#EXTINF:-1 tvg-id="6h59DxtixgipIc" tvg-chno="38" group-title="法国" tvg-logo="https://i.imgur.com/YnUZd3W.png",Cine Nanar
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="YhR4TNuGJkq8Se" tvg-chno="39" group-title="famelack (fr) [fr] [False]" tvg-logo="", Cine Western
+#EXTINF:-1 tvg-id="YhR4TNuGJkq8Se" tvg-chno="39" group-title="法国" tvg-logo="https://i.imgur.com/tteOFkL.png",Cine Western
 https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
-#EXTINF:0001 tvg-id="NpadzRZ0giqp6N" tvg-chno="40" group-title="famelack (fr) [fr] [True]" tvg-logo="", CNews
+#EXTINF:-1 tvg-id="NpadzRZ0giqp6N" tvg-chno="40" group-title="法国" tvg-logo="https://i.imgur.com/sSNhk2g.png",CNews
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="qYSMSKqnZIIWoO" tvg-chno="41" group-title="famelack (fr) [fr] [False]" tvg-logo="", Comedy Central
+#EXTINF:-1 tvg-id="qYSMSKqnZIIWoO" tvg-chno="41" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="DS99eDY5bUGp15" tvg-chno="42" group-title="famelack (fr) [fr] [False]" tvg-logo="", Crime District
+#EXTINF:-1 tvg-id="DS99eDY5bUGp15" tvg-chno="42" group-title="法国" tvg-logo="https://i.imgur.com/WQJ6Lbk.png",Crime District
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="4TFbQdQIR6USV5" tvg-chno="43" group-title="famelack (fr) [fr] [False]" tvg-logo="", DBM TV
+#EXTINF:-1 tvg-id="4TFbQdQIR6USV5" tvg-chno="43" group-title="法国" tvg-logo="https://i.imgur.com/ab6p2SW.png",DBM TV
 https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
-#EXTINF:0001 tvg-id="WxYEpzQmBTG6Du" tvg-chno="44" group-title="famelack (fr) [fr] [False]" tvg-logo="", Drive TV
+#EXTINF:-1 tvg-id="WxYEpzQmBTG6Du" tvg-chno="44" group-title="法国" tvg-logo="",Drive TV
 https://amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="4pzl6d1ofUzpIB" tvg-chno="45" group-title="famelack (fr) [fr] [False]" tvg-logo="", Emotion L
+#EXTINF:-1 tvg-id="4pzl6d1ofUzpIB" tvg-chno="45" group-title="法国" tvg-logo="https://i.imgur.com/MP34aaj.png",Emotion L
 https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
-#EXTINF:0001 tvg-id="x5fWrafkMRpDW8" tvg-chno="46" group-title="famelack (fr) [fr] [False]" tvg-logo="", Euronews Greek
+#EXTINF:-1 tvg-id="x5fWrafkMRpDW8" tvg-chno="46" group-title="法国" tvg-logo="https://i.imgur.com/8t9mdg9.png",Euronews Greek
 https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
-#EXTINF:0001 tvg-id="9eVKsiEEc1KvRY" tvg-chno="47" group-title="famelack (fr) [fr] [False]" tvg-logo="", Europe 1 TV
+#EXTINF:-1 tvg-id="9eVKsiEEc1KvRY" tvg-chno="47" group-title="法国" tvg-logo="https://i.ibb.co/rGqB5FcH/Europe1-TV.png",Europe 1 TV
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8
-#EXTINF:0001 tvg-id="obM4Ta9tHLJdKA" tvg-chno="48" group-title="famelack (fr) [fr] [False]" tvg-logo="", Evandis Gospel TV
+#EXTINF:-1 tvg-id="obM4Ta9tHLJdKA" tvg-chno="48" group-title="法国" tvg-logo="https://i.imgur.com/v8TiqhH.png",Evandis Gospel TV
 https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8
-#EXTINF:0001 tvg-id="Qc6Yckay6OGUKY" tvg-chno="49" group-title="famelack (fr) [fr] [False]" tvg-logo="", FashionTV Paris L'Original
+#EXTINF:-1 tvg-id="Qc6Yckay6OGUKY" tvg-chno="49" group-title="法国" tvg-logo="https://i.imgur.com/GFTAN5Q.png",FashionTV Paris L'Original
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
-#EXTINF:0001 tvg-id="hN2lvdly5DX2ya" tvg-chno="50" group-title="famelack (fr) [fr] [False]" tvg-logo="", FashionTV Secrets
+#EXTINF:-1 tvg-id="hN2lvdly5DX2ya" tvg-chno="50" group-title="法国" tvg-logo="https://i.ibb.co/fVGJyCC8/w512.png",FashionTV Secrets
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1
-#EXTINF:0001 tvg-id="JHLZ2EwaJPv0IR" tvg-chno="51" group-title="famelack (fr) [fr] [False]" tvg-logo="", FilmRise Binge Watch France
+#EXTINF:-1 tvg-id="JHLZ2EwaJPv0IR" tvg-chno="51" group-title="法国" tvg-logo="",FilmRise Binge Watch France
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883021
-#EXTINF:0001 tvg-id="08Ckvhcc4J0cdi" tvg-chno="52" group-title="famelack (fr) [fr] [False]" tvg-logo="", FilmRise DeGrassi la nouvelle génération
+#EXTINF:-1 tvg-id="08Ckvhcc4J0cdi" tvg-chno="52" group-title="法国" tvg-logo="",FilmRise DeGrassi la nouvelle génération
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883113
-#EXTINF:0001 tvg-id="zK1h4297m1m9Ls" tvg-chno="53" group-title="famelack (fr) [fr] [False]" tvg-logo="", FilmRise Les Routes du Paradis
+#EXTINF:-1 tvg-id="zK1h4297m1m9Ls" tvg-chno="53" group-title="法国" tvg-logo="",FilmRise Les Routes du Paradis
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883083
-#EXTINF:0001 tvg-id="Zd309NMpvaOGV5" tvg-chno="54" group-title="famelack (fr) [fr] [False]" tvg-logo="", FilmRise Séries France
+#EXTINF:-1 tvg-id="Zd309NMpvaOGV5" tvg-chno="54" group-title="法国" tvg-logo="",FilmRise Séries France
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883033
-#EXTINF:0001 tvg-id="W94QfzFdLuSIjC" tvg-chno="55" group-title="famelack (fr) [fr] [False]" tvg-logo="", FilmRise Z Nation France
+#EXTINF:-1 tvg-id="W94QfzFdLuSIjC" tvg-chno="55" group-title="法国" tvg-logo="",FilmRise Z Nation France
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883103
-#EXTINF:0001 tvg-id="DMMYPqh1G7X36E" tvg-chno="56" group-title="famelack (fr) [fr] [False]" tvg-logo="", France 2
+#EXTINF:-1 tvg-id="DMMYPqh1G7X36E" tvg-chno="56" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/France_2_2018.svg/960px-France_2_2018.svg.png",France 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="WVnPxYrlL5L2g0" tvg-chno="57" group-title="famelack (fr) [fr] [False]" tvg-logo="", France 3 Cote d'Azur
+#EXTINF:-1 tvg-id="WVnPxYrlL5L2g0" tvg-chno="57" group-title="法国" tvg-logo="",France 3 Cote d'Azur
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="b65bQWE2gboaEl" tvg-chno="58" group-title="famelack (fr) [fr] [False]" tvg-logo="", France 3 National
+#EXTINF:-1 tvg-id="b65bQWE2gboaEl" tvg-chno="58" group-title="法国" tvg-logo="",France 3 National
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="x4BIIx4CJ3TF95" tvg-chno="59" group-title="famelack (fr) [fr] [False]" tvg-logo="", France 4
+#EXTINF:-1 tvg-id="x4BIIx4CJ3TF95" tvg-chno="59" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/France_4_2018.svg/960px-France_4_2018.svg.png",France 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="BHz2nmyP4OPXlU" tvg-chno="60" group-title="famelack (fr) [fr] [False]" tvg-logo="", France 5
+#EXTINF:-1 tvg-id="BHz2nmyP4OPXlU" tvg-chno="60" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/960px-France_5_2018.svg.png",France 5
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="S9vpRWeeHUeMAA" tvg-chno="61" group-title="famelack (fr) [fr] [False]" tvg-logo="", France 24 Arabic
+#EXTINF:-1 tvg-id="S9vpRWeeHUeMAA" tvg-chno="61" group-title="法国" tvg-logo="",France 24 Arabic
 https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_500.m3u8
-#EXTINF:0001 tvg-id="oTQxI54nBGEd6Z" tvg-chno="62" group-title="famelack (fr) [fr] [False]" tvg-logo="", France 24 English
+#EXTINF:-1 tvg-id="oTQxI54nBGEd6Z" tvg-chno="62" group-title="法国" tvg-logo="",France 24 English
 https://amg00106-amg00106c1-samsung-nz-4151.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="EGsBwKlWFjIivG" tvg-chno="63" group-title="famelack (fr) [fr] [False]" tvg-logo="", France 24 Español
+#EXTINF:-1 tvg-id="EGsBwKlWFjIivG" tvg-chno="63" group-title="法国" tvg-logo="",France 24 Español
 https://a-cdn.klowdtv.com/live2/france24sp_720p/playlist.m3u8
-#EXTINF:0001 tvg-id="nkxebd37eO0ltl" tvg-chno="64" group-title="famelack (fr) [fr] [False]" tvg-logo="", France 24 FAST English
+#EXTINF:-1 tvg-id="nkxebd37eO0ltl" tvg-chno="64" group-title="法国" tvg-logo="",France 24 FAST English
 https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8
-#EXTINF:0001 tvg-id="4CWVkfpOd7mDjB" tvg-chno="65" group-title="famelack (fr) [fr] [False]" tvg-logo="", France 24 French
+#EXTINF:-1 tvg-id="4CWVkfpOd7mDjB" tvg-chno="65" group-title="法国" tvg-logo="",France 24 French
 https://freem3u.xyz/api/live/play.m3u8?vid=10007
-#EXTINF:0001 tvg-id="H49EeQ4bvodyQ7" tvg-chno="66" group-title="famelack (fr) [fr] [False]" tvg-logo="", Franceinfo
+#EXTINF:-1 tvg-id="H49EeQ4bvodyQ7" tvg-chno="66" group-title="法国" tvg-logo="https://i.imgur.com/eITXz6A.png",Franceinfo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="7MLHT3jxe1OcD2" tvg-chno="67" group-title="famelack (fr) [fr] [False]" tvg-logo="", Frequence Novelas
+#EXTINF:-1 tvg-id="7MLHT3jxe1OcD2" tvg-chno="67" group-title="法国" tvg-logo="https://i.imgur.com/fEjNAps.png",Frequence Novelas
 https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
-#EXTINF:0001 tvg-id="NXr5JJCUZWuMub" tvg-chno="68" group-title="famelack (fr) [fr] [False]" tvg-logo="", Generations TV
+#EXTINF:-1 tvg-id="NXr5JJCUZWuMub" tvg-chno="68" group-title="法国" tvg-logo="https://i.imgur.com/NgBrDMe.png",Generations TV
 https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
-#EXTINF:0001 tvg-id="BHktLaXb4NGD72" tvg-chno="69" group-title="famelack (fr) [fr] [False]" tvg-logo="", Gong
+#EXTINF:-1 tvg-id="BHktLaXb4NGD72" tvg-chno="69" group-title="法国" tvg-logo="https://i.imgur.com/lA9UFMG.png",Gong
 https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
-#EXTINF:0001 tvg-id="OXrSvXG0IZZsyw" tvg-chno="70" group-title="famelack (fr) [fr] [False]" tvg-logo="", Gulli
+#EXTINF:-1 tvg-id="OXrSvXG0IZZsyw" tvg-chno="70" group-title="法国" tvg-logo="https://i.imgur.com/kqYssbW.png",Gulli
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="OgCZtD8wAAsw56" tvg-chno="71" group-title="famelack (fr) [fr] [False]" tvg-logo="", HANDICAP TV
+#EXTINF:-1 tvg-id="OgCZtD8wAAsw56" tvg-chno="71" group-title="法国" tvg-logo="https://i.imgur.com/vXbAeD0.png",HANDICAP TV
 https://srv.webtvmanager.fr:3697/stream/play.m3u8
-#EXTINF:0001 tvg-id="qy7biBh2F9TZO6" tvg-chno="72" group-title="famelack (fr) [fr] [False]" tvg-logo="", Histoire TV
+#EXTINF:-1 tvg-id="qy7biBh2F9TZO6" tvg-chno="72" group-title="法国" tvg-logo="https://i.imgur.com/hxuJXll.png",Histoire TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="R7QQGzMYNAADi7" tvg-chno="73" group-title="famelack (fr) [fr] [False]" tvg-logo="", Homicide la chaîne du fait divers
+#EXTINF:-1 tvg-id="R7QQGzMYNAADi7" tvg-chno="73" group-title="法国" tvg-logo="",Homicide la chaîne du fait divers
 https://rakutenaa-fastmedia-homicide-rakuten-pw6g3.amagi.tv/playlist/rakutenAA-fastmedia-homicide-rakuten/playlist.m3u8
-#EXTINF:0001 tvg-id="Grm4rZFIs5yHyN" tvg-chno="74" group-title="famelack (fr) [fr] [False]" tvg-logo="", ILTV
+#EXTINF:-1 tvg-id="Grm4rZFIs5yHyN" tvg-chno="74" group-title="法国" tvg-logo="https://i.imgur.com/fVhrJHK.png",ILTV
 https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="slEajb8UgnTx3L" tvg-chno="75" group-title="famelack (fr) [fr] [False]" tvg-logo="", Into Crime
+#EXTINF:-1 tvg-id="slEajb8UgnTx3L" tvg-chno="75" group-title="法国" tvg-logo="https://i.imgur.com/43at4M2.png",Into Crime
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="qu8fNM6wQkTJJ8" tvg-chno="76" group-title="famelack (fr) [fr] [False]" tvg-logo="", ITV Un Village Français
+#EXTINF:-1 tvg-id="qu8fNM6wQkTJJ8" tvg-chno="76" group-title="法国" tvg-logo="",ITV Un Village Français
 https://amg00654-itv-amg00654c32-rakuten-fr-6134.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-unvillagesfrancais-rakutenfr/playlist.m3u8
-#EXTINF:0001 tvg-id="oETakhtKOAAoma" tvg-chno="77" group-title="famelack (fr) [fr] [False]" tvg-logo="", L'Equipe
+#EXTINF:-1 tvg-id="oETakhtKOAAoma" tvg-chno="77" group-title="法国" tvg-logo="https://i.imgur.com/t35zhM9.png",L'Equipe
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
-#EXTINF:0001 tvg-id="Usy4T1oPrjqvlr" tvg-chno="78" group-title="famelack (fr) [fr] [False]" tvg-logo="", LCI
+#EXTINF:-1 tvg-id="Usy4T1oPrjqvlr" tvg-chno="78" group-title="法国" tvg-logo="https://i.imgur.com/DED8EXs.png",LCI
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="30bfOGEz7cdNL8" tvg-chno="79" group-title="famelack (fr) [fr] [False]" tvg-logo="", LCP
+#EXTINF:-1 tvg-id="30bfOGEz7cdNL8" tvg-chno="79" group-title="法国" tvg-logo="https://i.imgur.com/k7UImOJ.png",LCP
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="ao2VustxYc4JJe" tvg-chno="80" group-title="famelack (fr) [fr] [False]" tvg-logo="", Le Figaro TV Ile-de-France
+#EXTINF:-1 tvg-id="ao2VustxYc4JJe" tvg-chno="80" group-title="法国" tvg-logo="https://i.imgur.com/a8RuRUQ.png",Le Figaro TV Ile-de-France
 https://static.lefigaro.fr/secom/tnt.m3u8
-#EXTINF:0001 tvg-id="Tx5RswMvDJkzju" tvg-chno="81" group-title="famelack (fr) [fr] [False]" tvg-logo="", Le Meilleur d'Arthur
+#EXTINF:-1 tvg-id="Tx5RswMvDJkzju" tvg-chno="81" group-title="法国" tvg-logo="",Le Meilleur d'Arthur
 https://amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdarthur-rakutenuk/playlist.m3u8
-#EXTINF:0001 tvg-id="jcLePfmR9eaQ5w" tvg-chno="82" group-title="famelack (fr) [fr] [False]" tvg-logo="", Le Meilleur de la TV Realite
+#EXTINF:-1 tvg-id="jcLePfmR9eaQ5w" tvg-chno="82" group-title="法国" tvg-logo="",Le Meilleur de la TV Realite
 https://amg02393-awpg-amg02393c4-rakuten-uk-3886.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdelatvrealite-rakutenuk/playlist.m3u8
-#EXTINF:0001 tvg-id="uCk4iDzDPIUF2d" tvg-chno="83" group-title="famelack (fr) [fr] [False]" tvg-logo="", Les Anges
+#EXTINF:-1 tvg-id="uCk4iDzDPIUF2d" tvg-chno="83" group-title="法国" tvg-logo="",Les Anges
 https://amg02393-awpg-amg02393c5-rakuten-uk-2463.playouts.now.amagi.tv/playlist/amg02393-awpg-lesanges-rakutenuk/playlist.m3u8
-#EXTINF:0001 tvg-id="PsqmjTAcyqo2QW" tvg-chno="84" group-title="famelack (fr) [fr] [False]" tvg-logo="", Les Secrets de Nos Régions
+#EXTINF:-1 tvg-id="PsqmjTAcyqo2QW" tvg-chno="84" group-title="法国" tvg-logo="",Les Secrets de Nos Régions
 https://amg02393-awpg-amg02393c6-rakuten-uk-2460.playouts.now.amagi.tv/playlist/amg02393-awpg-lessecretsdenosregions-rakutenuk/playlist.m3u8
-#EXTINF:0001 tvg-id="ah6i9XG9UQU47N" tvg-chno="85" group-title="famelack (fr) [fr] [False]" tvg-logo="", M6
+#EXTINF:-1 tvg-id="ah6i9XG9UQU47N" tvg-chno="85" group-title="法国" tvg-logo="https://i.imgur.com/7GVp3fW.png",M6
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="0M7xmXUsMBfaoK" tvg-chno="86" group-title="famelack (fr) [fr] [False]" tvg-logo="", M6 Music
+#EXTINF:-1 tvg-id="0M7xmXUsMBfaoK" tvg-chno="86" group-title="法国" tvg-logo="",M6 Music
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="vMgWGkw75a08Mt" tvg-chno="87" group-title="famelack (fr) [fr] [False]" tvg-logo="", Mangas
+#EXTINF:-1 tvg-id="vMgWGkw75a08Mt" tvg-chno="87" group-title="法国" tvg-logo="https://i.imgur.com/wmmEOza.png",Mangas
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="nx3JzTzrNYk3dh" tvg-chno="88" group-title="famelack (fr) [fr] [False]" tvg-logo="", Melody
+#EXTINF:-1 tvg-id="nx3JzTzrNYk3dh" tvg-chno="88" group-title="法国" tvg-logo="https://i.imgur.com/9GVyQ6x.png",Melody
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="g7q9zuwQ0PXqMm" tvg-chno="89" group-title="famelack (fr) [fr] [False]" tvg-logo="", MGG TV
+#EXTINF:-1 tvg-id="g7q9zuwQ0PXqMm" tvg-chno="89" group-title="法国" tvg-logo="https://i.imgur.com/TFXXcIB.png",MGG TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="kD5MBV5ey6hKbh" tvg-chno="90" group-title="famelack (fr) [fr] [False]" tvg-logo="", Motus La Chaîne
+#EXTINF:-1 tvg-id="kD5MBV5ey6hKbh" tvg-chno="90" group-title="法国" tvg-logo="",Motus La Chaîne
 https://rakutenaa-fastmedia-motuslachaine-rakuten-547u3.amagi.tv/playlist/rakutenAA-fastmedia-motuslachaine-rakuten/playlist.m3u8
-#EXTINF:0001 tvg-id="CpZZCNRPTXaipO" tvg-chno="91" group-title="famelack (fr) [fr] [False]" tvg-logo="", MTV
+#EXTINF:-1 tvg-id="CpZZCNRPTXaipO" tvg-chno="91" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",MTV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="frxoUV6KIlJwd1" tvg-chno="92" group-title="famelack (fr) [fr] [False]" tvg-logo="", MyTime Movie Network France
+#EXTINF:-1 tvg-id="frxoUV6KIlJwd1" tvg-chno="92" group-title="法国" tvg-logo="",MyTime Movie Network France
 https://mytimemoviefrance-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="hDKihfnR1gIzAi" tvg-chno="93" group-title="famelack (fr) [fr] [True]" tvg-logo="", MyZen TV
+#EXTINF:-1 tvg-id="hDKihfnR1gIzAi" tvg-chno="93" group-title="法国" tvg-logo="https://i.imgur.com/fIi8o0C.png",MyZen TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="SbCVyIRCGshv9Z" tvg-chno="94" group-title="famelack (fr) [fr] [False]" tvg-logo="", Nature Time
+#EXTINF:-1 tvg-id="SbCVyIRCGshv9Z" tvg-chno="94" group-title="法国" tvg-logo="",Nature Time
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="Rnin2I584VXva5" tvg-chno="95" group-title="famelack (fr) [fr] [False]" tvg-logo="", Nickelodeon
+#EXTINF:-1 tvg-id="Rnin2I584VXva5" tvg-chno="95" group-title="法国" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="L4ZFZP7ttfYScY" tvg-chno="96" group-title="famelack (fr) [fr] [False]" tvg-logo="", Nickelodeon Junior
+#EXTINF:-1 tvg-id="L4ZFZP7ttfYScY" tvg-chno="96" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png",Nickelodeon Junior
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="Uf5MZTNANqgUUi" tvg-chno="97" group-title="famelack (fr) [fr] [False]" tvg-logo="", Nicktoons
+#EXTINF:-1 tvg-id="Uf5MZTNANqgUUi" tvg-chno="97" group-title="法国" tvg-logo="",Nicktoons
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="kTuIaBZvnaLqV1" tvg-chno="98" group-title="famelack (fr) [fr] [False]" tvg-logo="", NOVO19
+#EXTINF:-1 tvg-id="kTuIaBZvnaLqV1" tvg-chno="98" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_NOVO19_-_2025.svg/960px-Logo_NOVO19_-_2025.svg.png",NOVO19
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="UV2K3Inr6FlKvf" tvg-chno="99" group-title="famelack (fr) [fr] [False]" tvg-logo="", P2M TV
+#EXTINF:-1 tvg-id="UV2K3Inr6FlKvf" tvg-chno="99" group-title="法国" tvg-logo="https://i.imgur.com/TrecSeG.png",P2M TV
 https://vdo2.pro-fhi.net:3207/stream/play.m3u8
-#EXTINF:0001 tvg-id="ob7l4YVLO2YOhX" tvg-chno="100" group-title="famelack (fr) [fr] [False]" tvg-logo="", Paris Premiere
+#EXTINF:-1 tvg-id="ob7l4YVLO2YOhX" tvg-chno="100" group-title="法国" tvg-logo="https://i.imgur.com/ily4bEm.png",Paris Premiere
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="Qa2TkurpEPA9Uh" tvg-chno="101" group-title="famelack (fr) [fr] [False]" tvg-logo="", Persiana China
+#EXTINF:-1 tvg-id="Qa2TkurpEPA9Uh" tvg-chno="101" group-title="法国" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Persiana%20China.jpeg",Persiana China
 https://chinahls.persiana.live/hls/stream.m3u8
-#EXTINF:0001 tvg-id="oZsxPrEzz4rgql" tvg-chno="102" group-title="famelack (fr) [fr] [False]" tvg-logo="", Persiana Music
+#EXTINF:-1 tvg-id="oZsxPrEzz4rgql" tvg-chno="102" group-title="法国" tvg-logo="https://i.imgur.com/SHxxi5I.png",Persiana Music
 https://musichls.persiana.live/hls/stream.m3u8
-#EXTINF:0001 tvg-id="NzExxCJopnh2RO" tvg-chno="103" group-title="famelack (fr) [fr] [False]" tvg-logo="", Persiana Podcast
+#EXTINF:-1 tvg-id="NzExxCJopnh2RO" tvg-chno="103" group-title="法国" tvg-logo="",Persiana Podcast
 https://podhls.persiana.live/hls/stream.m3u8
-#EXTINF:0001 tvg-id="YtM6FfHGe1sGb4" tvg-chno="104" group-title="famelack (fr) [fr] [False]" tvg-logo="", Persiana SetMix
+#EXTINF:-1 tvg-id="YtM6FfHGe1sGb4" tvg-chno="104" group-title="法国" tvg-logo="",Persiana SetMix
 https://setmixhls.persiana.live/hls/stream.m3u8
-#EXTINF:0001 tvg-id="5PUbpFZXErBkAG" tvg-chno="105" group-title="famelack (fr) [fr] [False]" tvg-logo="", Persiana Voyage
+#EXTINF:-1 tvg-id="5PUbpFZXErBkAG" tvg-chno="105" group-title="法国" tvg-logo="",Persiana Voyage
 https://voyhls.persiana.live/hls/stream.m3u8
-#EXTINF:0001 tvg-id="6yK7rD2LKikhPv" tvg-chno="106" group-title="famelack (fr) [fr] [False]" tvg-logo="", Puissance TV
+#EXTINF:-1 tvg-id="6yK7rD2LKikhPv" tvg-chno="106" group-title="法国" tvg-logo="https://pbs.twimg.com/profile_images/1274572654016675842/A6v8Qo_X_400x400.jpg",Puissance TV
 https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
-#EXTINF:0001 tvg-id="GBee4ruMbEkHYx" tvg-chno="107" group-title="famelack (fr) [fr] [False]" tvg-logo="", Qui Veut Gagner Des Millions La Chaîne
+#EXTINF:-1 tvg-id="GBee4ruMbEkHYx" tvg-chno="107" group-title="法国" tvg-logo="",Qui Veut Gagner Des Millions La Chaîne
 https://amg02393-awpg-amg02393c1-rakuten-uk-2461.playouts.now.amagi.tv/playlist/amg02393-awpg-quiveutgagnerdesmillions-rakutenuk/playlist.m3u8
-#EXTINF:0001 tvg-id="W8ZhdZg3k4GfrH" tvg-chno="108" group-title="famelack (fr) [fr] [True]" tvg-logo="", Qwest TV
+#EXTINF:-1 tvg-id="W8ZhdZg3k4GfrH" tvg-chno="108" group-title="法国" tvg-logo="https://i.imgur.com/DjgNNHK.png",Qwest TV
 https://amg00447-qwesttv-qwestjazz-cineverse-ve12d.amagi.tv/playlist/amg00447-qwesttv-qwestjazz-cineverse/playlist.m3u8
-#EXTINF:0001 tvg-id="PGDjufEBywGkq1" tvg-chno="109" group-title="famelack (fr) [fr] [True]" tvg-logo="", Qwest TV Jazz & Beyond
+#EXTINF:-1 tvg-id="PGDjufEBywGkq1" tvg-chno="109" group-title="法国" tvg-logo="https://i.imgur.com/89yWH5L.png",Qwest TV Jazz & Beyond
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/qwestAAAA-qwestjazz-uk-samsungtv/playlist.m3u8
-#EXTINF:0001 tvg-id="K1cCEN7WNbjDun" tvg-chno="110" group-title="famelack (fr) [fr] [False]" tvg-logo="", Revry Europe (Frequency backend)
+#EXTINF:-1 tvg-id="K1cCEN7WNbjDun" tvg-chno="110" group-title="法国" tvg-logo="",Revry Europe (Frequency backend)
 https://03e7e5beea1d42fea576037d67f531eb.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_Revry/playlist.m3u8
-#EXTINF:0001 tvg-id="pNZPBmJUBxUNCk" tvg-chno="111" group-title="famelack (fr) [fr] [False]" tvg-logo="", RMC Decouverte
+#EXTINF:-1 tvg-id="pNZPBmJUBxUNCk" tvg-chno="111" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png",RMC Decouverte
 https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
-#EXTINF:0001 tvg-id="oHu9taZgmNAnls" tvg-chno="112" group-title="famelack (fr) [fr] [False]" tvg-logo="", RMC Life
+#EXTINF:-1 tvg-id="oHu9taZgmNAnls" tvg-chno="112" group-title="法国" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512",RMC Life
 https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
-#EXTINF:0001 tvg-id="WRXxoyW4bEOLd9" tvg-chno="113" group-title="famelack (fr) [fr] [False]" tvg-logo="", RMC Story
+#EXTINF:-1 tvg-id="WRXxoyW4bEOLd9" tvg-chno="113" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png",RMC Story
 https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
-#EXTINF:0001 tvg-id="xv9b7Q8DQqzTWg" tvg-chno="114" group-title="famelack (fr) [fr] [True]" tvg-logo="", RT France
+#EXTINF:-1 tvg-id="xv9b7Q8DQqzTWg" tvg-chno="114" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png",RT France
 https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8
-#EXTINF:0001 tvg-id="Y81dwdN6U6jLTj" tvg-chno="115" group-title="famelack (fr) [fr] [False]" tvg-logo="", Science & Vie TV
+#EXTINF:-1 tvg-id="Y81dwdN6U6jLTj" tvg-chno="115" group-title="法国" tvg-logo="https://i.imgur.com/9ELsSMI.png",Science & Vie TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="JSusF2LOP4ezqM" tvg-chno="116" group-title="famelack (fr) [fr] [False]" tvg-logo="", SciFi
+#EXTINF:-1 tvg-id="JSusF2LOP4ezqM" tvg-chno="116" group-title="法国" tvg-logo="",SciFi
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="neBVvLlUGu8wG8" tvg-chno="117" group-title="famelack (fr) [fr] [False]" tvg-logo="", ScreamIN
+#EXTINF:-1 tvg-id="neBVvLlUGu8wG8" tvg-chno="117" group-title="法国" tvg-logo="https://i.imgur.com/tGmKbil.png",ScreamIN
 https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
-#EXTINF:0001 tvg-id="HxDRtI7qB3nKcF" tvg-chno="118" group-title="famelack (fr) [fr] [False]" tvg-logo="", Serie Club
+#EXTINF:-1 tvg-id="HxDRtI7qB3nKcF" tvg-chno="118" group-title="法国" tvg-logo="https://i.imgur.com/V8wRRg5.png",Serie Club
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="f1Z2REVZIJr4vr" tvg-chno="119" group-title="famelack (fr) [fr] [False]" tvg-logo="", Sony One Blacklist
+#EXTINF:-1 tvg-id="f1Z2REVZIJr4vr" tvg-chno="119" group-title="法国" tvg-logo="https://i.imgur.com/uJC8rXr.png",Sony One Blacklist
 https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
-#EXTINF:0001 tvg-id="NZ0M4Z47C2ZcVG" tvg-chno="120" group-title="famelack (fr) [fr] [False]" tvg-logo="", Sony One Favoris
+#EXTINF:-1 tvg-id="NZ0M4Z47C2ZcVG" tvg-chno="120" group-title="法国" tvg-logo="https://i.imgur.com/RO4AM4b.png",Sony One Favoris
 https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
-#EXTINF:0001 tvg-id="bcMCtiQR1EZ7L7" tvg-chno="121" group-title="famelack (fr) [fr] [False]" tvg-logo="", Sony One Hits Action
+#EXTINF:-1 tvg-id="bcMCtiQR1EZ7L7" tvg-chno="121" group-title="法国" tvg-logo="https://i.imgur.com/pXsZEsR.png",Sony One Hits Action
 https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
-#EXTINF:0001 tvg-id="FLA1VaGF1q2tdh" tvg-chno="122" group-title="famelack (fr) [fr] [False]" tvg-logo="", Sony One Hits Comedie
+#EXTINF:-1 tvg-id="FLA1VaGF1q2tdh" tvg-chno="122" group-title="法国" tvg-logo="https://i.imgur.com/8sHuxxS.png",Sony One Hits Comedie
 https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
-#EXTINF:0001 tvg-id="2hyDRfJlKSL3Ip" tvg-chno="123" group-title="famelack (fr) [fr] [False]" tvg-logo="", Sud1ere
+#EXTINF:-1 tvg-id="2hyDRfJlKSL3Ip" tvg-chno="123" group-title="法国" tvg-logo="https://i.imgur.com/kBlGH1K.png",Sud1ere
 https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
-#EXTINF:0001 tvg-id="udLn1zDTD0OKwz" tvg-chno="124" group-title="famelack (fr) [fr] [False]" tvg-logo="", T18
+#EXTINF:-1 tvg-id="udLn1zDTD0OKwz" tvg-chno="124" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png",T18
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="DIQj5GvQgI2CXv" tvg-chno="125" group-title="famelack (fr) [fr] [False]" tvg-logo="", Tebeo TV
+#EXTINF:-1 tvg-id="DIQj5GvQgI2CXv" tvg-chno="125" group-title="法国" tvg-logo="https://i.imgur.com/WdZWBEd.png",Tebeo TV
 https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
-#EXTINF:0001 tvg-id="0vj7h7luvbbLt2" tvg-chno="126" group-title="famelack (fr) [fr] [False]" tvg-logo="", Teva
+#EXTINF:-1 tvg-id="0vj7h7luvbbLt2" tvg-chno="126" group-title="法国" tvg-logo="https://i.imgur.com/kDW0hN5.png",Teva
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="cvs2ilPo1TRIwQ" tvg-chno="127" group-title="famelack (fr) [fr] [False]" tvg-logo="", TF1
+#EXTINF:-1 tvg-id="cvs2ilPo1TRIwQ" tvg-chno="127" group-title="法国" tvg-logo="https://i.imgur.com/QxHt9NC.png",TF1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="SGCez0VJRFjGUW" tvg-chno="128" group-title="famelack (fr) [fr] [False]" tvg-logo="", TF1 Series Films
+#EXTINF:-1 tvg-id="SGCez0VJRFjGUW" tvg-chno="128" group-title="法国" tvg-logo="https://i.imgur.com/4CJIDKQ.png",TF1 Series Films
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="xr9GORhfEbIqas" tvg-chno="129" group-title="famelack (fr) [fr] [False]" tvg-logo="", TFX
+#EXTINF:-1 tvg-id="xr9GORhfEbIqas" tvg-chno="129" group-title="法国" tvg-logo="https://i.imgur.com/d91GcVf.png",TFX
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="OwRjemCVXEtTBy" tvg-chno="130" group-title="famelack (fr) [fr] [True]" tvg-logo="", TMC
+#EXTINF:-1 tvg-id="OwRjemCVXEtTBy" tvg-chno="130" group-title="法国" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png",TMC
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="qvCfeLbkgMYghi" tvg-chno="131" group-title="famelack (fr) [fr] [False]" tvg-logo="", Toute l'Histoire
+#EXTINF:-1 tvg-id="qvCfeLbkgMYghi" tvg-chno="131" group-title="法国" tvg-logo="https://i.imgur.com/xRfyQYn.png",Toute l'Histoire
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="URBHUsZAHdGmEN" tvg-chno="132" group-title="famelack (fr) [fr] [False]" tvg-logo="", Trace Brazuca
+#EXTINF:-1 tvg-id="URBHUsZAHdGmEN" tvg-chno="132" group-title="法国" tvg-logo="https://i.imgur.com/DFBocPu.png",Trace Brazuca
 https://amg01131-tracetv-amg01131c4-stirr-us-4390.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="RcxxzdMu6ZS2Ab" tvg-chno="133" group-title="famelack (fr) [fr] [True]" tvg-logo="", Trace Latina
+#EXTINF:-1 tvg-id="RcxxzdMu6ZS2Ab" tvg-chno="133" group-title="法国" tvg-logo="https://i.imgur.com/CUVAi4u.png",Trace Latina
 https://amg01131-tracetv-amg01131c3-stirr-us-4391.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="8sJgzboMg4ThSQ" tvg-chno="134" group-title="famelack (fr) [fr] [True]" tvg-logo="", Trace Sport Stars
+#EXTINF:-1 tvg-id="8sJgzboMg4ThSQ" tvg-chno="134" group-title="法国" tvg-logo="https://i.imgur.com/FabFP5A.png",Trace Sport Stars
 https://amg01131-tracetv-amg01131c2-stirr-us-4392.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:0001 tvg-id="wIUeNDlNNSx9pm" tvg-chno="135" group-title="famelack (fr) [fr] [True]" tvg-logo="", Trace Urban
+#EXTINF:-1 tvg-id="wIUeNDlNNSx9pm" tvg-chno="135" group-title="法国" tvg-logo="https://i.imgur.com/DLIbUMx.png",Trace Urban
 https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8
-#EXTINF:0001 tvg-id="R4UVwzftRSHjb7" tvg-chno="136" group-title="famelack (fr) [fr] [False]" tvg-logo="", TV Alsace
+#EXTINF:-1 tvg-id="R4UVwzftRSHjb7" tvg-chno="136" group-title="法国" tvg-logo="https://academie.kasumay.international/ico/radioalsace.png",TV Alsace
 https://tvs.kasumay.international/hls/radioalsace.m3u8
-#EXTINF:0001 tvg-id="yWDS8hlsXNeR8F" tvg-chno="137" group-title="famelack (fr) [fr] [False]" tvg-logo="", TV Alsace International
+#EXTINF:-1 tvg-id="yWDS8hlsXNeR8F" tvg-chno="137" group-title="法国" tvg-logo="https://i.imgur.com/Xk7g2bW.png",TV Alsace International
 https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
-#EXTINF:0001 tvg-id="uNiW23bNJSGJKa" tvg-chno="138" group-title="famelack (fr) [fr] [False]" tvg-logo="", TV Breizh
+#EXTINF:-1 tvg-id="uNiW23bNJSGJKa" tvg-chno="138" group-title="法国" tvg-logo="https://i.imgur.com/O8W4yhn.png",TV Breizh
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="gJtsrJCWk3kb8g" tvg-chno="139" group-title="famelack (fr) [fr] [False]" tvg-logo="", TV Mulhouse
+#EXTINF:-1 tvg-id="gJtsrJCWk3kb8g" tvg-chno="139" group-title="法国" tvg-logo="https://academie.kasumay.international/ico/radiomulhouse.png",TV Mulhouse
 https://tvs.kasumay.international/hls/radiomulhouse.m3u8
-#EXTINF:0001 tvg-id="inGlxKW8S2QpWf" tvg-chno="140" group-title="famelack (fr) [fr] [False]" tvg-logo="", TV3V
+#EXTINF:-1 tvg-id="inGlxKW8S2QpWf" tvg-chno="140" group-title="法国" tvg-logo="https://i.ibb.co/X2yd0zL/logo-tv3v.jpg",TV3V
 https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
-#EXTINF:0001 tvg-id="DCLTXwqB1NQz9D" tvg-chno="141" group-title="famelack (fr) [fr] [True]" tvg-logo="", TV5Monde Asia
+#EXTINF:-1 tvg-id="DCLTXwqB1NQz9D" tvg-chno="141" group-title="法国" tvg-logo="https://i.imgur.com/FRsRXRR.png",TV5Monde Asia
 https://freem3u.xyz/api/live/play.m3u8?vid=9852
-#EXTINF:0001 tvg-id="2gvbHx7OrU70G2" tvg-chno="142" group-title="famelack (fr) [fr] [False]" tvg-logo="", TV5MONDE Chefs
+#EXTINF:-1 tvg-id="2gvbHx7OrU70G2" tvg-chno="142" group-title="法国" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9adadebc-556e-4510-a632-ee532eb5863b/LOGO_PLEX_CHEFS_1500X1000_WHITE.png",TV5MONDE Chefs
 https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
-#EXTINF:0001 tvg-id="aHSXUJgDox9xlI" tvg-chno="143" group-title="famelack (fr) [fr] [True]" tvg-logo="", TV5Monde France Belgium Switzerland Monaco
+#EXTINF:-1 tvg-id="aHSXUJgDox9xlI" tvg-chno="143" group-title="法国" tvg-logo="https://i.imgur.com/WmRbudc.png",TV5Monde France Belgium Switzerland Monaco
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="lyjTEIg00rkbLM" tvg-chno="144" group-title="famelack (fr) [fr] [True]" tvg-logo="", TV5Monde Info
+#EXTINF:-1 tvg-id="lyjTEIg00rkbLM" tvg-chno="144" group-title="法国" tvg-logo="https://i.imgur.com/AJx5Fy2.png",TV5Monde Info
 https://tvf-tvfm.otteravision.com/tvf/tvfm/tvfm_720.m3u8
-#EXTINF:0001 tvg-id="1knGFXXt1Z1tXg" tvg-chno="145" group-title="famelack (fr) [fr] [False]" tvg-logo="", TV7 Colmar
+#EXTINF:-1 tvg-id="1knGFXXt1Z1tXg" tvg-chno="145" group-title="法国" tvg-logo="https://i.imgur.com/kSdGi43.png",TV7 Colmar
 https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
-#EXTINF:0001 tvg-id="ZHLUtVVbMDHZnf" tvg-chno="146" group-title="famelack (fr) [fr] [False]" tvg-logo="", Ushuaia TV
+#EXTINF:-1 tvg-id="ZHLUtVVbMDHZnf" tvg-chno="146" group-title="法国" tvg-logo="https://i.imgur.com/WjjlqbP.png",Ushuaia TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="Aza21fcjQwmAgZ" tvg-chno="147" group-title="famelack (fr) [fr] [False]" tvg-logo="", Vevo Hip-Hop et RnB
+#EXTINF:-1 tvg-id="Aza21fcjQwmAgZ" tvg-chno="147" group-title="法国" tvg-logo="",Vevo Hip-Hop et RnB
 https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8
-#EXTINF:0001 tvg-id="4iaZvz0DlRN5Ya" tvg-chno="148" group-title="famelack (fr) [fr] [False]" tvg-logo="", ViaMatele
+#EXTINF:-1 tvg-id="4iaZvz0DlRN5Ya" tvg-chno="148" group-title="法国" tvg-logo="https://i.imgur.com/XVCV9rj.png",ViaMatele
 https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
-#EXTINF:0001 tvg-id="SbiWPbW9abVIyM" tvg-chno="149" group-title="famelack (fr) [fr] [False]" tvg-logo="", Vosges TV
+#EXTINF:-1 tvg-id="SbiWPbW9abVIyM" tvg-chno="149" group-title="法国" tvg-logo="https://i.imgur.com/7y7ancc.png",Vosges TV
 https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
-#EXTINF:0001 tvg-id="5bJwOX7I30jGk6" tvg-chno="150" group-title="famelack (fr) [fr] [False]" tvg-logo="", W9
+#EXTINF:-1 tvg-id="5bJwOX7I30jGk6" tvg-chno="150" group-title="法国" tvg-logo="https://i.imgur.com/reYeMuE.png",W9
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
-#EXTINF:0001 tvg-id="8MY8QweXbIf30Y" tvg-chno="151" group-title="famelack (fr) [fr] [False]" tvg-logo="", Wasabi la chaîne anime
+#EXTINF:-1 tvg-id="8MY8QweXbIf30Y" tvg-chno="151" group-title="法国" tvg-logo="",Wasabi la chaîne anime
 https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8
-#EXTINF:0001 tvg-id="T8DRD6kDPp2FBt" tvg-chno="152" group-title="famelack (fr) [fr] [False]" tvg-logo="", Y'a Que La Vérité Qui Compte La Chaîne
+#EXTINF:-1 tvg-id="T8DRD6kDPp2FBt" tvg-chno="152" group-title="法国" tvg-logo="",Y'a Que La Vérité Qui Compte La Chaîne
 https://rakutenaa-fastmedia-yaquelaverite-rakuten-81p2x.amagi.tv/playlist/rakutenAA-fastmedia-yaquelaverite-rakuten/playlist.m3u8
-#EXTINF:0001 tvg-id="glNPCf2RbwoWmt" tvg-chno="153" group-title="famelack (fr) [fr] [False]" tvg-logo="", zenith
+#EXTINF:-1 tvg-id="glNPCf2RbwoWmt" tvg-chno="153" group-title="法国" tvg-logo="https://znth.tv/images/logo.png",zenith
 https://live.azenagroup.com/zenith/index.ll.m3u8

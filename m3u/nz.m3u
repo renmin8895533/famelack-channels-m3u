@@ -27,11 +27,9 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-pulse-samsu
 https://amg01076-lightningintern-rialto-samsungnz-03h40.amagi.tv/playlist/amg01076-lightningintern-rialto-samsungnz/playlist.m3u8
 #EXTINF:0001 tvg-id="1bm2wweYTSmwn6" tvg-chno="14" group-title="famelack (nz) [nz] [False]" tvg-logo="", Real Crime
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realcrimebetanz-samsungnz/playlist.m3u8
-#EXTINF:0001 tvg-id="lag0MGGjGbDlqN" tvg-chno="15" group-title="famelack (nz) [nz] [False]" tvg-logo="", Surf Cinema
-https://amg13231-actve-amg13231c4-samsung-nz-3093.playouts.now.amagi.tv/playlist/amg13231-actvefast-surfer-samsungnz/playlist.m3u8
-#EXTINF:0001 tvg-id="oaXh1cjb57dk2h" tvg-chno="16" group-title="famelack (nz) [nz] [False]" tvg-logo="", Te Reo
+#EXTINF:0001 tvg-id="oaXh1cjb57dk2h" tvg-chno="15" group-title="famelack (nz) [nz] [False]" tvg-logo="", Te Reo
 https://i.mjh.nz/.r/te-reo.m3u8
-#EXTINF:0001 tvg-id="1jOpKreG2aLlwA" tvg-chno="17" group-title="famelack (nz) [nz] [False]" tvg-logo="", Wairarapa TV
+#EXTINF:0001 tvg-id="1jOpKreG2aLlwA" tvg-chno="16" group-title="famelack (nz) [nz] [False]" tvg-logo="", Wairarapa TV
 https://stream.wairarapatv.co.nz/Broadband_High/playlist.m3u8
-#EXTINF:0001 tvg-id="xsxAPJzezUwdCU" tvg-chno="18" group-title="famelack (nz) [nz] [False]" tvg-logo="", Whakaata Maori
+#EXTINF:0001 tvg-id="xsxAPJzezUwdCU" tvg-chno="17" group-title="famelack (nz) [nz] [False]" tvg-logo="", Whakaata Maori
 https://i.mjh.nz/.r/maori-tv.m3u8

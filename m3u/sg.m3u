@@ -9,5 +9,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=112
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:0001 tvg-id="G00HUpBKHxckzh" tvg-chno="5" group-title="famelack (sg) [sg] [False]" tvg-logo="", CNBC Asia
 https://freem3u.xyz/api/live/play.m3u8?vid=9855
-#EXTINF:0001 tvg-id="y1OGn4C9pf6ycf" tvg-chno="6" group-title="famelack (sg) [sg] [False]" tvg-logo="", ZooMoo
-https://d1bpufuvfayfg8.cloudfront.net/ZooMoo.m3u8
+#EXTINF:0001 tvg-id="7BxXc96donOLSJ" tvg-chno="6" group-title="famelack (sg) [sg] [False]" tvg-logo="", KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
+#EXTINF:0001 tvg-id="y1OGn4C9pf6ycf" tvg-chno="7" group-title="famelack (sg) [sg] [False]" tvg-logo="", ZooMoo
+https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8

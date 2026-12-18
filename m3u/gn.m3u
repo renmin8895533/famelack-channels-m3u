@@ -1,7 +1,15 @@
 #EXTM3U
 #EXTINF:0001 tvg-id="tMJpti7J0clr4g" tvg-chno="1" group-title="famelack (gn) [gn] [False]" tvg-logo="", Afrik Info TV
 https://kali.vdopanel.com:3119/hybrid/play.m3u8
-#EXTINF:0001 tvg-id="UIl4NRuaZav1ye" tvg-chno="2" group-title="famelack (gn) [gn] [False]" tvg-logo="", Espace TV
+#EXTINF:0001 tvg-id="kR76UQtgNrzuLH" tvg-chno="2" group-title="famelack (gn) [gn] [False]" tvg-logo="", Cavi TV
+https://broadlio.com/hls/tv/cavi-tv.m3u8
+#EXTINF:0001 tvg-id="UIl4NRuaZav1ye" tvg-chno="3" group-title="famelack (gn) [gn] [False]" tvg-logo="", Espace TV
 https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
-#EXTINF:0001 tvg-id="zmHrYq9TiBhJDc" tvg-chno="3" group-title="famelack (gn) [gn] [False]" tvg-logo="", Kalac TV
+#EXTINF:0001 tvg-id="pFkNcdx0IIonGi" tvg-chno="4" group-title="famelack (gn) [gn] [False]" tvg-logo="", GMD TV
+https://srv1964792.hstgr.cloud/tv/index.m3u8
+#EXTINF:0001 tvg-id="tD1CNioAcMdOEa" tvg-chno="5" group-title="famelack (gn) [gn] [False]" tvg-logo="", IBM Soul TV
+https://playtv4k.live/live/ibmsoultv/index.m3u8
+#EXTINF:0001 tvg-id="jEz8z7hJnZMiQ7" tvg-chno="6" group-title="famelack (gn) [gn] [False]" tvg-logo="", Kaback TV
+https://broadlio.com/hls/tv/kaback-tv.m3u8
+#EXTINF:0001 tvg-id="zmHrYq9TiBhJDc" tvg-chno="7" group-title="famelack (gn) [gn] [False]" tvg-logo="", Kalac TV
 https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8

@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:0001 tvg-id="5Yzo5xaahNvJA8" tvg-chno="1" group-title="famelack (gq) [gq] [False]" tvg-logo="", SolTV
 https://stream.solmediaeg.com/soltv/soltv.m3u8
+#EXTINF:0001 tvg-id="SElCoCCLgNdJUJ" tvg-chno="2" group-title="famelack (gq) [gq] [False]" tvg-logo="", TVGE Internacional
+https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8

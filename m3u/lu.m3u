@@ -17,5 +17,7 @@ https://live-edge.rtl.lu/channel1/smil:channel1/playlist.m3u8
 https://rtlradio-streaming.rtl.lu/rtlradiowebtv/smil:rtlradiowebtv/playlist.m3u8
 #EXTINF:0001 tvg-id="4bOkAleAYXay7w" tvg-chno="9" group-title="famelack (lu) [lu] [False]" tvg-logo="", RTL Zwee
 https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8
-#EXTINF:0001 tvg-id="4HFk1EIyyY3Rms" tvg-chno="10" group-title="famelack (lu) [lu] [False]" tvg-logo="", Today Radio
+#EXTINF:0001 tvg-id="nAnI0b1T3v96EJ" tvg-chno="10" group-title="famelack (lu) [lu] [False]" tvg-logo="", RTL9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
+#EXTINF:0001 tvg-id="4HFk1EIyyY3Rms" tvg-chno="11" group-title="famelack (lu) [lu] [False]" tvg-logo="", Today Radio
 https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8

@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:0001 tvg-id="1h3TgefRfR3aSM" tvg-chno="1" group-title="famelack (my) [my] [False]" tvg-logo="", Maah TV
 https://hls.maahtv.live/hls/stream.m3u8
+#EXTINF:0001 tvg-id="Mlgtvn6qJ7cgX0" tvg-chno="2" group-title="famelack (my) [my] [False]" tvg-logo="", Upin & Ipin Channel
+https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8

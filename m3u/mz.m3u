@@ -1,11 +1,9 @@
 #EXTM3U
-#EXTINF:0001 tvg-id="pRWBJuGYx6Sqyn" tvg-chno="1" group-title="famelack (mz) [mz] [False]" tvg-logo="", MNTV
-https://www.khuwemultimedia.com/hls/mntv/mntv.m3u8
+#EXTINF:0001 tvg-id="15lm2QxCaS7Isy" tvg-chno="1" group-title="famelack (mz) [mz] [False]" tvg-logo="", EcoTV
+https://streaming.ecotv.co.mz/hls/index.m3u8
 #EXTINF:0001 tvg-id="GzjkBwRPP1x8dy" tvg-chno="2" group-title="famelack (mz) [mz] [False]" tvg-logo="", Reino Infantil
 https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
-#EXTINF:0001 tvg-id="m6EnoHPyxPHtyb" tvg-chno="3" group-title="famelack (mz) [mz] [False]" tvg-logo="", TV Mana Mocambique
+#EXTINF:0001 tvg-id="bBv6zB9QdJENZV" tvg-chno="3" group-title="famelack (mz) [mz] [False]" tvg-logo="", Televisao Academica
+https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
+#EXTINF:0001 tvg-id="m6EnoHPyxPHtyb" tvg-chno="4" group-title="famelack (mz) [mz] [False]" tvg-logo="", TV Mana Mocambique
 https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8
-#EXTINF:0001 tvg-id="HY7rVLsoZbudni" tvg-chno="4" group-title="famelack (mz) [mz] [False]" tvg-logo="", TV Vitoria
-https://stmv1.voxplayer.com.br/inacio/inacio/playlist.m3u8
-#EXTINF:0001 tvg-id="d9fej3TfK3oWu0" tvg-chno="5" group-title="famelack (mz) [mz] [False]" tvg-logo="", TVM
-https://stream.tvm.co.mz/hls/tvm/playlist.m3u8

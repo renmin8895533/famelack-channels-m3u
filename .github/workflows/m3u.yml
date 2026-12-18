@@ -3,6 +3,15 @@ name: 更新 M3U 频道列表
 on:
   schedule:
     - cron: '0 * * * *'
+    - cron: '17 3 * * *' # 每日单独刷新台标索引
+  push:
+    paths:
+      - '.github/workflows/m3u.yml'
+      - 'famelack-channels.py'
+      - 'config/**'
+      - 'logos/**'
+      - 'tools/build_logo_index.py'
+      - 'tests/**'
   workflow_dispatch:
     inputs:
       force:
@@ -25,10 +34,14 @@ jobs:
       - name: 检出当前仓库
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
+      - name: 验证分组和台标匹配
+        run: python3 -m unittest discover -s tests
+
       - name: 检查数据源、生成并提交列表
         shell: bash
         env:
           FORCE_REBUILD: ${{ inputs.force || false }}
+          REFRESH_LOGOS: ${{ github.event.schedule == '17 3 * * *' }}
           PYTHONUTF8: '1'
         run: |
           source_url=https://github.com/famelack/famelack-channels.git
@@ -38,8 +51,10 @@ jobs:
             echo '::error::无法确认数据源的 Git 提交'
             exit 1
           fi
-          if [[ ${FORCE_REBUILD:-false} != true && -f .latest && $(cat .latest) == "$latest" ]]; then
-            echo '数据源未变化，跳过生成。'
+          build=$(git ls-tree HEAD -- .github/workflows/m3u.yml famelack-channels.py config logos/index.json logos/assets tools/build_logo_index.py | git hash-object --stdin)
+          if [[ $FORCE_REBUILD != true && $REFRESH_LOGOS != true && -f .latest && -f .m3u-build &&
+                $(cat .latest) == "$latest" && $(cat .m3u-build) == "$build" ]]; then
+            echo '数据和生成配置均未变化，跳过生成。'
             exit 0
           fi
 
@@ -48,40 +63,52 @@ jobs:
           git init --quiet "$work/famelack-channels"
           git -C "$work/famelack-channels" fetch --no-tags --depth=1 "$source_url" "$latest"
           git -C "$work/famelack-channels" checkout --quiet --detach FETCH_HEAD
-          # 新版数据将地区列表从 tv/raw/countries 移到了 tv/countries。
-          tv="$work/famelack-channels/tv"
-          if [[ -d "$tv/countries" && ! -d "$tv/raw/countries" ]]; then
-            mkdir -p "$tv/raw"
-            mv -- "$tv/countries" "$tv/raw/countries"
+          logo_index=logos/public-index.json
+          # 台标索引故障不应阻挡频道更新：保留上次成功的匹配。
+          if curl -fsSL --retry 1 --max-time 20 https://iptv-org.github.io/api/channels.json -o "$work/channels.json" &&
+             curl -fsSL --retry 1 --max-time 20 https://iptv-org.github.io/api/logos.json -o "$work/logos.json" &&
+             python3 tools/build_logo_index.py --source "$work/famelack-channels" --channels "$work/channels.json" \
+               --logos "$work/logos.json" --output "$work/public-index.json"; then
+            logo_index="$work/public-index.json"
+          else
+            echo '::warning::公开台标索引暂不可用，沿用上次缓存。'
           fi
-          root=$PWD
-          (
-            cd "$work"
-            python3 "$root/famelack-channels.py"
-            python3 - <<'PY'
+          python3 famelack-channels.py --source "$work/famelack-channels" --output "$work/m3u" \
+            --repository "$GITHUB_REPOSITORY" --branch "$GITHUB_REF_NAME" --public-logos "$logo_index"
+          python3 - "$work" <<'PY'
           from pathlib import Path
+          import re
+          import sys
 
-          countries = Path('famelack-channels/tv/raw/countries')
-          expected = {p.with_suffix('.m3u').name for p in countries.glob('*.json') if p.is_file()}
-          playlists = Path('m3u')
+          work = Path(sys.argv[1])
+          tv = work / 'famelack-channels/tv'
+          countries = tv / ('countries' if (tv / 'countries').is_dir() else 'raw/countries')
+          expected = {f'{p.stem}.m3u' for p in countries.glob('*.json') if re.fullmatch('[a-z]{2}', p.stem)}
+          playlists = work / 'm3u'
           actual = {p.name for p in playlists.glob('*.m3u') if p.is_file()}
-          if not expected or actual != expected | {'_all.m3u', '_dach.m3u'}:
+          if not expected or actual != expected | {'_all.m3u', '_dach.m3u', '_by_type.m3u'}:
               raise SystemExit('生成的地区列表不完整，保留上次发布结果。')
+          totals = {}
           for name in sorted(actual):
               with (playlists / name).open(encoding='utf-8') as file:
                   if file.readline().strip() != '#EXTM3U':
                       raise SystemExit(f'无效的 M3U 文件：{name}')
-                  if name == '_all.m3u' and not any(line.startswith('#EXTINF:') for line in file):
-                      raise SystemExit('总列表没有频道，保留上次发布结果。')
+                  totals[name] = sum(line.startswith('#EXTINF:') for line in file)
+          if not totals['_all.m3u'] or totals['_all.m3u'] != totals['_by_type.m3u']:
+              raise SystemExit('地区总表和类型总表不一致，保留上次发布结果。')
           print(f'已验证 {len(actual)} 份 M3U 文件。')
           PY
-          )
 
           mkdir -p m3u
           find m3u -maxdepth 1 -type f -name '*.m3u' -delete
           cp -- "$work"/m3u/*.m3u m3u/
           printf '%s\n' "$latest" > .latest
-          git add -A -- .latest m3u
+          printf '%s\n' "$build" > .m3u-build
+          git add -A -- .latest .m3u-build m3u
+          if [[ $logo_index == "$work/public-index.json" ]]; then
+            cp -- "$logo_index" logos/public-index.json
+            git add -- logos/public-index.json
+          fi
           if git diff --cached --quiet; then
             echo '没有需要提交的变更。'
             exit 0

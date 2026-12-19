@@ -7,15 +7,17 @@ https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="KFm0NDZdja9VIZ" tvg-chno="4" group-title="孟加拉国" tvg-logo="https://i.imgur.com/2Lzhiq6.png",Gazi TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="4YEv6QH62bmCSw" tvg-chno="5" group-title="孟加拉国" tvg-logo="https://i.imgur.com/vIJTVia.png",Madani Channel Bangla
+#EXTINF:-1 tvg-id="Wwhvqcf42TbssO" tvg-chno="5" group-title="孟加拉国" tvg-logo="https://i.imgur.com/9V6lrgV.png",M3U World 4K
+https://m3uworld4k.paid4k.workers.dev/index.m3u8
+#EXTINF:-1 tvg-id="4YEv6QH62bmCSw" tvg-chno="6" group-title="孟加拉国" tvg-logo="https://i.imgur.com/vIJTVia.png",Madani Channel Bangla
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
-#EXTINF:-1 tvg-id="WDIG8PeTo2iZDe" tvg-chno="6" group-title="孟加拉国" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg",Matribhumi TV
+#EXTINF:-1 tvg-id="WDIG8PeTo2iZDe" tvg-chno="7" group-title="孟加拉国" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg",Matribhumi TV
 https://live.playmax.live/matribhumi/index.m3u8
-#EXTINF:-1 tvg-id="ecpZNzhGiUTI3F" tvg-chno="7" group-title="孟加拉国" tvg-logo="https://i.imgur.com/475qK5T.png",My TV
+#EXTINF:-1 tvg-id="ecpZNzhGiUTI3F" tvg-chno="8" group-title="孟加拉国" tvg-logo="https://i.imgur.com/475qK5T.png",My TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="dm1aFguTzJoeDM" tvg-chno="8" group-title="孟加拉国" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png",NAN TV
+#EXTINF:-1 tvg-id="dm1aFguTzJoeDM" tvg-chno="9" group-title="孟加拉国" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png",NAN TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="rxGkYuJllm8fkD" tvg-chno="9" group-title="孟加拉国" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg",Rajdhani TV
+#EXTINF:-1 tvg-id="rxGkYuJllm8fkD" tvg-chno="10" group-title="孟加拉国" tvg-logo="https://i.imgur.com/MBm2gPz.jpeg",Rajdhani TV
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
-#EXTINF:-1 tvg-id="K8OFg70tOZ5TpR" tvg-chno="10" group-title="孟加拉国" tvg-logo="https://i.imgur.com/yu8ugqt.png",RTV
+#EXTINF:-1 tvg-id="K8OFg70tOZ5TpR" tvg-chno="11" group-title="孟加拉国" tvg-logo="https://i.imgur.com/yu8ugqt.png",RTV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8

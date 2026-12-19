@@ -113,9 +113,7 @@ https://hls.nejat.live/hls/stream.m3u8
 https://hls.tmtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PDYUVQOORGvET6" tvg-chno="57" group-title="伊朗" tvg-logo="https://i.imgur.com/U4sKHWy.png",TV ITN
 https://itnhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="hukeqny6nOwPuT" tvg-chno="58" group-title="伊朗" tvg-logo="https://i.imgur.com/BT7EtfB.png",WiseHumanTv
-https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
-#EXTINF:-1 tvg-id="3CG7FQ47ykhGlU" tvg-chno="59" group-title="伊朗" tvg-logo="https://i.imgur.com/X38vWJ1.png",YourTime TV
+#EXTINF:-1 tvg-id="3CG7FQ47ykhGlU" tvg-chno="58" group-title="伊朗" tvg-logo="https://i.imgur.com/X38vWJ1.png",YourTime TV
 https://live.yourtime.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-id="sufBrIYaOUMBHf" tvg-chno="60" group-title="伊朗" tvg-logo="",Zed TV
+#EXTINF:-1 tvg-id="sufBrIYaOUMBHf" tvg-chno="59" group-title="伊朗" tvg-logo="",Zed TV
 https://zedhls.wns.live/hls/stream.m3u8

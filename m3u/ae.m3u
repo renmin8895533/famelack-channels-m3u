@@ -1,59 +1,57 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="o7f2wdALXEzHZs" tvg-chno="1" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/hVNIwgE.png",Ajman TV
-https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="2TkyVV55zzBzz3" tvg-chno="2" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/eEV4r6J.jpg",Al Arabiya Business
+#EXTINF:-1 tvg-id="2TkyVV55zzBzz3" tvg-chno="1" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/eEV4r6J.jpg",Al Arabiya Business
 https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="tn94bXCcZQXp4I" tvg-chno="3" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/Hoc3cfO.png",Al Arabiya Programs
+#EXTINF:-1 tvg-id="tn94bXCcZQXp4I" tvg-chno="2" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/Hoc3cfO.png",Al Arabiya Programs
 https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="axtrtUohLCP3GM" tvg-chno="4" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/6G6fxs5.png",Al Mashhad
+#EXTINF:-1 tvg-id="axtrtUohLCP3GM" tvg-chno="3" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/6G6fxs5.png",Al Mashhad
 https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]
-#EXTINF:-1 tvg-id="Y4O8X4bPqh2Vx5" tvg-chno="5" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/zkBT0C8.png",Al Qamar TV
+#EXTINF:-1 tvg-id="Y4O8X4bPqh2Vx5" tvg-chno="4" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/zkBT0C8.png",Al Qamar TV
 https://streamer3.premio.link/alqamar/playlist.m3u8
-#EXTINF:-1 tvg-id="21EXltGyaMhzfR" tvg-chno="6" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/otAHLRo.png",Al Shallal TV
+#EXTINF:-1 tvg-id="21EXltGyaMhzfR" tvg-chno="5" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/otAHLRo.png",Al Shallal TV
 https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="yR85LzOCV21lPt" tvg-chno="7" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/WGX5SCx.png",Al Sharqiya Min Kabla
+#EXTINF:-1 tvg-id="yR85LzOCV21lPt" tvg-chno="6" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/WGX5SCx.png",Al Sharqiya Min Kabla
 https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="U4Ytf8HCWlTZ0o" tvg-chno="8" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/zgMqQPQ.png",Al Wousta TV
+#EXTINF:-1 tvg-id="U4Ytf8HCWlTZ0o" tvg-chno="7" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/zgMqQPQ.png",Al Wousta TV
 https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Sv9OTAq0k25EOS" tvg-chno="9" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/rBixF3P.png",Al Yaum TV
+#EXTINF:-1 tvg-id="Sv9OTAq0k25EOS" tvg-chno="8" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/rBixF3P.png",Al Yaum TV
 https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
-#EXTINF:-1 tvg-id="L928jkxbfp0TYR" tvg-chno="10" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/NXFkYFj.png",Alarabiya
+#EXTINF:-1 tvg-id="L928jkxbfp0TYR" tvg-chno="9" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/NXFkYFj.png",Alarabiya
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="acbY5wCKKgtMnI" tvg-chno="11" group-title="阿拉伯联合酋长国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png",CNBC Arabiya
+#EXTINF:-1 tvg-id="acbY5wCKKgtMnI" tvg-chno="10" group-title="阿拉伯联合酋长国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png",CNBC Arabiya
 https://cnbc-live.akamaized.net/cnbc/master.m3u8
-#EXTINF:-1 tvg-id="T411svN9rFZRYL" tvg-chno="12" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/lF8UxvR.png",MBC FM
+#EXTINF:-1 tvg-id="T411svN9rFZRYL" tvg-chno="11" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/lF8UxvR.png",MBC FM
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
-#EXTINF:-1 tvg-id="tjO1W5XivBV60a" tvg-chno="13" group-title="阿拉伯联合酋长国" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg",Nour TV
+#EXTINF:-1 tvg-id="tjO1W5XivBV60a" tvg-chno="12" group-title="阿拉伯联合酋长国" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg",Nour TV
 https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
-#EXTINF:-1 tvg-id="DgkoxRlTPJUaap" tvg-chno="14" group-title="阿拉伯联合酋长国" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",NTV UAE HD
+#EXTINF:-1 tvg-id="DgkoxRlTPJUaap" tvg-chno="13" group-title="阿拉伯联合酋长国" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",NTV UAE HD
 https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
-#EXTINF:-1 tvg-id="tzTABG45l31V9t" tvg-chno="15" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/1ztVXUi.png",Peace TV Bangla
+#EXTINF:-1 tvg-id="tzTABG45l31V9t" tvg-chno="14" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/1ztVXUi.png",Peace TV Bangla
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
-#EXTINF:-1 tvg-id="3Icuxq5qeDrJdW" tvg-chno="16" group-title="阿拉伯联合酋长国" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/chinese.jpg",Peace TV Chinese
+#EXTINF:-1 tvg-id="3Icuxq5qeDrJdW" tvg-chno="15" group-title="阿拉伯联合酋长国" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/chinese.jpg",Peace TV Chinese
 https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8
-#EXTINF:-1 tvg-id="NuZWaHtBzZXXC8" tvg-chno="17" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/rjgCM2B.png",Peace TV English
+#EXTINF:-1 tvg-id="NuZWaHtBzZXXC8" tvg-chno="16" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/rjgCM2B.png",Peace TV English
 https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
-#EXTINF:-1 tvg-id="SgbKpnUMcIpXd6" tvg-chno="18" group-title="阿拉伯联合酋长国" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg",Peace TV Urdu
+#EXTINF:-1 tvg-id="SgbKpnUMcIpXd6" tvg-chno="17" group-title="阿拉伯联合酋长国" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/urdu.jpg",Peace TV Urdu
 https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
-#EXTINF:-1 tvg-id="9BNETtZqVeBnGA" tvg-chno="19" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/AbrHI7K.png",PMC
+#EXTINF:-1 tvg-id="9BNETtZqVeBnGA" tvg-chno="18" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/AbrHI7K.png",PMC
 https://pmchls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="dwZ9cyjkWtVGIa" tvg-chno="20" group-title="阿拉伯联合酋长国" tvg-logo="",PMC Royale
+#EXTINF:-1 tvg-id="dwZ9cyjkWtVGIa" tvg-chno="19" group-title="阿拉伯联合酋长国" tvg-logo="",PMC Royale
 https://pmcrohls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="fmocYbtQ1fFZhn" tvg-chno="21" group-title="阿拉伯联合酋长国" tvg-logo="https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png",Pulse95 Radio
+#EXTINF:-1 tvg-id="fmocYbtQ1fFZhn" tvg-chno="20" group-title="阿拉伯联合酋长国" tvg-logo="https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png",Pulse95 Radio
 https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
-#EXTINF:-1 tvg-id="OijQbjwV7a9kgP" tvg-chno="22" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/Wd3Xvd1.png",Sharjah 2
+#EXTINF:-1 tvg-id="OijQbjwV7a9kgP" tvg-chno="21" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/Wd3Xvd1.png",Sharjah 2
 https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="IhAqN9CcULw7M0" tvg-chno="23" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/q7GGALe.png",Sharjah Radio
+#EXTINF:-1 tvg-id="IhAqN9CcULw7M0" tvg-chno="22" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/q7GGALe.png",Sharjah Radio
 https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8
-#EXTINF:-1 tvg-id="8RMhUftFipxVz5" tvg-chno="24" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/MxZlOvc.png",Sharjah Radio Quran
+#EXTINF:-1 tvg-id="8RMhUftFipxVz5" tvg-chno="23" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/MxZlOvc.png",Sharjah Radio Quran
 https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
-#EXTINF:-1 tvg-id="RC2hZ1z0vrHMtE" tvg-chno="25" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/Oz2bPOt.png",Sharjah TV
+#EXTINF:-1 tvg-id="RC2hZ1z0vrHMtE" tvg-chno="24" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/Oz2bPOt.png",Sharjah TV
 https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="lHA8lYSDtLC5LR" tvg-chno="26" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/SvjU4h6.png",Sky News Arabia
+#EXTINF:-1 tvg-id="lHA8lYSDtLC5LR" tvg-chno="25" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/SvjU4h6.png",Sky News Arabia
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
-#EXTINF:-1 tvg-id="za3qiXgehwFjJ6" tvg-chno="27" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/FjtzQQs.png",Sky News Arabia Vertical
+#EXTINF:-1 tvg-id="za3qiXgehwFjJ6" tvg-chno="26" group-title="阿拉伯联合酋长国" tvg-logo="https://i.imgur.com/FjtzQQs.png",Sky News Arabia Vertical
 https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8
-#EXTINF:-1 tvg-id="9O197zg8eEKLG6" tvg-chno="28" group-title="阿拉伯联合酋长国" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png",Spacetoon Arabic
+#EXTINF:-1 tvg-id="9O197zg8eEKLG6" tvg-chno="27" group-title="阿拉伯联合酋长国" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png",Spacetoon Arabic
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
-#EXTINF:-1 tvg-id="rbtvbfV1OrLd1T" tvg-chno="29" group-title="阿拉伯联合酋长国" tvg-logo="https://maraya.faulio.com/storage/mediagallery/33/d7/fullhd_b25ca838c984b6ee2a9a254560f1e7bc1b04aa33.png",Watar Radio
+#EXTINF:-1 tvg-id="rbtvbfV1OrLd1T" tvg-chno="28" group-title="阿拉伯联合酋长国" tvg-logo="https://maraya.faulio.com/storage/mediagallery/33/d7/fullhd_b25ca838c984b6ee2a9a254560f1e7bc1b04aa33.png",Watar Radio
 https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8

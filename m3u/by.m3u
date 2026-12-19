@@ -1,19 +1,17 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="sZmkKrrkQZCHvn" tvg-chno="1" group-title="白俄罗斯" tvg-logo="",Belarus-4 Gomel
 https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="HbRUt7FKalezmx" tvg-chno="2" group-title="白俄罗斯" tvg-logo="",Belarus-4 Vitebsk
-https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="yxXfCHd5uHQMJD" tvg-chno="3" group-title="白俄罗斯" tvg-logo="https://i.imgur.com/NJsRFud.png",Belarus-5
+#EXTINF:-1 tvg-id="yxXfCHd5uHQMJD" tvg-chno="2" group-title="白俄罗斯" tvg-logo="https://i.imgur.com/NJsRFud.png",Belarus-5
 https://streaming.thestream.cyou/live/7001.m3u8
-#EXTINF:-1 tvg-id="Fzrfx3wDU4y6Uc" tvg-chno="4" group-title="白俄罗斯" tvg-logo="https://i.imgur.com/BP7tY6F.png",Belarus-24
+#EXTINF:-1 tvg-id="Fzrfx3wDU4y6Uc" tvg-chno="3" group-title="白俄罗斯" tvg-logo="https://i.imgur.com/BP7tY6F.png",Belarus-24
 https://streaming.thestream.cyou/live/7003.m3u8
-#EXTINF:-1 tvg-id="tZZIrq25t0jwoj" tvg-chno="5" group-title="白俄罗斯" tvg-logo="https://pbs.twimg.com/profile_images/1902997619724480512/jY6I1qIH_400x400.jpg",Radio Mir
+#EXTINF:-1 tvg-id="tZZIrq25t0jwoj" tvg-chno="4" group-title="白俄罗斯" tvg-logo="https://pbs.twimg.com/profile_images/1902997619724480512/jY6I1qIH_400x400.jpg",Radio Mir
 https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="X52MQmppYpmBGG" tvg-chno="6" group-title="白俄罗斯" tvg-logo="https://www.beltelecom.by/sites/default/files/styles/200200/public/tv-channels/2025-10/sporttv.png",Sport TV
+#EXTINF:-1 tvg-id="X52MQmppYpmBGG" tvg-chno="5" group-title="白俄罗斯" tvg-logo="https://www.beltelecom.by/sites/default/files/styles/200200/public/tv-channels/2025-10/sporttv.png",Sport TV
 https://media1.skifnet.by/sporttv/index.m3u8
-#EXTINF:-1 tvg-id="iVRQOIdUpv5uQH" tvg-chno="7" group-title="白俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png",STV
+#EXTINF:-1 tvg-id="iVRQOIdUpv5uQH" tvg-chno="6" group-title="白俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%B1%D0%B5%D0%BB%D0%BE%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%C2%AB%D0%A1%D0%A2%D0%92%C2%BB.svg.png",STV
 https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="qXDjb50le3QgvB" tvg-chno="8" group-title="白俄罗斯" tvg-logo="https://i.imgur.com/qr26qQn.png",Vitebsk
+#EXTINF:-1 tvg-id="qXDjb50le3QgvB" tvg-chno="7" group-title="白俄罗斯" tvg-logo="https://i.imgur.com/qr26qQn.png",Vitebsk
 https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="VPw9H4sE13a0ma" tvg-chno="9" group-title="白俄罗斯" tvg-logo="https://beltelecom.by/sites/default/files/2026-02/img-news-btk-new-channel-voentv_0.png",VoyenTV
+#EXTINF:-1 tvg-id="VPw9H4sE13a0ma" tvg-chno="8" group-title="白俄罗斯" tvg-logo="https://beltelecom.by/sites/default/files/2026-02/img-news-btk-new-channel-voentv_0.png",VoyenTV
 https://media1.skifnet.by/voentv/index.m3u8

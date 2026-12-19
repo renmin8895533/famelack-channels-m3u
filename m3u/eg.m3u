@@ -13,11 +13,9 @@ https://ctv.icopts.app/CTV/index.fmp4.m3u8
 https://9090video.mobtada.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="9PE4R6NdLx4OF9" tvg-chno="7" group-title="埃及" tvg-logo="https://i.imgur.com/1UUjU26.png",Huda TV
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
-#EXTINF:-1 tvg-id="fNaU3D7B0hjX9J" tvg-chno="8" group-title="埃及" tvg-logo="https://i.imgur.com/XjBIi0e.png",Hya TV
-https://freem3u.xyz/api/live/play.m3u8?vid=187
-#EXTINF:-1 tvg-id="7QNwjfAH3tZtOn" tvg-chno="9" group-title="埃及" tvg-logo="https://i.imgur.com/zojMTP9.png",Koogi TV
+#EXTINF:-1 tvg-id="7QNwjfAH3tZtOn" tvg-chno="8" group-title="埃及" tvg-logo="https://i.imgur.com/zojMTP9.png",Koogi TV
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PF2rCdojbPLZSt" tvg-chno="10" group-title="埃及" tvg-logo="https://i.imgur.com/o2elx0u.png",MBC Masr
+#EXTINF:-1 tvg-id="PF2rCdojbPLZSt" tvg-chno="9" group-title="埃及" tvg-logo="https://i.imgur.com/o2elx0u.png",MBC Masr
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="sq4B9IaZBUPu1Y" tvg-chno="11" group-title="埃及" tvg-logo="https://i.imgur.com/pZyKaUH.png",Watan TV
+#EXTINF:-1 tvg-id="sq4B9IaZBUPu1Y" tvg-chno="10" group-title="埃及" tvg-logo="https://i.imgur.com/pZyKaUH.png",Watan TV
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8

@@ -160,7 +160,7 @@ https://cdn.pishow.tv/ott/live/397/master.m3u8
 #EXTINF:-1 tvg-id="11mm2krgckDdmX" tvg-chno="80" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/channels/Bhakti_dhara1.png",Bhakti Dhara
 https://newsliveindia.com:4433/bhaktidhara/index.m3u8
 #EXTINF:-1 tvg-id="6Z0ZX4JRDQtQyO" tvg-chno="81" group-title="印度" tvg-logo="https://bhaktiplay.com/images/icons/logo.png",Bhakti Play
-https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8
+https://qn-01273-mum-2-07-1---7247-gbsv.http.global.dns.qwilted-cds.cqloud.com/OTM/OTM_BhaktiFlix-SCTE_CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="gGAJzpLs3bP2Is" tvg-chno="82" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhaktisagar.png",Bhakti Sagar
 https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8
 #EXTINF:-1 tvg-id="Wcb7TBAbBXeWFR" tvg-chno="83" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_AtoZ.png",Bharat AtoZ
@@ -250,7 +250,7 @@ https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
 #EXTINF:-1 tvg-id="6u3l6oVG0TuEFi" tvg-chno="125" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s142774_ld_h15_aa.png?lock=720x540",Darshana TV
 https://mumt04.tangotv.in/m18aqlK4DARSHANATV/index.m3u8
 #EXTINF:-1 tvg-id="AfFqS4ksrh8KmF" tvg-chno="126" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s142776_ld_h15_aa.png?lock=720x540",DD Arun Prabha
-https://cdn.pishow.tv/ott/live/32/master.m3u8
+https://d2lk5u59tns74c.cloudfront.net/out/v1/308556d9fd1246adb479ef012a39bbfe/index.m3u8
 #EXTINF:-1 tvg-id="NSNMcEbhYyHcvr" tvg-chno="127" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s142777_ld_h15_aa.png?lock=720x540",DD Assam
 https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
 #EXTINF:-1 tvg-id="7rTPTBcKPdrgn5" tvg-chno="128" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png?lock=720x540",DD Bangla
@@ -314,11 +314,11 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/in
 #EXTINF:-1 tvg-id="FCckxA9xKjRmBd" tvg-chno="157" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s142808_ld_h9_aa.png?lock=720x540",DD Urdu
 https://cdn.pishow.tv/ott/live/8/master.m3u8
 #EXTINF:-1 tvg-id="Vma78Sz4exxJIg" tvg-chno="158" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s142807_ld_h9_ab.png?lock=720x540",DD Uttar Pradesh
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/70d4f6874fa64032a685e3123520f07d/index.m3u8
+https://cdn.pishow.tv/ott/live/36/master.m3u8
 #EXTINF:-1 tvg-id="taQrpUS98Q9cUj" tvg-chno="159" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s142809_ld_h15_aa.png?lock=720x540",DD Uttarakhand
 https://cdn.pishow.tv/ott/live/17/master.m3u8
 #EXTINF:-1 tvg-id="mEbS8uqzoCHKUd" tvg-chno="160" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s142810_ld_h15_aa.png?lock=720x540",DD Yadagiri
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8
+https://cdn.pishow.tv/ott/live/21/master.m3u8
 #EXTINF:-1 tvg-id="uz8Vz0NLWEuYTb" tvg-chno="161" group-title="印度" tvg-logo="https://desichannel.in/wp-content/uploads/2025/01/desi-channel.png",Desi Channel
 https://desichannel.kableone.com/desichannel/master.m3u8
 #EXTINF:-1 tvg-id="rnivSWdt8sVuKz" tvg-chno="162" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Arihant_TV.png",Dharm Sandesh
@@ -574,7 +574,7 @@ https://live-kanaknews.videostech.cloud/master.m3u8
 #EXTINF:-1 tvg-id="zbZiQGQz80vtiG" tvg-chno="287" group-title="印度" tvg-logo="https://i.imgur.com/FCXqPer.png",Kannur Vision
 https://stream.logichost.in/kannurvision/live/playlist.m3u8
 #EXTINF:-1 tvg-id="dKTtrFcAzjZPS1" tvg-chno="288" group-title="印度" tvg-logo="https://i.imgur.com/e9qTjgB.png",Kappa TV
-https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8
+https://cdn.pishow.tv/ott/live/1123/master.m3u8
 #EXTINF:-1 tvg-id="hbxhAgHip1S3vA" tvg-chno="289" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/newsbeatkarnataka.png",Karnataka News Beat
 https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8
 #EXTINF:-1 tvg-id="QeZZAyX9jL7hSA" tvg-chno="290" group-title="印度" tvg-logo="https://coakerala.com/wp-content/uploads/2014/11/KSD-VISION-district-channel.jpg",Kasargod Vision
@@ -583,38 +583,38 @@ https://live.skystream.in/live/kasaragodvsn/index.m3u8
 https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
 #EXTINF:-1 tvg-id="rZBdScMdsqHH5a" tvg-chno="292" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143259_ld_h15_aa.png?lock=720x540",Kaumudy TV
 https://cdn.pishow.tv/ott/live/1237/master.m3u8
-#EXTINF:-1 tvg-id="J4zH8eLhXxExBw" tvg-chno="293" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/kbcnews.png",KBC News
-https://stream.ottlive.co.in/kbcnews/index.m3u8
-#EXTINF:-1 tvg-id="Zt7m6gNnIdd9pw" tvg-chno="294" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png",KBP Times
+#EXTINF:-1 tvg-id="Zt7m6gNnIdd9pw" tvg-chno="293" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png",KBP Times
 https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
-#EXTINF:-1 tvg-id="cYLbDzx5Xp5btM" tvg-chno="295" group-title="印度" tvg-logo="https://play-lh.googleusercontent.com/sfxGAj8et5iKbygQ7Plp6gSvsvLodM4b7HU0K_1dx_etJMo3FUEIkf0z7KdWTEb-Gwhx5Vz9bQjpB8g_oz6jry0=w240-h480",KCN Kasargod
+#EXTINF:-1 tvg-id="cYLbDzx5Xp5btM" tvg-chno="294" group-title="印度" tvg-logo="https://play-lh.googleusercontent.com/sfxGAj8et5iKbygQ7Plp6gSvsvLodM4b7HU0K_1dx_etJMo3FUEIkf0z7KdWTEb-Gwhx5Vz9bQjpB8g_oz6jry0=w240-h480",KCN Kasargod
 https://live.skystream.in/live/kcnksrgod/index.m3u8
-#EXTINF:-1 tvg-id="G6k1ZjhDNh4dkc" tvg-chno="296" group-title="印度" tvg-logo="https://i.imgur.com/SWNjyyp.png",Kerala Vision
+#EXTINF:-1 tvg-id="G6k1ZjhDNh4dkc" tvg-chno="295" group-title="印度" tvg-logo="https://i.imgur.com/SWNjyyp.png",Kerala Vision
 https://samitaorigin.tangotv.in/KERALAVISION/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="T9ZEP3O8PiBPJm" tvg-chno="297" group-title="印度" tvg-logo="https://i.imgur.com/l5Li5Pd.png",Khabar Fast
+#EXTINF:-1 tvg-id="T9ZEP3O8PiBPJm" tvg-chno="296" group-title="印度" tvg-logo="https://i.imgur.com/l5Li5Pd.png",Khabar Fast
 https://mumt04.tangotv.in/m18aqlK4KHABARFAST/index.m3u8
-#EXTINF:-1 tvg-id="E7zZEA4tiycqQS" tvg-chno="298" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143262_ld_h15_aa.png?lock=720x540",Khabrain Abhi Tak
+#EXTINF:-1 tvg-id="E7zZEA4tiycqQS" tvg-chno="297" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143262_ld_h15_aa.png?lock=720x540",Khabrain Abhi Tak
 https://mumt05.tangotv.in/87NeALx2KHABRAINABHITAK/index.m3u8
-#EXTINF:-1 tvg-id="XQvgQHnICJbGHz" tvg-chno="299" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143265_ld_h9_aa.png?lock=720x540",Khushboo Bangla
+#EXTINF:-1 tvg-id="XQvgQHnICJbGHz" tvg-chno="298" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143265_ld_h9_aa.png?lock=720x540",Khushboo Bangla
 https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
-#EXTINF:-1 tvg-id="gd2Fi6EkFmVQHE" tvg-chno="300" group-title="印度" tvg-logo="https://i.imgur.com/kj4OEsb.png",Kite Victers
+#EXTINF:-1 tvg-id="gd2Fi6EkFmVQHE" tvg-chno="299" group-title="印度" tvg-logo="https://i.imgur.com/kj4OEsb.png",Kite Victers
 https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="tsXbJhy4cv7ZTf" tvg-chno="301" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KnockBhakti.png",Knock Bhakti
+#EXTINF:-1 tvg-id="tsXbJhy4cv7ZTf" tvg-chno="300" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KnockBhakti.png",Knock Bhakti
 https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8
-#EXTINF:-1 tvg-id="JPDyrJfsOhD27m" tvg-chno="302" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540",Kolkata TV
+#EXTINF:-1 tvg-id="JPDyrJfsOhD27m" tvg-chno="301" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540",Kolkata TV
 https://cdn.ottlive.co.in/kolkatatv/index.m3u8
-#EXTINF:-1 tvg-id="li1gY7ENRS1rrP" tvg-chno="303" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/2f8e3b371c660faa2f43a7f0942948a4.png",KTV Bangla
+#EXTINF:-1 tvg-id="li1gY7ENRS1rrP" tvg-chno="302" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/2f8e3b371c660faa2f43a7f0942948a4.png",KTV Bangla
 https://stream.ottlive.co.in/ktvbangla/index.m3u8
-#EXTINF:-1 tvg-id="GCwuScspl9yYvb" tvg-chno="304" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Lakshya_TV.png",Lakshya TV
+#EXTINF:-1 tvg-id="GCwuScspl9yYvb" tvg-chno="303" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Lakshya_TV.png",Lakshya TV
 https://yuppnimrestreammum.akamaized.net/181224/smil:lakshyatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="OPYMr8m82UumDM" tvg-chno="305" group-title="印度" tvg-logo="https://www.livetimes.news/wp-content/uploads/2021/11/LT-logoConverted-01.png",Live Times
+#EXTINF:-1 tvg-id="OPYMr8m82UumDM" tvg-chno="304" group-title="印度" tvg-logo="https://www.livetimes.news/wp-content/uploads/2021/11/LT-logoConverted-01.png",Live Times
 https://stream.ottlive.co.in/livetimetv/index.m3u8
-#EXTINF:-1 tvg-id="npWMlhszbahyEG" tvg-chno="306" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NYXN8.png?lock=720x540",Living India News
+#EXTINF:-1 tvg-id="npWMlhszbahyEG" tvg-chno="305" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NYXN8.png?lock=720x540",Living India News
 https://livingindia.ottlive.co.in/livingindia/index.m3u8
-#EXTINF:-1 tvg-id="cPsdoRpt4RorvT" tvg-chno="307" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/lokmatbharat.png",Lokmat Bharat
+#EXTINF:-1 tvg-id="cPsdoRpt4RorvT" tvg-chno="306" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/lokmatbharat.png",Lokmat Bharat
 https://stream.ottlive.co.in/lokmatbharat/index.m3u8
-#EXTINF:-1 tvg-id="VXP5lL9k6DpCj1" tvg-chno="308" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143284_ld_h15_aa.png?lock=720x540",Lokshahi News
+#EXTINF:-1 tvg-id="VXP5lL9k6DpCj1" tvg-chno="307" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143284_ld_h15_aa.png?lock=720x540",Lokshahi News
 https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8
+#EXTINF:-1 tvg-id="oWN2iexDP0j3zq" tvg-chno="308" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/M_Nadu.png",M Nadu TV
+https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
 #EXTINF:-1 tvg-id="sQi8gO2jivJFzd" tvg-chno="309" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143287_ld_h15_aa.png?lock=720x540",Madha TV
 https://cdn.pishow.tv/ott/live/1265/master.m3u8
 #EXTINF:-1 tvg-id="G6EPo5snuFFqgb" tvg-chno="310" group-title="印度" tvg-logo="https://i.imgur.com/YKCo0hU.png",Madhimugam TV
@@ -682,7 +682,7 @@ https://meialai.iptelevishion.com/meialai/2/index.m3u8
 #EXTINF:-1 tvg-id="1XJd7qpYUEcBIn" tvg-chno="341" group-title="印度" tvg-logo="https://i.imgur.com/klNH4tV.png",Mercy TV
 https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8
 #EXTINF:-1 tvg-id="4RxcyPtBPh6UEs" tvg-chno="342" group-title="印度" tvg-logo="https://i.ibb.co/CBgJ4QV/metro-logo.jpg",Metro TV
-https://stream.ottlive.co.in/metrotv/index.m3u8
+https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
 #EXTINF:-1 tvg-id="4YuHmguvOwBKqp" tvg-chno="343" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143539_ld_h15_aa.png?lock=720x540",Mh 1 Music
 https://livestream.jswk.online/playlisttest/live/playlist.m3u8
 #EXTINF:-1 tvg-id="KQhpNcBBX75IXu" tvg-chno="344" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143540_ld_h15_aa.png?lock=720x540",Mh 1 News
@@ -895,226 +895,226 @@ https://samitaorigin.tangotv.in/PEACEOFMIND/SAMITAORIGIN/index.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3PEARTV/index.m3u8
 #EXTINF:-1 tvg-id="JbHPtLWtt2xU3p" tvg-chno="448" group-title="印度" tvg-logo="https://i.imgur.com/5PyJj2n.png",Peppers TV
 https://cdn.pishow.tv/ott/live/1383/master.m3u8
-#EXTINF:-1 tvg-id="SG9Ve3JSbgUv0y" tvg-chno="449" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pickleball_Now.png",Pickleball Now
+#EXTINF:-1 tvg-id="2iSNLB29xcqhee" tvg-chno="449" group-title="印度" tvg-logo="https://play-lh.googleusercontent.com/Oh0y8uEVV7LIlMBig3mi5xthzsUeOMWXxkHh6CpNf8uousEVwTCCEgLnNIYPPOd5aWw5f7lAWOqPqP93y2H7",Periyar Vision
+https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
+#EXTINF:-1 tvg-id="SG9Ve3JSbgUv0y" tvg-chno="450" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pickleball_Now.png",Pickleball Now
 https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
-#EXTINF:-1 tvg-id="4pYcVHobR81E70" tvg-chno="450" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143650_ld_h15_aa.png?lock=720x540",Pitaara
+#EXTINF:-1 tvg-id="4pYcVHobR81E70" tvg-chno="451" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143650_ld_h15_aa.png?lock=720x540",Pitaara
 https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8
-#EXTINF:-1 tvg-id="5YgzDv05Sf4EVi" tvg-chno="451" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PitaaraComedy.png",Pitaara Comedy
+#EXTINF:-1 tvg-id="5YgzDv05Sf4EVi" tvg-chno="452" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PitaaraComedy.png",Pitaara Comedy
 https://pitaara-lg.vgcdn.net/v1/vglive-sk-217489/playlist.m3u8
-#EXTINF:-1 tvg-id="0SPpP5Sh5iKnC1" tvg-chno="452" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PMC_Telugu.png",PMC Telugu
+#EXTINF:-1 tvg-id="0SPpP5Sh5iKnC1" tvg-chno="453" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PMC_Telugu.png",PMC Telugu
 https://mumbai-edge.smartplaytv.in/PMC/index.m3u8
-#EXTINF:-1 tvg-id="tfp5EYtXsX1Kxg" tvg-chno="453" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143664_ld_h9_aa.png?lock=720x540",Polimer News
+#EXTINF:-1 tvg-id="tfp5EYtXsX1Kxg" tvg-chno="454" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143664_ld_h9_aa.png?lock=720x540",Polimer News
 https://mumt05.tangotv.in/87NeALx2POLIMERNEWS/index.m3u8
-#EXTINF:-1 tvg-id="LwA5028hMgNMuT" tvg-chno="454" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143665_ld_h15_aa.png?lock=720x540",Polimer TV
+#EXTINF:-1 tvg-id="LwA5028hMgNMuT" tvg-chno="455" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143665_ld_h15_aa.png?lock=720x540",Polimer TV
 https://mumt04.tangotv.in/m18aqlK4POLIMERTV/index.m3u8
-#EXTINF:-1 tvg-id="nrgAerhxDTf9Sg" tvg-chno="455" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143669_ld_h15_aa.png?lock=720x540",Power TV
+#EXTINF:-1 tvg-id="nrgAerhxDTf9Sg" tvg-chno="456" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143669_ld_h15_aa.png?lock=720x540",Power TV
 https://mumt06.tangotv.in/qYyB8fXVPOWERTV/index.m3u8
-#EXTINF:-1 tvg-id="NCxeYtYP4o56VX" tvg-chno="456" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143670_ld_h15_aa.png?lock=720x540",Powervision TV
+#EXTINF:-1 tvg-id="NCxeYtYP4o56VX" tvg-chno="457" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143670_ld_h15_aa.png?lock=720x540",Powervision TV
 https://dksfwd26nz1.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="0dyYWdL2ThKM9F" tvg-chno="457" group-title="印度" tvg-logo="https://i.ibb.co/XrBb1DNZ/1000153157.png",Powran Media
+#EXTINF:-1 tvg-id="0dyYWdL2ThKM9F" tvg-chno="458" group-title="印度" tvg-logo="https://i.ibb.co/XrBb1DNZ/1000153157.png",Powran Media
 https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
-#EXTINF:-1 tvg-id="RSOJeJ0x1S1WaB" tvg-chno="458" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143671_ld_h15_aa.png?lock=720x540",Prag News
+#EXTINF:-1 tvg-id="RSOJeJ0x1S1WaB" tvg-chno="459" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143671_ld_h15_aa.png?lock=720x540",Prag News
 https://hls.pragnews.com/master.m3u8
-#EXTINF:-1 tvg-id="WKKUMu6TFlrDTi" tvg-chno="459" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143578_ld_h15_aa.png?lock=720x540",Prameya News7
+#EXTINF:-1 tvg-id="WKKUMu6TFlrDTi" tvg-chno="460" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143578_ld_h15_aa.png?lock=720x540",Prameya News7
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7c8ab820-a4ad-4c48-b326-2d7bc6639cef/index.m3u8
-#EXTINF:-1 tvg-id="diraMquaPn3zpl" tvg-chno="460" group-title="印度" tvg-logo="https://i.imgur.com/1OUfPzr.png",Prarthana Bhawan TV
+#EXTINF:-1 tvg-id="diraMquaPn3zpl" tvg-chno="461" group-title="印度" tvg-logo="https://i.imgur.com/1OUfPzr.png",Prarthana Bhawan TV
 https://fta.ektv.in/live/623/master.m3u8
-#EXTINF:-1 tvg-id="4n5iiqjTZL5R8m" tvg-chno="461" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prarthana_Life.png",Prarthana Life
+#EXTINF:-1 tvg-id="4n5iiqjTZL5R8m" tvg-chno="462" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prarthana_Life.png",Prarthana Life
 https://livetv.tarangplus.in/prarthana-origin/live/playlist.m3u8
-#EXTINF:-1 tvg-id="0dR8dfzEcToK2o" tvg-chno="462" group-title="印度" tvg-logo="https://i.imgur.com/HNsg5Px.png",Pratham Khabar 24x7
+#EXTINF:-1 tvg-id="0dR8dfzEcToK2o" tvg-chno="463" group-title="印度" tvg-logo="https://i.imgur.com/HNsg5Px.png",Pratham Khabar 24x7
 https://stream.ottlive.co.in/prathamkhabar24x7/index.m3u8
-#EXTINF:-1 tvg-id="44ZYVRutJQV4vt" tvg-chno="463" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/channels/Pratham_news.png",Pratham News
+#EXTINF:-1 tvg-id="44ZYVRutJQV4vt" tvg-chno="464" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/channels/Pratham_news.png",Pratham News
 https://samitaorigin.tangotv.in/PRATHAMNEWS/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="2JoeYZZVkTc4Qw" tvg-chno="464" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143674_ld_h15_aa.png?lock=720x540",Pratidin Time
+#EXTINF:-1 tvg-id="2JoeYZZVkTc4Qw" tvg-chno="465" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143674_ld_h15_aa.png?lock=720x540",Pratidin Time
 https://streams.tangotv.in/PROTIDINTIME/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="9YojBoSQFXqQxC" tvg-chno="465" group-title="印度" tvg-logo="https://i.imgur.com/1dHarb7.png",Pravasi Channel
+#EXTINF:-1 tvg-id="9YojBoSQFXqQxC" tvg-chno="466" group-title="印度" tvg-logo="https://i.imgur.com/1dHarb7.png",Pravasi Channel
 https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="Zgkfulnr4VrTSO" tvg-chno="466" group-title="印度" tvg-logo="https://i.imgur.com/RQoDzpN.png",Prime News
+#EXTINF:-1 tvg-id="Zgkfulnr4VrTSO" tvg-chno="467" group-title="印度" tvg-logo="https://i.imgur.com/RQoDzpN.png",Prime News
 https://stream.ottlive.co.in/primenews/index.m3u8
-#EXTINF:-1 tvg-id="8BOHx9OWNUjXnX" tvg-chno="467" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_9_News.png",Prime9 News
+#EXTINF:-1 tvg-id="8BOHx9OWNUjXnX" tvg-chno="468" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_9_News.png",Prime9 News
 https://stream.ottlive.co.in/prime9news/index.m3u8
-#EXTINF:-1 tvg-id="B8IEss7YndOSBr" tvg-chno="468" group-title="印度" tvg-logo="https://i.imgur.com/DG0x4UD.png",Prudent Media
+#EXTINF:-1 tvg-id="B8IEss7YndOSBr" tvg-chno="469" group-title="印度" tvg-logo="https://i.imgur.com/DG0x4UD.png",Prudent Media
 https://prudentmcdn.rixcast.com/prudentm.m3u8
-#EXTINF:-1 tvg-id="VCaW6pzuF6jtxo" tvg-chno="469" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143681_ld_h15_aa.png?lock=720x540",PTC Chakde
+#EXTINF:-1 tvg-id="VCaW6pzuF6jtxo" tvg-chno="470" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143681_ld_h15_aa.png?lock=720x540",PTC Chakde
 https://mumt06.tangotv.in/qYyB8fXVPTCCHAKDE/index.m3u8
-#EXTINF:-1 tvg-id="BSRC0L5LCijtzM" tvg-chno="470" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143682_ld_h15_ab.png?lock=720x540",PTC Music
+#EXTINF:-1 tvg-id="BSRC0L5LCijtzM" tvg-chno="471" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143682_ld_h15_ab.png?lock=720x540",PTC Music
 https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
-#EXTINF:-1 tvg-id="h5ZEdljx5FiEEW" tvg-chno="471" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143683_ld_h15_aa.png?lock=720x540",PTC News
+#EXTINF:-1 tvg-id="h5ZEdljx5FiEEW" tvg-chno="472" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143683_ld_h15_aa.png?lock=720x540",PTC News
 https://mumt06.tangotv.in/qYyB8fXVPTCNEWS/index.m3u8
-#EXTINF:-1 tvg-id="FY1VLGbREDGrKy" tvg-chno="472" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s159123_ld_h15_aa.png?lock=720x540",PTC Punjabi
+#EXTINF:-1 tvg-id="FY1VLGbREDGrKy" tvg-chno="473" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s159123_ld_h15_aa.png?lock=720x540",PTC Punjabi
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3e22a9c278db4e3eb779afd42e41b0a6/index.m3u8
-#EXTINF:-1 tvg-id="I4bi0cyOPNt9eJ" tvg-chno="473" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143684_ld_h15_aa.png?lock=720x540",PTC Punjabi Gold
+#EXTINF:-1 tvg-id="I4bi0cyOPNt9eJ" tvg-chno="474" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143684_ld_h15_aa.png?lock=720x540",PTC Punjabi Gold
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/index.m3u8
-#EXTINF:-1 tvg-id="i7am2OU4gUCux5" tvg-chno="474" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NG05K.png?lock=720x540",PTC Simran
+#EXTINF:-1 tvg-id="i7am2OU4gUCux5" tvg-chno="475" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NG05K.png?lock=720x540",PTC Simran
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3bc92ffb55814535801f929a1ac96c57/index.m3u8
-#EXTINF:-1 tvg-id="GVWd2L1ff4sVmY" tvg-chno="475" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Public_First.png",Public First
+#EXTINF:-1 tvg-id="GVWd2L1ff4sVmY" tvg-chno="476" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Public_First.png",Public First
 https://samitaorigin.tangotv.in/PUBLICFIRST/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="WcVSwnwXJXy7AW" tvg-chno="476" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143686_ld_h9_aa.png?lock=720x540",Public Movies
+#EXTINF:-1 tvg-id="WcVSwnwXJXy7AW" tvg-chno="477" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143686_ld_h9_aa.png?lock=720x540",Public Movies
 https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
-#EXTINF:-1 tvg-id="M9aU0MbuAj43LW" tvg-chno="477" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143687_ld_h15_aa.png?lock=720x540",Public Music
+#EXTINF:-1 tvg-id="M9aU0MbuAj43LW" tvg-chno="478" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143687_ld_h15_aa.png?lock=720x540",Public Music
 https://mumt04.tangotv.in/m18aqlK4PUBLICMUSIC/index.m3u8
-#EXTINF:-1 tvg-id="7XgChwKZszQTxP" tvg-chno="478" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143688_ld_h15_aa.png?lock=720x540",Public TV
+#EXTINF:-1 tvg-id="7XgChwKZszQTxP" tvg-chno="479" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143688_ld_h15_aa.png?lock=720x540",Public TV
 https://mumt04.tangotv.in/m18aqlK4PUBLICTV/index.m3u8
-#EXTINF:-1 tvg-id="56lg9ymbmY71OW" tvg-chno="479" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s158328_ld_h15_aa.png?lock=720x540",Pudhari News
+#EXTINF:-1 tvg-id="56lg9ymbmY71OW" tvg-chno="480" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s158328_ld_h15_aa.png?lock=720x540",Pudhari News
 https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="WuglMDY1bXYG3i" tvg-chno="480" group-title="印度" tvg-logo="https://i.imgur.com/v5urG30.png",Pulari TV
+#EXTINF:-1 tvg-id="WuglMDY1bXYG3i" tvg-chno="481" group-title="印度" tvg-logo="https://i.imgur.com/v5urG30.png",Pulari TV
 https://mumbai-edge.smartplaytv.in/PulariTV/index.m3u8
-#EXTINF:-1 tvg-id="2fzoH7w9mGxjC6" tvg-chno="481" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pulse_24.png",Pulse 24
+#EXTINF:-1 tvg-id="2fzoH7w9mGxjC6" tvg-chno="482" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pulse_24.png",Pulse 24
 https://stream.ottlive.co.in/pulse24news/index.m3u8
-#EXTINF:-1 tvg-id="S6bgzNDIMhyMj9" tvg-chno="482" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Punjab_Plus.png",Punjab Plus
+#EXTINF:-1 tvg-id="S6bgzNDIMhyMj9" tvg-chno="483" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Punjab_Plus.png",Punjab Plus
 https://punjabplustv.akamaized.net/punjabplustv/master.m3u8
-#EXTINF:-1 tvg-id="QUftSDxya2fWl7" tvg-chno="483" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143691_ld_h15_aa.png?lock=720x540",Punjabi Hits
+#EXTINF:-1 tvg-id="QUftSDxya2fWl7" tvg-chno="484" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143691_ld_h15_aa.png?lock=720x540",Punjabi Hits
 https://livingindia.ottlive.co.in/punjabihits/index.m3u8
-#EXTINF:-1 tvg-id="Lj0jcKEiUbdUoD" tvg-chno="484" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/Punjabi_Music_HD.png",Punjabi Music HD
+#EXTINF:-1 tvg-id="Lj0jcKEiUbdUoD" tvg-chno="485" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/Punjabi_Music_HD.png",Punjabi Music HD
 https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="puttCC33EGjZMn" tvg-chno="485" group-title="印度" tvg-logo="https://www.thegtcnetwork.com/punjabi-shorts.jpg",Punjabi Shorts
+#EXTINF:-1 tvg-id="puttCC33EGjZMn" tvg-chno="486" group-title="印度" tvg-logo="https://www.thegtcnetwork.com/punjabi-shorts.jpg",Punjabi Shorts
 https://gtc.ottlive.co.in/punjabshort/index.m3u8
-#EXTINF:-1 tvg-id="bgKDA0WTNFHCAZ" tvg-chno="486" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/PunjabiTV.png",Punjabi TV
+#EXTINF:-1 tvg-id="bgKDA0WTNFHCAZ" tvg-chno="487" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/PunjabiTV.png",Punjabi TV
 https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="W6BLborN8SuFdq" tvg-chno="487" group-title="印度" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/yattyv.png",Puthiya Thalaimurai
+#EXTINF:-1 tvg-id="W6BLborN8SuFdq" tvg-chno="488" group-title="印度" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/yattyv.png",Puthiya Thalaimurai
 https://streams.tangotv.in/PUTHIYATHALAIMURAI/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="gdBQBhYi6BjCc2" tvg-chno="488" group-title="印度" tvg-logo="https://www.lyngsat.com/logo/tv/pp/puthiya-thalaimurai-express-in.png",Puthiya Thalaimurai Express
+#EXTINF:-1 tvg-id="gdBQBhYi6BjCc2" tvg-chno="489" group-title="印度" tvg-logo="https://www.lyngsat.com/logo/tv/pp/puthiya-thalaimurai-express-in.png",Puthiya Thalaimurai Express
 https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="V0xFZR1j8SWBFI" tvg-chno="489" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143693_ld_h15_aa.png?lock=720x540",Puthuyugam TV
+#EXTINF:-1 tvg-id="V0xFZR1j8SWBFI" tvg-chno="490" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143693_ld_h15_aa.png?lock=720x540",Puthuyugam TV
 https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8
-#EXTINF:-1 tvg-id="ReU46IvJ4Ajzlt" tvg-chno="490" group-title="印度" tvg-logo="https://www.theq.tv/wp-content/uploads/2023/10/The-Q-new-Logo.png",Q TV
+#EXTINF:-1 tvg-id="ReU46IvJ4Ajzlt" tvg-chno="491" group-title="印度" tvg-logo="https://www.theq.tv/wp-content/uploads/2023/10/The-Q-new-Logo.png",Q TV
 https://mumt05.tangotv.in/87NeALx2THEQ/index.m3u8
-#EXTINF:-1 tvg-id="66Y47J5TNlRuH2" tvg-chno="491" group-title="印度" tvg-logo="https://i.imgur.com/XUnWcZF.png",R Plus
+#EXTINF:-1 tvg-id="66Y47J5TNlRuH2" tvg-chno="492" group-title="印度" tvg-logo="https://i.imgur.com/XUnWcZF.png",R Plus
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
-#EXTINF:-1 tvg-id="F5kqV9e0WrjdNZ" tvg-chno="492" group-title="印度" tvg-logo="https://i.imgur.com/dpI7XPC.png",R Plus Gold
+#EXTINF:-1 tvg-id="F5kqV9e0WrjdNZ" tvg-chno="493" group-title="印度" tvg-logo="https://i.imgur.com/dpI7XPC.png",R Plus Gold
 https://stream.ottlive.co.in/rplusgold/index.m3u8
-#EXTINF:-1 tvg-id="mGPAqhYfv6rI9M" tvg-chno="493" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/raatdinbangla.png",Raatdin Bangla
+#EXTINF:-1 tvg-id="mGPAqhYfv6rI9M" tvg-chno="494" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/raatdinbangla.png",Raatdin Bangla
 https://server.playontv.in/raatdinbangla/index.m3u8
-#EXTINF:-1 tvg-id="q8PDExMkdTjnyP" tvg-chno="494" group-title="印度" tvg-logo="https://i.imgur.com/05B5USY.png",Raftaar Media
+#EXTINF:-1 tvg-id="q8PDExMkdTjnyP" tvg-chno="495" group-title="印度" tvg-logo="https://i.imgur.com/05B5USY.png",Raftaar Media
 https://6n3yorwpy9ok-hls-live.5centscdn.com/raftaarmedia/243bd1ce0387f18005abfc43b001646a.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="YU6IdeiX4PCOZN" tvg-chno="495" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/Ragni.png",Ragni
+#EXTINF:-1 tvg-id="YU6IdeiX4PCOZN" tvg-chno="496" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/Ragni.png",Ragni
 https://samitaorigin.tangotv.in/RAGNITV/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="xPU4Ep9UnoE2H1" tvg-chno="496" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143704_ld_h15_ab.png?lock=720x540",Raj Digital Plus
+#EXTINF:-1 tvg-id="xPU4Ep9UnoE2H1" tvg-chno="497" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143704_ld_h15_ab.png?lock=720x540",Raj Digital Plus
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8
-#EXTINF:-1 tvg-id="tbb6ZubLHleUTm" tvg-chno="497" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143705_ld_h15_aa.png?lock=720x540",Raj Musix Kannada
+#EXTINF:-1 tvg-id="tbb6ZubLHleUTm" tvg-chno="498" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143705_ld_h15_aa.png?lock=720x540",Raj Musix Kannada
 https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
-#EXTINF:-1 tvg-id="9vPSRptx3djmI0" tvg-chno="498" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143706_ld_h15_aa.png?lock=720x540",Raj Musix Malayalam
+#EXTINF:-1 tvg-id="9vPSRptx3djmI0" tvg-chno="499" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143706_ld_h15_aa.png?lock=720x540",Raj Musix Malayalam
 https://mumt04.tangotv.in/m18aqlK4RAJMUSIXMALAYALAM/index.m3u8
-#EXTINF:-1 tvg-id="O8NYQl6XZSN5KI" tvg-chno="499" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143707_ld_h15_aa.png?lock=720x540",Raj Musix Tamil
+#EXTINF:-1 tvg-id="O8NYQl6XZSN5KI" tvg-chno="500" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143707_ld_h15_aa.png?lock=720x540",Raj Musix Tamil
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8
-#EXTINF:-1 tvg-id="63hGISr8CwvRME" tvg-chno="500" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143708_ld_h15_aa.png?lock=720x540",Raj Musix Telugu
+#EXTINF:-1 tvg-id="63hGISr8CwvRME" tvg-chno="501" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143708_ld_h15_aa.png?lock=720x540",Raj Musix Telugu
 https://cdn.pishow.tv/ott/live/1213/master.m3u8
-#EXTINF:-1 tvg-id="H8FV3EZwTMp3sk" tvg-chno="501" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143710_ld_h15_aa.png?lock=720x540",Raj News Kannada
+#EXTINF:-1 tvg-id="H8FV3EZwTMp3sk" tvg-chno="502" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143710_ld_h15_aa.png?lock=720x540",Raj News Kannada
 https://cdn.pishow.tv/ott/live/1507/master.m3u8
-#EXTINF:-1 tvg-id="r0p0Kn8bekk9sb" tvg-chno="502" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143711_ld_h15_aa.png?lock=720x540",Raj News Malayalam
+#EXTINF:-1 tvg-id="r0p0Kn8bekk9sb" tvg-chno="503" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143711_ld_h15_aa.png?lock=720x540",Raj News Malayalam
 https://mumt04.tangotv.in/m18aqlK4RAJNEWSMALAYALAM/index.m3u8
-#EXTINF:-1 tvg-id="k1hlnUjE9zRTEd" tvg-chno="503" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143712_ld_h15_aa.png?lock=720x540",Raj News Telugu
+#EXTINF:-1 tvg-id="k1hlnUjE9zRTEd" tvg-chno="504" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143712_ld_h15_aa.png?lock=720x540",Raj News Telugu
 https://mumt04.tangotv.in/m18aqlK4RAJNEWSTELUGU/index.m3u8
-#EXTINF:-1 tvg-id="wW76ikHjiVOwr0" tvg-chno="504" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143715_ld_h15_aa.png?lock=720x540",Raj TV
+#EXTINF:-1 tvg-id="wW76ikHjiVOwr0" tvg-chno="505" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143715_ld_h15_aa.png?lock=720x540",Raj TV
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
-#EXTINF:-1 tvg-id="jq73SMmtq7ip2n" tvg-chno="505" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143717_ld_h15_aa.png?lock=720x540",Ramdhenu
+#EXTINF:-1 tvg-id="jq73SMmtq7ip2n" tvg-chno="506" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143717_ld_h15_aa.png?lock=720x540",Ramdhenu
 https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
-#EXTINF:-1 tvg-id="Y6bfeyNhdyn6WQ" tvg-chno="506" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143718_ld_h15_aa.png?lock=720x540",Rang
+#EXTINF:-1 tvg-id="Y6bfeyNhdyn6WQ" tvg-chno="507" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143718_ld_h15_aa.png?lock=720x540",Rang
 https://mumt01.tangotv.in/O5aw8Zn3RANG/index.m3u8
-#EXTINF:-1 tvg-id="5LYH9FEUyEjfRK" tvg-chno="507" group-title="印度" tvg-logo="https://i.imgur.com/8hnJuxa.png",Real News Kerala
+#EXTINF:-1 tvg-id="5LYH9FEUyEjfRK" tvg-chno="508" group-title="印度" tvg-logo="https://i.imgur.com/8hnJuxa.png",Real News Kerala
 https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="pnGJggUdajYfof" tvg-chno="508" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143722_ld_h15_aa.png?lock=720x540",Rengoni
+#EXTINF:-1 tvg-id="pnGJggUdajYfof" tvg-chno="509" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143722_ld_h15_aa.png?lock=720x540",Rengoni
 https://mumt05.tangotv.in/87NeALx2RENGONI/index.m3u8
-#EXTINF:-1 tvg-id="bmmqJ51so55rZ1" tvg-chno="509" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143697_ld_h15_aa.png?lock=720x540",Republic Bangla
+#EXTINF:-1 tvg-id="bmmqJ51so55rZ1" tvg-chno="510" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143697_ld_h15_aa.png?lock=720x540",Republic Bangla
 https://streams.tangotv.in/RBANGLA/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="TKhFhN2XH7hwnp" tvg-chno="510" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540",Republic Bharat
+#EXTINF:-1 tvg-id="TKhFhN2XH7hwnp" tvg-chno="511" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540",Republic Bharat
 https://d2lk5u59tns74c.cloudfront.net/out/v1/7e8b490d6b9c4013a3e3e874aa352212/index.m3u8
-#EXTINF:-1 tvg-id="ZED91SNRpIrDCw" tvg-chno="511" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s142883_ld_h15_aa.png?lock=720x540",Republic Kannada
+#EXTINF:-1 tvg-id="ZED91SNRpIrDCw" tvg-chno="512" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s142883_ld_h15_aa.png?lock=720x540",Republic Kannada
 https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8
-#EXTINF:-1 tvg-id="kXubqeHpomifn4" tvg-chno="512" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143723_ld_h15_aa.png?lock=720x540",Republic TV
+#EXTINF:-1 tvg-id="kXubqeHpomifn4" tvg-chno="513" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143723_ld_h15_aa.png?lock=720x540",Republic TV
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8
-#EXTINF:-1 tvg-id="mX4eTVEWUOx0ih" tvg-chno="513" group-title="印度" tvg-logo="https://i.imgur.com/9gImDY5.png",Rongeen TV
+#EXTINF:-1 tvg-id="mX4eTVEWUOx0ih" tvg-chno="514" group-title="印度" tvg-logo="https://i.imgur.com/9gImDY5.png",Rongeen TV
 https://mumbai-edge.smartplaytv.in/RongeenTV/index.m3u8
-#EXTINF:-1 tvg-id="tPfAlDpyFayFSy" tvg-chno="514" group-title="印度" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png",Rozana Spokesman
+#EXTINF:-1 tvg-id="tPfAlDpyFayFSy" tvg-chno="515" group-title="印度" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png",Rozana Spokesman
 https://livingindiaottlive.akamaized.net/spokesman/index.m3u8
-#EXTINF:-1 tvg-id="2uV212fIcUBGHy" tvg-chno="515" group-title="印度" tvg-logo="",RT India
+#EXTINF:-1 tvg-id="2uV212fIcUBGHy" tvg-chno="516" group-title="印度" tvg-logo="",RT India
 https://rt-india.rttv.com/dvr/rtindia/playlist.m3u8
-#EXTINF:-1 tvg-id="Mp7jPdJCFaMQOT" tvg-chno="516" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143733_ld_h15_aa.png?lock=720x540",Rupasi Bangla
+#EXTINF:-1 tvg-id="Mp7jPdJCFaMQOT" tvg-chno="517" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143733_ld_h15_aa.png?lock=720x540",Rupasi Bangla
 https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8
-#EXTINF:-1 tvg-id="i84zwDiCe1wQ5a" tvg-chno="517" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143735_ld_h15_aa.png?lock=720x540",Saam TV
+#EXTINF:-1 tvg-id="i84zwDiCe1wQ5a" tvg-chno="518" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143735_ld_h15_aa.png?lock=720x540",Saam TV
 https://streams.tangotv.in/SAAMTV/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="2N45Vh7bb7l998" tvg-chno="518" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s158864_ld_h15_aa.png?lock=720x540",Sach Bedhadak
+#EXTINF:-1 tvg-id="2N45Vh7bb7l998" tvg-chno="519" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s158864_ld_h15_aa.png?lock=720x540",Sach Bedhadak
 https://sbnews.nexcdn.online/sbnews/live/index.m3u8
-#EXTINF:-1 tvg-id="XTGqwKnkmgx3q8" tvg-chno="519" group-title="印度" tvg-logo="https://i.imgur.com/x13iiuI.png",Sadhna
+#EXTINF:-1 tvg-id="XTGqwKnkmgx3q8" tvg-chno="520" group-title="印度" tvg-logo="https://i.imgur.com/x13iiuI.png",Sadhna
 https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhanalivetv/live.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Vnqq3lbeGxXmee" tvg-chno="520" group-title="印度" tvg-logo="https://i.imgur.com/799WMit.png",Sadhna News Madhya Pradesh/Chhattisgarh
+#EXTINF:-1 tvg-id="Vnqq3lbeGxXmee" tvg-chno="521" group-title="印度" tvg-logo="https://i.imgur.com/799WMit.png",Sadhna News Madhya Pradesh/Chhattisgarh
 https://mumt04.tangotv.in/m18aqlK4SADHNEWSPMRAJ/index.m3u8
-#EXTINF:-1 tvg-id="6p8OF4pl6YqUYl" tvg-chno="521" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143736_ld_h15_aa.png?lock=720x540",Sadhna TV
+#EXTINF:-1 tvg-id="6p8OF4pl6YqUYl" tvg-chno="522" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143736_ld_h15_aa.png?lock=720x540",Sadhna TV
 https://mumt05.tangotv.in/87NeALx2SADHNATV/index.m3u8
-#EXTINF:-1 tvg-id="QWXpNLMCynkNha" tvg-chno="522" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sadvidya_TV.png",Sadvidya TV
+#EXTINF:-1 tvg-id="QWXpNLMCynkNha" tvg-chno="523" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sadvidya_TV.png",Sadvidya TV
 https://server.thelegitpro.in/sadvidya/sadvidya/index.m3u8
-#EXTINF:-1 tvg-id="x77twNOeEoFaIl" tvg-chno="523" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143739_ld_h15_aa.png?lock=720x540",Safari TV
+#EXTINF:-1 tvg-id="x77twNOeEoFaIl" tvg-chno="524" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143739_ld_h15_aa.png?lock=720x540",Safari TV
 https://mumt04.tangotv.in/m18aqlK4SAFARITV/index.m3u8
-#EXTINF:-1 tvg-id="mPghEXbtAQ3NU4" tvg-chno="524" group-title="印度" tvg-logo="https://i.imgur.com/3e0tsrx.png",Sai TV
+#EXTINF:-1 tvg-id="mPghEXbtAQ3NU4" tvg-chno="525" group-title="印度" tvg-logo="https://i.imgur.com/3e0tsrx.png",Sai TV
 https://mumbai-edge.smartplaytv.in/SaiTV/index.m3u8
-#EXTINF:-1 tvg-id="KrU0z3biyFEoXP" tvg-chno="525" group-title="印度" tvg-logo="",Sairam TV
+#EXTINF:-1 tvg-id="KrU0z3biyFEoXP" tvg-chno="526" group-title="印度" tvg-logo="",Sairam TV
 https://mumt04.tangotv.in/m18aqlK4SAIRAMTV/index.m3u8
-#EXTINF:-1 tvg-id="2gdiosQPCXMWaH" tvg-chno="526" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143744_ld_h15_aa.png?lock=720x540",Sakshi TV
+#EXTINF:-1 tvg-id="2gdiosQPCXMWaH" tvg-chno="527" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143744_ld_h15_aa.png?lock=720x540",Sakshi TV
 https://stream.ottlive.co.in/sakshitv/index.m3u8
-#EXTINF:-1 tvg-id="hwish9wcp3Wd4E" tvg-chno="527" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144466_ld_h15_aa.png?lock=720x540",Salaam TV
+#EXTINF:-1 tvg-id="hwish9wcp3Wd4E" tvg-chno="528" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144466_ld_h15_aa.png?lock=720x540",Salaam TV
 https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8
-#EXTINF:-1 tvg-id="HKqrpg1Qj0ELtn" tvg-chno="528" group-title="印度" tvg-logo="https://content.jdmagicbox.com/comp/bangalore/l5/080pxx80.xx80.150207120517.e4l5/catalogue/salvation-tv-network-pvt-m-g-road-bangalore-religious-organizations-1sabn2d.jpg",Salvation TV
+#EXTINF:-1 tvg-id="HKqrpg1Qj0ELtn" tvg-chno="529" group-title="印度" tvg-logo="https://content.jdmagicbox.com/comp/bangalore/l5/080pxx80.xx80.150207120517.e4l5/catalogue/salvation-tv-network-pvt-m-g-road-bangalore-religious-organizations-1sabn2d.jpg",Salvation TV
 https://ktismaservers.in:3902/live/salvationtvlive.m3u8
-#EXTINF:-1 tvg-id="ajS0cvLLFj4aA6" tvg-chno="529" group-title="印度" tvg-logo="https://i.ibb.co/cLXkYvr/IMG-20230610-140232.jpg",Samachar Plus 24x7
+#EXTINF:-1 tvg-id="ajS0cvLLFj4aA6" tvg-chno="530" group-title="印度" tvg-logo="https://i.ibb.co/cLXkYvr/IMG-20230610-140232.jpg",Samachar Plus 24x7
 https://mumt05.tangotv.in/87NeALx2VERTENTSAMACHARPLUS/index.m3u8
-#EXTINF:-1 tvg-id="9J8XVVklN76RgG" tvg-chno="530" group-title="印度" tvg-logo="https://i.imgur.com/N6tKUZv.png",Sana Plus
+#EXTINF:-1 tvg-id="9J8XVVklN76RgG" tvg-chno="531" group-title="印度" tvg-logo="https://i.imgur.com/N6tKUZv.png",Sana Plus
 https://stream.ottlive.co.in/sanaplus/index.m3u8
-#EXTINF:-1 tvg-id="DKzckGKXpvfco3" tvg-chno="531" group-title="印度" tvg-logo="https://i.imgur.com/CR7DGBv.png",Sana TV
+#EXTINF:-1 tvg-id="DKzckGKXpvfco3" tvg-chno="532" group-title="印度" tvg-logo="https://i.imgur.com/CR7DGBv.png",Sana TV
 https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6d9e864-ec16-410a-804d-ccf8f720bfaa/index.m3u8
-#EXTINF:-1 tvg-id="fWUKA2dH9lJnaq" tvg-chno="532" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143755_ld_h15_aa.png?lock=720x540",Sandesh News
+#EXTINF:-1 tvg-id="fWUKA2dH9lJnaq" tvg-chno="533" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143755_ld_h15_aa.png?lock=720x540",Sandesh News
 https://stream.ottlive.co.in/sandeshnews/index.m3u8
-#EXTINF:-1 tvg-id="pfMWY9QNez7wE8" tvg-chno="533" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540",Sangeet Bangla
+#EXTINF:-1 tvg-id="pfMWY9QNez7wE8" tvg-chno="534" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00211H7T.png?lock=720x540",Sangeet Bangla
 https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
-#EXTINF:-1 tvg-id="IzValI1YwAraNb" tvg-chno="534" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143757_ld_h15_aa.png?lock=720x540",Sangeet Bhojpuri
+#EXTINF:-1 tvg-id="IzValI1YwAraNb" tvg-chno="535" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143757_ld_h15_aa.png?lock=720x540",Sangeet Bhojpuri
 https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/index.m3u8
-#EXTINF:-1 tvg-id="0NacWIR4w00KtK" tvg-chno="535" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sangeet_Marathi.png",Sangeet Marathi
+#EXTINF:-1 tvg-id="0NacWIR4w00KtK" tvg-chno="536" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sangeet_Marathi.png",Sangeet Marathi
 https://cdn.pishow.tv/ott/live/1229/master.m3u8
-#EXTINF:-1 tvg-id="nYCc6zGILdN6gA" tvg-chno="536" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fb64ab576dd7ed93942eaf11c3282afc.jpg",Sanjha TV
+#EXTINF:-1 tvg-id="nYCc6zGILdN6gA" tvg-chno="537" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fb64ab576dd7ed93942eaf11c3282afc.jpg",Sanjha TV
 https://sanjhatv.kableone.com/sanjhatv/master.m3u8
-#EXTINF:-1 tvg-id="U9A01ovFs1ubOM" tvg-chno="537" group-title="印度" tvg-logo="https://i.imgur.com/2z0bDRD.png",Sankara TV
+#EXTINF:-1 tvg-id="U9A01ovFs1ubOM" tvg-chno="538" group-title="印度" tvg-logo="https://i.imgur.com/2z0bDRD.png",Sankara TV
 https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8
-#EXTINF:-1 tvg-id="02FZNtdjYpb1eU" tvg-chno="538" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143760_ld_h15_aa.png?lock=720x540",Sansad TV 1
+#EXTINF:-1 tvg-id="02FZNtdjYpb1eU" tvg-chno="539" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143760_ld_h15_aa.png?lock=720x540",Sansad TV 1
 https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8
-#EXTINF:-1 tvg-id="7uZQEY7iiyput2" tvg-chno="539" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540",Sansad TV 2
+#EXTINF:-1 tvg-id="7uZQEY7iiyput2" tvg-chno="540" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540",Sansad TV 2
 https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
-#EXTINF:-1 tvg-id="s3huqQ6oei8dK4" tvg-chno="540" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143713_ld_h15_aa.png?lock=720x540",Sanskar TV
+#EXTINF:-1 tvg-id="s3huqQ6oei8dK4" tvg-chno="541" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143713_ld_h15_aa.png?lock=720x540",Sanskar TV
 https://d2lk5u59tns74c.cloudfront.net/out/v1/bc57af15b4df4200af5fa4c1d6ab0a72/index.m3u8
-#EXTINF:-1 tvg-id="CgczkiC4JePEcK" tvg-chno="541" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143763_ld_h15_aa.png?lock=720x540",Santvani Channel
+#EXTINF:-1 tvg-id="CgczkiC4JePEcK" tvg-chno="542" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143763_ld_h15_aa.png?lock=720x540",Santvani Channel
 https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="JzfAglJ9Ny5EMU" tvg-chno="542" group-title="印度" tvg-logo="https://i.imgur.com/QZHNS8j.png",Sarv Dharm Sangam
+#EXTINF:-1 tvg-id="JzfAglJ9Ny5EMU" tvg-chno="543" group-title="印度" tvg-logo="https://i.imgur.com/QZHNS8j.png",Sarv Dharm Sangam
 https://mumt01.tangotv.in/O5aw8Zn3SARAVDHARAMSANGAM/index.m3u8
-#EXTINF:-1 tvg-id="EKcnL0a3BrBd7I" tvg-chno="543" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143766_ld_h15_aa.png?lock=720x540",Satsang TV
+#EXTINF:-1 tvg-id="EKcnL0a3BrBd7I" tvg-chno="544" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143766_ld_h15_aa.png?lock=720x540",Satsang TV
 https://d2lk5u59tns74c.cloudfront.net/out/v1/e903e03c2b414ee0b74db68d7779ccad/index.m3u8
-#EXTINF:-1 tvg-id="Lck2b3wVULKQMN" tvg-chno="544" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143774_ld_h15_aa.png?lock=720x540",Shalom
+#EXTINF:-1 tvg-id="Lck2b3wVULKQMN" tvg-chno="545" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143774_ld_h15_aa.png?lock=720x540",Shalom
 https://b-dsv8.planetcast.in/ShalomIndia/master.m3u8
-#EXTINF:-1 tvg-id="SBk2Qj8AzOR7jC" tvg-chno="545" group-title="印度" tvg-logo="",Shalom Global
+#EXTINF:-1 tvg-id="SBk2Qj8AzOR7jC" tvg-chno="546" group-title="印度" tvg-logo="",Shalom Global
 https://d28xtgmk9tfk6b.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="ibAqBNM71LWGaM" tvg-chno="546" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/channels/SarnamTV.png",Sharnam TV
+#EXTINF:-1 tvg-id="ibAqBNM71LWGaM" tvg-chno="547" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/channels/SarnamTV.png",Sharnam TV
 https://mumt06.tangotv.in/qYyB8fXVSHARNAMTV/index.m3u8
-#EXTINF:-1 tvg-id="MbzQS4V6JfVF6Y" tvg-chno="547" group-title="印度" tvg-logo="https://i.imgur.com/6hTshsG.png",Shekinah TV
+#EXTINF:-1 tvg-id="MbzQS4V6JfVF6Y" tvg-chno="548" group-title="印度" tvg-logo="https://i.imgur.com/6hTshsG.png",Shekinah TV
 https://samitaorigin.tangotv.in/SHEKINAHTV/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="ntFXvg9cVQFfHp" tvg-chno="548" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00297P3E.png?lock=720x540",Shemaroo Josh
+#EXTINF:-1 tvg-id="ntFXvg9cVQFfHp" tvg-chno="549" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00297P3E.png?lock=720x540",Shemaroo Josh
 https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/index.m3u8
-#EXTINF:-1 tvg-id="4ciMUf6WMS6BWG" tvg-chno="549" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143777_ld_h15_aa.png?lock=720x540",Shemaroo Marathi Bana
+#EXTINF:-1 tvg-id="4ciMUf6WMS6BWG" tvg-chno="550" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143777_ld_h15_aa.png?lock=720x540",Shemaroo Marathi Bana
 https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="gR16qKPbBDMld8" tvg-chno="550" group-title="印度" tvg-logo="https://i.imgur.com/UNNcOef.png",Shemaroo TV
+#EXTINF:-1 tvg-id="gR16qKPbBDMld8" tvg-chno="551" group-title="印度" tvg-logo="https://i.imgur.com/UNNcOef.png",Shemaroo TV
 https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SFKXffDUm0ifze" tvg-chno="551" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143779_ld_h15_aa.png?lock=720x540",Shemaroo Umang
+#EXTINF:-1 tvg-id="SFKXffDUm0ifze" tvg-chno="552" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143779_ld_h15_aa.png?lock=720x540",Shemaroo Umang
 https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="iWWi0T97H3myax" tvg-chno="552" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/Shree_Hazursahibji.png",Shree Hazur Sahibji
+#EXTINF:-1 tvg-id="iWWi0T97H3myax" tvg-chno="553" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/Shree_Hazursahibji.png",Shree Hazur Sahibji
 https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="BJ2oxyC3nTqjWh" tvg-chno="553" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/channels/shri_Sanatan_TV.png",Shree Sanatan TV
+#EXTINF:-1 tvg-id="BJ2oxyC3nTqjWh" tvg-chno="554" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/channels/shri_Sanatan_TV.png",Shree Sanatan TV
 https://sanatan.valamtv.in/hls/shree/bhattji.m3u8
-#EXTINF:-1 tvg-id="uvkmpLjbVNRKJD" tvg-chno="554" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/channels/Shri_Shyam.png",Shri Shyam TV
+#EXTINF:-1 tvg-id="uvkmpLjbVNRKJD" tvg-chno="555" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/channels/Shri_Shyam.png",Shri Shyam TV
 https://7xshreeshyam.akamaized.net/shreeshyamtv/index.m3u8
-#EXTINF:-1 tvg-id="Nzdl8BH1gG7FXh" tvg-chno="555" group-title="印度" tvg-logo="https://i.imgur.com/RQhorAG.png",Shubh Cinema TV
+#EXTINF:-1 tvg-id="Nzdl8BH1gG7FXh" tvg-chno="556" group-title="印度" tvg-logo="https://i.imgur.com/RQhorAG.png",Shubh Cinema TV
 https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
-#EXTINF:-1 tvg-id="K8jUpXwS13h3um" tvg-chno="556" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143783_ld_h15_aa.png?lock=720x540",Shubh TV
+#EXTINF:-1 tvg-id="K8jUpXwS13h3um" tvg-chno="557" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143783_ld_h15_aa.png?lock=720x540",Shubh TV
 https://d2g1vdc6ozl2o8.cloudfront.net/out/v1/0a0dc7d7911b4fddbb4dfc963fdd4b9e/index.m3u8
-#EXTINF:-1 tvg-id="ZmXNNTCojJYO9C" tvg-chno="557" group-title="印度" tvg-logo="https://i.imgur.com/XsuFVlf.png",Shubhsandesh TV
+#EXTINF:-1 tvg-id="ZmXNNTCojJYO9C" tvg-chno="558" group-title="印度" tvg-logo="https://i.imgur.com/XsuFVlf.png",Shubhsandesh TV
 https://cdn.pishow.tv/ott/live/457/master.m3u8
-#EXTINF:-1 tvg-id="KmoDUczJlfW2ys" tvg-chno="558" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/Sindth_TV.png",Sindh TV
-https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="qHtxGQXGYl7TWU" tvg-chno="559" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143790_ld_h9_aa.png?lock=720x540",Siri Kannada
 https://samitaorigin.tangotv.in/SIRIKANNADA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="4VE8AYBTYbd8ii" tvg-chno="560" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143791_ld_h9_aa.png?lock=720x540",Sirippoli TV
@@ -1153,163 +1153,165 @@ https://stream.galaxyott.live/live/subintv/index.m3u8
 https://stream.ottlive.co.in/sudarshannews/index.m3u8
 #EXTINF:-1 tvg-id="X0sKRjWOgoPPwF" tvg-chno="577" group-title="印度" tvg-logo="https://sund-images.sunnxt.com/194398/300x300_SunSurya_194398_f62d9cbc-0fd2-4a49-9da4-1a0fe8521aaa.png",Sun Surya
 https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8
-#EXTINF:-1 tvg-id="9XCIxSDz7ScIo3" tvg-chno="578" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/2025-11-06/2511063356010.jpg",Suriyan TV
+#EXTINF:-1 tvg-id="41uGNC4xOLrwVn" tvg-chno="578" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/suryatvtamil.png",Suriya TV
+https://stream.ottlive.co.in/suryatvtamil/index.m3u8
+#EXTINF:-1 tvg-id="9XCIxSDz7ScIo3" tvg-chno="579" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/2025-11-06/2511063356010.jpg",Suriyan TV
 https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
-#EXTINF:-1 tvg-id="o65VzdwgjwFLTP" tvg-chno="579" group-title="印度" tvg-logo="https://i.imgur.com/vxs1kRB.png",Surya Samachar
+#EXTINF:-1 tvg-id="o65VzdwgjwFLTP" tvg-chno="580" group-title="印度" tvg-logo="https://i.imgur.com/vxs1kRB.png",Surya Samachar
 https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8
-#EXTINF:-1 tvg-id="cIYMnnD2JiYcG9" tvg-chno="580" group-title="印度" tvg-logo="https://i.imgur.com/0H1HObK.png",Suvarna News
+#EXTINF:-1 tvg-id="cIYMnnD2JiYcG9" tvg-chno="581" group-title="印度" tvg-logo="https://i.imgur.com/0H1HObK.png",Suvarna News
 https://mumt04.tangotv.in/m18aqlK4SUVARNANEWS/index.m3u8
-#EXTINF:-1 tvg-id="Zv6yUgEmFcljOL" tvg-chno="581" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143889_ld_h9_ab.png?lock=720x540",SVBC
+#EXTINF:-1 tvg-id="Zv6yUgEmFcljOL" tvg-chno="582" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143889_ld_h9_ab.png?lock=720x540",SVBC
 https://mumbai-edge.smartplaytv.in/SVBC/index.m3u8
-#EXTINF:-1 tvg-id="LOqrAxwYqbbCVD" tvg-chno="582" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143890_ld_h9_aa.png?lock=720x540",SVBC 2
+#EXTINF:-1 tvg-id="LOqrAxwYqbbCVD" tvg-chno="583" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143890_ld_h9_aa.png?lock=720x540",SVBC 2
 https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="InMrRPKB3gcfMQ" tvg-chno="583" group-title="印度" tvg-logo="https://i.imgur.com/Ae2PMTu.png",SVBC 3
+#EXTINF:-1 tvg-id="InMrRPKB3gcfMQ" tvg-chno="584" group-title="印度" tvg-logo="https://i.imgur.com/Ae2PMTu.png",SVBC 3
 https://player.mslivestream.net/svbc/2e628d7e1b65d31254fd7705ff7ee64d.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="ndILIWDfYYALQt" tvg-chno="584" group-title="印度" tvg-logo="https://i.imgur.com/vCFdZny.png",SVBC 4
+#EXTINF:-1 tvg-id="ndILIWDfYYALQt" tvg-chno="585" group-title="印度" tvg-logo="https://i.imgur.com/vCFdZny.png",SVBC 4
 https://player.mslivestream.net/mslive/13a2927187b9700ae7ea82d7841d5b68.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="vX6VWN8GpV5fr0" tvg-chno="585" group-title="印度" tvg-logo="https://i.imgur.com/iQ2CYsn.png",Swadesh News
+#EXTINF:-1 tvg-id="vX6VWN8GpV5fr0" tvg-chno="586" group-title="印度" tvg-logo="https://i.imgur.com/iQ2CYsn.png",Swadesh News
 https://cdn.pishow.tv/ott/live/465/master.m3u8
-#EXTINF:-1 tvg-id="1BQZKTvrzFgcF1" tvg-chno="586" group-title="印度" tvg-logo="https://i.imgur.com/vuF6PCJ.png",Swaraj Express SMBC
+#EXTINF:-1 tvg-id="1BQZKTvrzFgcF1" tvg-chno="587" group-title="印度" tvg-logo="https://i.imgur.com/vuF6PCJ.png",Swaraj Express SMBC
 https://cdn.pishow.tv/ott/live/477/master.m3u8
-#EXTINF:-1 tvg-id="EixylRxNIczwBp" tvg-chno="587" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swastik_Stories.png",Swastik Stories
+#EXTINF:-1 tvg-id="EixylRxNIczwBp" tvg-chno="588" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swastik_Stories.png",Swastik Stories
 https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
-#EXTINF:-1 tvg-id="sdIsA0TX648yDw" tvg-chno="588" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143919_ld_h15_aa.png?lock=720x540",T News
+#EXTINF:-1 tvg-id="sdIsA0TX648yDw" tvg-chno="589" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143919_ld_h15_aa.png?lock=720x540",T News
 https://mumbai-edge.smartplaytv.in/TNews/index.m3u8
-#EXTINF:-1 tvg-id="rHyaxGwIm5GREJ" tvg-chno="589" group-title="印度" tvg-logo="https://i.imgur.com/4nTpQLC.png",Taaza TV
+#EXTINF:-1 tvg-id="rHyaxGwIm5GREJ" tvg-chno="590" group-title="印度" tvg-logo="https://i.imgur.com/4nTpQLC.png",Taaza TV
 https://live.we2live.in/taazatv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="MIaqKXd3JITgYF" tvg-chno="590" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143292_ld_h15_aa.png?lock=720x540",Tabbar Hits
+#EXTINF:-1 tvg-id="MIaqKXd3JITgYF" tvg-chno="591" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s143292_ld_h15_aa.png?lock=720x540",Tabbar Hits
 https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8
-#EXTINF:-1 tvg-id="s7fR2BKMbiNAFP" tvg-chno="591" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Janam_Tamil.png",Tamil Janam
+#EXTINF:-1 tvg-id="s7fR2BKMbiNAFP" tvg-chno="592" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Janam_Tamil.png",Tamil Janam
 https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8
-#EXTINF:-1 tvg-id="oNH64mL5jY2mvy" tvg-chno="592" group-title="印度" tvg-logo="https://i.imgur.com/xdnNAJn.png",Tamilan TV
+#EXTINF:-1 tvg-id="oNH64mL5jY2mvy" tvg-chno="593" group-title="印度" tvg-logo="https://i.imgur.com/xdnNAJn.png",Tamilan TV
 https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8
-#EXTINF:-1 tvg-id="XnyVyacIoX6XH1" tvg-chno="593" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tara_TV.png",Tara TV
+#EXTINF:-1 tvg-id="XnyVyacIoX6XH1" tvg-chno="594" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tara_TV.png",Tara TV
 https://stream.ottlive.co.in/taratv/index.m3u8
-#EXTINF:-1 tvg-id="iWXy6mQ54VbmTQ" tvg-chno="594" group-title="印度" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/TeluguOne/teluguone_logo_resized_400x200.png",Telugu One
+#EXTINF:-1 tvg-id="iWXy6mQ54VbmTQ" tvg-chno="595" group-title="印度" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/TeluguOne/teluguone_logo_resized_400x200.png",Telugu One
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4eda1f4a-c0ee-4273-adfe-17afc51977fc/playlist.m3u8
-#EXTINF:-1 tvg-id="27xK5eIqnRHVnZ" tvg-chno="595" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144000_ld_h15_aa.png?lock=720x540",Thanthi TV
+#EXTINF:-1 tvg-id="27xK5eIqnRHVnZ" tvg-chno="596" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144000_ld_h15_aa.png?lock=720x540",Thanthi TV
 https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="3iY5E6sNPQlOVD" tvg-chno="596" group-title="印度" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg",The Bonus
+#EXTINF:-1 tvg-id="3iY5E6sNPQlOVD" tvg-chno="597" group-title="印度" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg",The Bonus
 https://stream.ottlive.co.in/thebonus/index.m3u8
-#EXTINF:-1 tvg-id="pvNp8yuQamhSS2" tvg-chno="597" group-title="印度" tvg-logo="https://pash.ink/storage/uploads/JungleBook_Logo.png",The Jungle Book
+#EXTINF:-1 tvg-id="pvNp8yuQamhSS2" tvg-chno="598" group-title="印度" tvg-logo="https://pash.ink/storage/uploads/JungleBook_Logo.png",The Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-#EXTINF:-1 tvg-id="SaJL6RdlIDIuUu" tvg-chno="598" group-title="印度" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png",The Movie Club
+#EXTINF:-1 tvg-id="SaJL6RdlIDIuUu" tvg-chno="599" group-title="印度" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png",The Movie Club
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
-#EXTINF:-1 tvg-id="zGqswGjwjdnGm8" tvg-chno="599" group-title="印度" tvg-logo="",The Movie Club +2
+#EXTINF:-1 tvg-id="zGqswGjwjdnGm8" tvg-chno="600" group-title="印度" tvg-logo="",The Movie Club +2
 https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
-#EXTINF:-1 tvg-id="wIwK8857DPpY2i" tvg-chno="600" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/unmute.png",The Unmute
+#EXTINF:-1 tvg-id="wIwK8857DPpY2i" tvg-chno="601" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/unmute.png",The Unmute
 https://stream.ottlive.co.in/unmute/index.m3u8
-#EXTINF:-1 tvg-id="9i6d2assEtXxDn" tvg-chno="601" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144007_ld_h15_aa.png?lock=720x540",Times Now Navbharat
+#EXTINF:-1 tvg-id="9i6d2assEtXxDn" tvg-chno="602" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144007_ld_h15_aa.png?lock=720x540",Times Now Navbharat
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index.m3u8
-#EXTINF:-1 tvg-id="9cb10NnS5BP1Uv" tvg-chno="602" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TNP_News.png",TNP News
+#EXTINF:-1 tvg-id="9cb10NnS5BP1Uv" tvg-chno="603" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TNP_News.png",TNP News
 https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8
-#EXTINF:-1 tvg-id="eo1XIZEmvwzkzc" tvg-chno="603" group-title="印度" tvg-logo="",Today Punjab 24
+#EXTINF:-1 tvg-id="eo1XIZEmvwzkzc" tvg-chno="604" group-title="印度" tvg-logo="",Today Punjab 24
 https://amigofx.com:1936/todaypunjab24/todaypunjab24/playlist.m3u8
-#EXTINF:-1 tvg-id="vHb0Y6PCy7MJGu" tvg-chno="604" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/npnhm84gz9.png",TOI Global
+#EXTINF:-1 tvg-id="vHb0Y6PCy7MJGu" tvg-chno="605" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/npnhm84gz9.png",TOI Global
 https://live.sli.ke/live/npnhm84gz9/master.m3u8
-#EXTINF:-1 tvg-id="HUt1tDpJ8Mo0OH" tvg-chno="605" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/topnewsmarathi.png",Top News Marathi
+#EXTINF:-1 tvg-id="HUt1tDpJ8Mo0OH" tvg-chno="606" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/topnewsmarathi.png",Top News Marathi
 https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
-#EXTINF:-1 tvg-id="UD2vBch91QolXD" tvg-chno="606" group-title="印度" tvg-logo="https://i.imgur.com/LPwRdmF.png",Total Bhakti
+#EXTINF:-1 tvg-id="UD2vBch91QolXD" tvg-chno="607" group-title="印度" tvg-logo="https://i.imgur.com/LPwRdmF.png",Total Bhakti
 https://d34z4embz0hjf6.cloudfront.net/out/v1/d55b3323a9f142638f897378f0b526fe/index.m3u8
-#EXTINF:-1 tvg-id="kYWSjDML5L3U1J" tvg-chno="607" group-title="印度" tvg-logo="https://i.imgur.com/AHB00KG.png",Total TV Haryana
+#EXTINF:-1 tvg-id="kYWSjDML5L3U1J" tvg-chno="608" group-title="印度" tvg-logo="https://i.imgur.com/AHB00KG.png",Total TV Haryana
 https://d2lk5u59tns74c.cloudfront.net/out/v1/4836fb71b5764f70ab1f3815e0295dfd/index.m3u8
-#EXTINF:-1 tvg-id="4nGnB92iVbS8Jl" tvg-chno="608" group-title="印度" tvg-logo="https://i.imgur.com/VUzMQ9S.png",Tunes 6
+#EXTINF:-1 tvg-id="4nGnB92iVbS8Jl" tvg-chno="609" group-title="印度" tvg-logo="https://i.imgur.com/VUzMQ9S.png",Tunes 6
 https://stream.d6-pro.com/Tunes6music/live/video.m3u8
-#EXTINF:-1 tvg-id="jjavcyew951qZX" tvg-chno="609" group-title="印度" tvg-logo="https://i.imgur.com/8rKNuS6.png",TV BRICS English
+#EXTINF:-1 tvg-id="jjavcyew951qZX" tvg-chno="610" group-title="印度" tvg-logo="https://i.imgur.com/8rKNuS6.png",TV BRICS English
 https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
-#EXTINF:-1 tvg-id="XoBqmkpd6i5Lhy" tvg-chno="610" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144024_ld_h15_aa.png?lock=720x540",TV5 Kannada
+#EXTINF:-1 tvg-id="XoBqmkpd6i5Lhy" tvg-chno="611" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144024_ld_h15_aa.png?lock=720x540",TV5 Kannada
 https://cdn.pishow.tv/ott/live/1526/master.m3u8
-#EXTINF:-1 tvg-id="0V4ffffN69jNL9" tvg-chno="611" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144025_ld_h15_aa.png?lock=720x540",TV5 News
+#EXTINF:-1 tvg-id="0V4ffffN69jNL9" tvg-chno="612" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144025_ld_h15_aa.png?lock=720x540",TV5 News
 https://mumbai-edge.smartplaytv.in/TV5Telugu/index.m3u8
-#EXTINF:-1 tvg-id="kYrLwC3TEDT7QF" tvg-chno="612" group-title="印度" tvg-logo="https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg",TV7 Bharat
+#EXTINF:-1 tvg-id="kYrLwC3TEDT7QF" tvg-chno="613" group-title="印度" tvg-logo="https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg",TV7 Bharat
 https://stream.ottlive.co.in/tv7bharat/index.m3u8
-#EXTINF:-1 tvg-id="dcrzdh1jgwG8HJ" tvg-chno="613" group-title="印度" tvg-logo="https://d3jnkp3lrs2hd5.cloudfront.net/images/100x100/52ac91e7-2c9d-415b-a63f-fb41413105ff.jpg",TV7 National
+#EXTINF:-1 tvg-id="dcrzdh1jgwG8HJ" tvg-chno="614" group-title="印度" tvg-logo="https://d3jnkp3lrs2hd5.cloudfront.net/images/100x100/52ac91e7-2c9d-415b-a63f-fb41413105ff.jpg",TV7 National
 https://stream.ottlive.co.in/tv7national/index.m3u8
-#EXTINF:-1 tvg-id="A75lVEYwDx8Emp" tvg-chno="614" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144026_ld_h15_aa.png?lock=720x540",TV9 Bangla
+#EXTINF:-1 tvg-id="A75lVEYwDx8Emp" tvg-chno="615" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144026_ld_h15_aa.png?lock=720x540",TV9 Bangla
 https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8
-#EXTINF:-1 tvg-id="DXOCPl4IqThAIc" tvg-chno="615" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144027_ld_h15_aa.png?lock=720x540",TV9 Bharatvarsh
+#EXTINF:-1 tvg-id="DXOCPl4IqThAIc" tvg-chno="616" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144027_ld_h15_aa.png?lock=720x540",TV9 Bharatvarsh
 https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8
-#EXTINF:-1 tvg-id="gNNDRlJPKRNgGY" tvg-chno="616" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144028_ld_h15_aa.png?lock=720x540",TV9 Gujarati
+#EXTINF:-1 tvg-id="gNNDRlJPKRNgGY" tvg-chno="617" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144028_ld_h15_aa.png?lock=720x540",TV9 Gujarati
 https://amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv/amg01106c6/hls.m3u8
-#EXTINF:-1 tvg-id="uFdnyIGLZU81Pq" tvg-chno="617" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144029_ld_h15_aa.png?lock=720x540",TV9 Kannada
+#EXTINF:-1 tvg-id="uFdnyIGLZU81Pq" tvg-chno="618" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144029_ld_h15_aa.png?lock=720x540",TV9 Kannada
 https://amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv/amg01106c5/hls.m3u8
-#EXTINF:-1 tvg-id="6PZidNKP79Z9My" tvg-chno="618" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144030_ld_h15_aa.png?lock=720x540",TV9 Marathi
+#EXTINF:-1 tvg-id="6PZidNKP79Z9My" tvg-chno="619" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144030_ld_h15_aa.png?lock=720x540",TV9 Marathi
 https://amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv/amg01106c7/hls.m3u8
-#EXTINF:-1 tvg-id="XyjzVdpn8syIXb" tvg-chno="619" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144031_ld_h15_aa.png?lock=720x540",TV9 Telugu
+#EXTINF:-1 tvg-id="XyjzVdpn8syIXb" tvg-chno="620" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144031_ld_h15_aa.png?lock=720x540",TV9 Telugu
 https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8
-#EXTINF:-1 tvg-id="7mzUs0MnaY6gu4" tvg-chno="620" group-title="印度" tvg-logo="https://www.tv13gujarati.com/assets/front/img/footer-logo.jpg",TV13 Gujarati
+#EXTINF:-1 tvg-id="7mzUs0MnaY6gu4" tvg-chno="621" group-title="印度" tvg-logo="https://www.tv13gujarati.com/assets/front/img/footer-logo.jpg",TV13 Gujarati
 https://live.wrencdn.in/wrencdn/hls/tv13_web/index.m3u8
-#EXTINF:-1 tvg-id="NKFQQBzrjJpkml" tvg-chno="621" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV27_News.png",TV27 News
+#EXTINF:-1 tvg-id="NKFQQBzrjJpkml" tvg-chno="622" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV27_News.png",TV27 News
 https://stream.ottlive.co.in/tv27/index.m3u8
-#EXTINF:-1 tvg-id="T8xyVMDAIcwrN6" tvg-chno="622" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV30India.png",TV30 India
+#EXTINF:-1 tvg-id="T8xyVMDAIcwrN6" tvg-chno="623" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV30India.png",TV30 India
 https://stream.tv30bharat.com/hls/shree/bhattji.m3u8
-#EXTINF:-1 tvg-id="h3PmcC0WpDjmz1" tvg-chno="623" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV45.png",TV45
+#EXTINF:-1 tvg-id="h3PmcC0WpDjmz1" tvg-chno="624" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV45.png",TV45
 https://server.livelegitpro.in/bnews24/bnews24/video.m3u8
-#EXTINF:-1 tvg-id="Ll0cYe5an1631F" tvg-chno="624" group-title="印度" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-800x450-FFFFFF.jpg",TVN News
+#EXTINF:-1 tvg-id="Ll0cYe5an1631F" tvg-chno="625" group-title="印度" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4037-800x450-FFFFFF.jpg",TVN News
 https://cdn.pishow.tv/ott/live/10010/master.m3u8
-#EXTINF:-1 tvg-id="O4zlPx7Y6VNOBo" tvg-chno="625" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png",U Bangla
+#EXTINF:-1 tvg-id="O4zlPx7Y6VNOBo" tvg-chno="626" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/U_Bangla.png",U Bangla
 https://stream.ottlive.co.in/ubangla/index.m3u8
-#EXTINF:-1 tvg-id="B7DJeqKv8fT7rJ" tvg-chno="626" group-title="印度" tvg-logo="https://utvpkd.in/assets/img/logo.png",UTV Palakkad
+#EXTINF:-1 tvg-id="B7DJeqKv8fT7rJ" tvg-chno="627" group-title="印度" tvg-logo="https://utvpkd.in/assets/img/logo.png",UTV Palakkad
 https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="HO6BsDybwFZDWT" tvg-chno="627" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png?lock=720x540",V6 News
+#EXTINF:-1 tvg-id="HO6BsDybwFZDWT" tvg-chno="628" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png?lock=720x540",V6 News
 https://mumbai-edge.smartplaytv.in/V6News/index.m3u8
-#EXTINF:-1 tvg-id="AxMmLSJkEr50An" tvg-chno="628" group-title="印度" tvg-logo="https://i.imgur.com/etr1k08.png",Vaanavil TV
+#EXTINF:-1 tvg-id="AxMmLSJkEr50An" tvg-chno="629" group-title="印度" tvg-logo="https://i.imgur.com/etr1k08.png",Vaanavil TV
 https://mumt01.tangotv.in/O5aw8Zn3VAANAVILTV/index.m3u8
-#EXTINF:-1 tvg-id="b7mhdX93k74OWZ" tvg-chno="629" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/channels/Valam_Dayro.png",Valam TV Dayro
+#EXTINF:-1 tvg-id="b7mhdX93k74OWZ" tvg-chno="630" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/channels/Valam_Dayro.png",Valam TV Dayro
 https://samitaorigin.tangotv.in/VALAMDAIRO/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="tAwQOJsEyO3lFT" tvg-chno="630" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Bharat.png",Vande Bharat News
+#EXTINF:-1 tvg-id="tAwQOJsEyO3lFT" tvg-chno="631" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Bharat.png",Vande Bharat News
 https://stream.ottlive.co.in/vandebharatnews/index.m3u8
-#EXTINF:-1 tvg-id="A7LdOy3OF3CcNr" tvg-chno="631" group-title="印度" tvg-logo="https://i.imgur.com/KuLZt2a.png",Vanitha TV
+#EXTINF:-1 tvg-id="A7LdOy3OF3CcNr" tvg-chno="632" group-title="印度" tvg-logo="https://i.imgur.com/KuLZt2a.png",Vanitha TV
 https://mumt01.tangotv.in/O5aw8Zn3VANITHA/index.m3u8
-#EXTINF:-1 tvg-id="0z8ZP8wK11d9g0" tvg-chno="632" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144068_ld_h15_aa.png?lock=720x540",Vasanth TV
+#EXTINF:-1 tvg-id="0z8ZP8wK11d9g0" tvg-chno="633" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144068_ld_h15_aa.png?lock=720x540",Vasanth TV
 https://mumt04.tangotv.in/m18aqlK4VASANTHTV/index.m3u8
-#EXTINF:-1 tvg-id="uB9b1yC5eoa9ay" tvg-chno="633" group-title="印度" tvg-logo="https://i.imgur.com/SvXCjha.png",VBC News
+#EXTINF:-1 tvg-id="uB9b1yC5eoa9ay" tvg-chno="634" group-title="印度" tvg-logo="https://i.imgur.com/SvXCjha.png",VBC News
 https://live.skystream.in/live/vbcthdpza/index.m3u8
-#EXTINF:-1 tvg-id="882oQzFer2XWM9" tvg-chno="634" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144069_ld_h15_aa.png?lock=720x540",Vedic
+#EXTINF:-1 tvg-id="882oQzFer2XWM9" tvg-chno="635" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144069_ld_h15_aa.png?lock=720x540",Vedic
 https://mumt05.tangotv.in/87NeALx2VEDIC/index.m3u8
-#EXTINF:-1 tvg-id="JrW9i3cofQFUq4" tvg-chno="635" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Velicham_Tv.png",Velicham TV
+#EXTINF:-1 tvg-id="JrW9i3cofQFUq4" tvg-chno="636" group-title="印度" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Velicham_Tv.png",Velicham TV
 https://mumt05.tangotv.in/87NeALx2VALICHAMPLUS/index.m3u8
-#EXTINF:-1 tvg-id="znZg7TlZiwEzUo" tvg-chno="636" group-title="印度" tvg-logo="https://i.imgur.com/okesED3.png",Vendhar TV
+#EXTINF:-1 tvg-id="znZg7TlZiwEzUo" tvg-chno="637" group-title="印度" tvg-logo="https://i.imgur.com/okesED3.png",Vendhar TV
 https://mumt04.tangotv.in/m18aqlK4VENDHARTV/index.m3u8
-#EXTINF:-1 tvg-id="Faz6vXopjtcUMf" tvg-chno="637" group-title="印度" tvg-logo="https://yt3.googleusercontent.com/UYTVPDOHTs9b-v1h2pAUHC_e8I_QRTUITTutft_5hOGC2YLL2-jtgD0xaSWZGOfWjmXKjL3AexE=s1200",Vii MEDIA
+#EXTINF:-1 tvg-id="Faz6vXopjtcUMf" tvg-chno="638" group-title="印度" tvg-logo="https://yt3.googleusercontent.com/UYTVPDOHTs9b-v1h2pAUHC_e8I_QRTUITTutft_5hOGC2YLL2-jtgD0xaSWZGOfWjmXKjL3AexE=s1200",Vii MEDIA
 https://viimedia.akamaized.net/viimedia/master.m3u8
-#EXTINF:-1 tvg-id="MxkCblvpEcYVXs" tvg-chno="638" group-title="印度" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSENaovfkLYBJSYXeQwImkwXOorLvGyRcF3ZbCQshsWNEshT7aOJlQqEdnqzhjRusmztSo&usqp=CAU",Vistaar News
+#EXTINF:-1 tvg-id="MxkCblvpEcYVXs" tvg-chno="639" group-title="印度" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSENaovfkLYBJSYXeQwImkwXOorLvGyRcF3ZbCQshsWNEshT7aOJlQqEdnqzhjRusmztSo&usqp=CAU",Vistaar News
 https://stream.ottlive.co.in/vistaartv/index.m3u8
-#EXTINF:-1 tvg-id="duvfDawJWtZtBT" tvg-chno="639" group-title="印度" tvg-logo="https://i.imgur.com/Ni8pZLF.png",VTV News
+#EXTINF:-1 tvg-id="duvfDawJWtZtBT" tvg-chno="640" group-title="印度" tvg-logo="https://i.imgur.com/Ni8pZLF.png",VTV News
 https://d2lk5u59tns74c.cloudfront.net/out/v1/bbbd0954bad143e783c4bd3ab6ed05bc/index.m3u8
-#EXTINF:-1 tvg-id="vvLSrEdftAhFqe" tvg-chno="640" group-title="印度" tvg-logo="https://www.yupptv.com/seo_img/UGC_GEC_big.jpg",Vyas Channel
+#EXTINF:-1 tvg-id="vvLSrEdftAhFqe" tvg-chno="641" group-title="印度" tvg-logo="https://www.yupptv.com/seo_img/UGC_GEC_big.jpg",Vyas Channel
 https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
-#EXTINF:-1 tvg-id="ZsbNDkXF0dnRk1" tvg-chno="641" group-title="印度" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/tv/480/270/languages/Wah-Punjabi_TV.jpg",Wah Punjabi
+#EXTINF:-1 tvg-id="ZsbNDkXF0dnRk1" tvg-chno="642" group-title="印度" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/tv/480/270/languages/Wah-Punjabi_TV.jpg",Wah Punjabi
 https://yuppnimrestreammum.akamaized.net/181224/smil:wahpunjabi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="X6LqUmVIsQAqhy" tvg-chno="642" group-title="印度" tvg-logo="https://i.imgur.com/yF2C4Dt.png",Wayanad Vision
+#EXTINF:-1 tvg-id="X6LqUmVIsQAqhy" tvg-chno="643" group-title="印度" tvg-logo="https://i.imgur.com/yF2C4Dt.png",Wayanad Vision
 https://online.wayanadvision.in/hls/wayanadvision.m3u8
-#EXTINF:-1 tvg-id="1JOShqhCZ78uEE" tvg-chno="643" group-title="印度" tvg-logo="https://play-lh.googleusercontent.com/UxJ6sG6LdpaAXZOvR8EJyYa9PVx3gZWzetMe6MKHeguGSyyDHBDzKX5gN6Z75cQCni609w3YyuLSlE5qWPhG-Q",Wayanad Vision Movies
+#EXTINF:-1 tvg-id="1JOShqhCZ78uEE" tvg-chno="644" group-title="印度" tvg-logo="https://play-lh.googleusercontent.com/UxJ6sG6LdpaAXZOvR8EJyYa9PVx3gZWzetMe6MKHeguGSyyDHBDzKX5gN6Z75cQCni609w3YyuLSlE5qWPhG-Q",Wayanad Vision Movies
 https://online.wayanadvision.in/hls/wvmovies.m3u8
-#EXTINF:-1 tvg-id="KKdUbU6MxFuqLZ" tvg-chno="644" group-title="印度" tvg-logo="https://i.ibb.co/zTZk83Z3/wayand-vision-plus.jpg",Wayanad Vision Plus
+#EXTINF:-1 tvg-id="KKdUbU6MxFuqLZ" tvg-chno="645" group-title="印度" tvg-logo="https://i.ibb.co/zTZk83Z3/wayand-vision-plus.jpg",Wayanad Vision Plus
 https://online.wayanadvision.in/hls/streaming1.m3u8
-#EXTINF:-1 tvg-id="hbdW5jPBuqVJNb" tvg-chno="645" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144087_ld_h15_aa.png?lock=720x540",WION
+#EXTINF:-1 tvg-id="hbdW5jPBuqVJNb" tvg-chno="646" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s144087_ld_h15_aa.png?lock=720x540",WION
 https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8
-#EXTINF:-1 tvg-id="JAeEWj1xSUaFIP" tvg-chno="646" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png",World Punjabi TV
+#EXTINF:-1 tvg-id="JAeEWj1xSUaFIP" tvg-chno="647" group-title="印度" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png",World Punjabi TV
 https://livingindiaottlive.akamaized.net/worldpunjabitv/index.m3u8
-#EXTINF:-1 tvg-id="yr33MgQq5gUR8N" tvg-chno="647" group-title="印度" tvg-logo="https://i.imgur.com/pKj3F4M.png",YRF Music
+#EXTINF:-1 tvg-id="yr33MgQq5gUR8N" tvg-chno="648" group-title="印度" tvg-logo="https://i.imgur.com/pKj3F4M.png",YRF Music
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-#EXTINF:-1 tvg-id="QR2iRU6m7s4VEF" tvg-chno="648" group-title="印度" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/cbjodg.png",YuppTV Veda
+#EXTINF:-1 tvg-id="QR2iRU6m7s4VEF" tvg-chno="649" group-title="印度" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/cbjodg.png",YuppTV Veda
 https://yuppnimresmum.akamaized.net/28072023/smil:yupptvveda1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="zjuTbCZ7ggCZGb" tvg-chno="649" group-title="印度" tvg-logo="",Zainabia Channel
+#EXTINF:-1 tvg-id="zjuTbCZ7ggCZGb" tvg-chno="650" group-title="印度" tvg-logo="",Zainabia Channel
 https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
-#EXTINF:-1 tvg-id="PHOu86go0SP7H8" tvg-chno="650" group-title="印度" tvg-logo="https://i.imgur.com/MBaKNPC.jpeg",ZB Bhakti
+#EXTINF:-1 tvg-id="PHOu86go0SP7H8" tvg-chno="651" group-title="印度" tvg-logo="https://i.imgur.com/MBaKNPC.jpeg",ZB Bhakti
 https://server.zillarbarta.com/zbbhakti/index.m3u8
-#EXTINF:-1 tvg-id="5tnyJyKLhuRZfm" tvg-chno="651" group-title="印度" tvg-logo="https://i.imgur.com/BbFNpMr.jpeg",ZB Cartoon
+#EXTINF:-1 tvg-id="5tnyJyKLhuRZfm" tvg-chno="652" group-title="印度" tvg-logo="https://i.imgur.com/BbFNpMr.jpeg",ZB Cartoon
 https://server.zillarbarta.com/zbcatun/video.m3u8
-#EXTINF:-1 tvg-id="jznTuWIBt2HrkT" tvg-chno="652" group-title="印度" tvg-logo="https://i.imgur.com/kUg6WSk.jpeg",ZB Cinema
+#EXTINF:-1 tvg-id="jznTuWIBt2HrkT" tvg-chno="653" group-title="印度" tvg-logo="https://i.imgur.com/kUg6WSk.jpeg",ZB Cinema
 https://server.zillarbarta.com/ZBCINEMA/index.m3u8
-#EXTINF:-1 tvg-id="UGOn3j007AWKXK" tvg-chno="653" group-title="印度" tvg-logo="https://i.imgur.com/k1nb8u1.jpeg",ZB Music
+#EXTINF:-1 tvg-id="UGOn3j007AWKXK" tvg-chno="654" group-title="印度" tvg-logo="https://i.imgur.com/k1nb8u1.jpeg",ZB Music
 https://server.zillarbarta.com/zbmusic/index.m3u8
-#EXTINF:-1 tvg-id="T3FzbK83VWEyWF" tvg-chno="654" group-title="印度" tvg-logo="https://i.imgur.com/6uestzY.jpeg",ZillarBarta News
+#EXTINF:-1 tvg-id="T3FzbK83VWEyWF" tvg-chno="655" group-title="印度" tvg-logo="https://i.imgur.com/6uestzY.jpeg",ZillarBarta News
 https://server.zillarbarta.com/zillarbarta/index.m3u8
-#EXTINF:-1 tvg-id="5u7UeeGe1bQ0jv" tvg-chno="655" group-title="印度" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/zingabad.png",Zingabad
+#EXTINF:-1 tvg-id="5u7UeeGe1bQ0jv" tvg-chno="656" group-title="印度" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/zingabad.png",Zingabad
 https://stream.ottlive.co.in/zingabad/index.m3u8
-#EXTINF:-1 tvg-id="yA8AibJowNFTrW" tvg-chno="656" group-title="印度" tvg-logo="https://i.imgur.com/gE166hZ.jpeg",Zodiak TV
+#EXTINF:-1 tvg-id="yA8AibJowNFTrW" tvg-chno="657" group-title="印度" tvg-logo="https://i.imgur.com/gE166hZ.jpeg",Zodiak TV
 https://ranacable.duckdns.org/ZodiakTv/index.m3u8
-#EXTINF:-1 tvg-id="jQAh0Rr7Y5ZiVV" tvg-chno="657" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s157600_ld_h15_aa.png?lock=720x540",Zoom
+#EXTINF:-1 tvg-id="jQAh0Rr7Y5ZiVV" tvg-chno="658" group-title="印度" tvg-logo="https://dtil.tmsimg.com/assets/s157600_ld_h15_aa.png?lock=720x540",Zoom
 https://d2esfk1pb9cdob.cloudfront.net/master.m3u8

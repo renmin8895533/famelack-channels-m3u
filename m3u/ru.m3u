@@ -111,381 +111,351 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
 https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 #EXTINF:-1 tvg-id="OhHE64oK7ZXx5g" tvg-chno="56" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ZOcDGpB.png",Che!
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
-#EXTINF:-1 tvg-id="Gq4mY3pzS19BJ0" tvg-chno="57" group-title="俄罗斯" tvg-logo="https://i.imgur.com/qpe8L27.png",City Eden AutoGid
-https://cityeden.catcast.tv/content/47515/index.m3u8
-#EXTINF:-1 tvg-id="BN8UK0JlgAMrEm" tvg-chno="58" group-title="俄罗斯" tvg-logo="https://i.imgur.com/38Q5L5W.png",City Eden Birma Play
-https://cityeden.catcast.tv/content/34364/index.m3u8
-#EXTINF:-1 tvg-id="Lk2MXbqIFnMEMM" tvg-chno="59" group-title="俄罗斯" tvg-logo="https://i.imgur.com/l7BE8l6.png",City Eden Classic Music
-https://cityeden.catcast.tv/content/47400/index.m3u8
-#EXTINF:-1 tvg-id="gUswhqxHZdKrP1" tvg-chno="60" group-title="俄罗斯" tvg-logo="https://i.imgur.com/uuzuvD0.png",City Eden KinoAction
-https://cityeden.catcast.tv/content/41333/index.m3u8
-#EXTINF:-1 tvg-id="n4R8lzuArvLNkC" tvg-chno="61" group-title="俄罗斯" tvg-logo="https://i.imgur.com/67CWCtz.png",City Eden KinoArt
-https://cityeden.catcast.tv/content/38398/index.m3u8
-#EXTINF:-1 tvg-id="Wc02nSZr6VuoIF" tvg-chno="62" group-title="俄罗斯" tvg-logo="https://i.imgur.com/gaket4B.png",City Eden KinoAsia
-https://cityeden.catcast.tv/content/34393/index.m3u8
-#EXTINF:-1 tvg-id="8Ucx5FG7ngDLh5" tvg-chno="63" group-title="俄罗斯" tvg-logo="https://i.imgur.com/9rKHwBV.png",City Eden KinoDetektiv
-https://cityeden.catcast.tv/content/41327/index.m3u8
-#EXTINF:-1 tvg-id="UYW2WtzuwJvxrr" tvg-chno="64" group-title="俄罗斯" tvg-logo="https://i.imgur.com/itRbMX3.png",City Eden KinoDok
-https://cityeden.catcast.tv/content/38354/index.m3u8
-#EXTINF:-1 tvg-id="FQwfx6NTcjE41o" tvg-chno="65" group-title="俄罗斯" tvg-logo="https://i.imgur.com/29ddffh.png",City Eden KinoDrama
-https://cityeden.catcast.tv/content/45269/index.m3u8
-#EXTINF:-1 tvg-id="zzxh5uo44jq1FL" tvg-chno="66" group-title="俄罗斯" tvg-logo="https://i.imgur.com/I64FeIO.png",City Eden KinoFantastika
-https://cityeden.catcast.tv/content/45268/index.m3u8
-#EXTINF:-1 tvg-id="xjnk7dNYRv7edj" tvg-chno="67" group-title="俄罗斯" tvg-logo="https://i.imgur.com/0qGCS1S.png",City Eden KinoKlassika
-https://cityeden.catcast.tv/content/34185/index.m3u8
-#EXTINF:-1 tvg-id="N0XF0zTYtjf6Vc" tvg-chno="68" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Aga2XVA.png",City Eden KinoKomediya
-https://cityeden.catcast.tv/content/41331/index.m3u8
-#EXTINF:-1 tvg-id="hYJqIp24qMnNqd" tvg-chno="69" group-title="俄罗斯" tvg-logo="https://i.imgur.com/s1Pid0K.png",City Eden KinoMistika
-https://cityeden.catcast.tv/content/40783/index.m3u8
-#EXTINF:-1 tvg-id="rPl77qAXLXht7K" tvg-chno="70" group-title="俄罗斯" tvg-logo="https://i.imgur.com/BM4E0Kr.png",City Eden MedZdrav
-https://cityeden.catcast.tv/content/47519/index.m3u8
-#EXTINF:-1 tvg-id="9QIFKg7aQ0UqIc" tvg-chno="71" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ozEqob9.png",City Eden Play
-https://cityeden.catcast.tv/content/34100/index.m3u8
-#EXTINF:-1 tvg-id="rt3pDKAk1yMoRc" tvg-chno="72" group-title="俄罗斯" tvg-logo="https://i.imgur.com/wR0pvRc.png",City Eden Recepty Gurmana
-https://cityeden.catcast.tv/content/47516/index.m3u8
-#EXTINF:-1 tvg-id="eLHDrGKZWgbc15" tvg-chno="73" group-title="俄罗斯" tvg-logo="https://i.imgur.com/V3MTfyc.png",City Eden Sirtaki TV
-https://cityeden.catcast.tv/content/46421/index.m3u8
-#EXTINF:-1 tvg-id="qOPKbSdUtm3BNM" tvg-chno="74" group-title="俄罗斯" tvg-logo="https://i.imgur.com/jumkRvc.png",Dagestan
+#EXTINF:-1 tvg-id="qOPKbSdUtm3BNM" tvg-chno="57" group-title="俄罗斯" tvg-logo="https://i.imgur.com/jumkRvc.png",Dagestan
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
-#EXTINF:-1 tvg-id="TzIN60aLMDMQAJ" tvg-chno="75" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png",Dom kino
+#EXTINF:-1 tvg-id="TzIN60aLMDMQAJ" tvg-chno="58" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png",Dom kino
 https://streaming.thestream.cyou/live/44.m3u8
-#EXTINF:-1 tvg-id="H02hn1sGkwKEV1" tvg-chno="76" group-title="俄罗斯" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg",Domashniy
+#EXTINF:-1 tvg-id="H02hn1sGkwKEV1" tvg-chno="59" group-title="俄罗斯" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg",Domashniy
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
-#EXTINF:-1 tvg-id="kJjByxu6KTTJt4" tvg-chno="77" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ZH5LuXU.png",Dorama
+#EXTINF:-1 tvg-id="kJjByxu6KTTJt4" tvg-chno="60" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ZH5LuXU.png",Dorama
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="xupLUhlUhMmQst" tvg-chno="78" group-title="俄罗斯" tvg-logo="https://i.imgur.com/JvlO3PU.png",Duma TV
+#EXTINF:-1 tvg-id="xupLUhlUhMmQst" tvg-chno="61" group-title="俄罗斯" tvg-logo="https://i.imgur.com/JvlO3PU.png",Duma TV
 https://dumatv.iptv2022.com/playlist.m3u8
-#EXTINF:-1 tvg-id="D64rjLP065KQ1v" tvg-chno="79" group-title="俄罗斯" tvg-logo="https://i.imgur.com/57deE7f.png",Enisey
+#EXTINF:-1 tvg-id="D64rjLP065KQ1v" tvg-chno="62" group-title="俄罗斯" tvg-logo="https://i.imgur.com/57deE7f.png",Enisey
 https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
-#EXTINF:-1 tvg-id="u5P0i3DILaL9r3" tvg-chno="80" group-title="俄罗斯" tvg-logo="https://i.imgur.com/4JUHIVS.png",Eurasia
+#EXTINF:-1 tvg-id="u5P0i3DILaL9r3" tvg-chno="63" group-title="俄罗斯" tvg-logo="https://i.imgur.com/4JUHIVS.png",Eurasia
 https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
-#EXTINF:-1 tvg-id="2GBAL7fVQGalJ1" tvg-chno="81" group-title="俄罗斯" tvg-logo="",Euronews Russian
+#EXTINF:-1 tvg-id="2GBAL7fVQGalJ1" tvg-chno="64" group-title="俄罗斯" tvg-logo="",Euronews Russian
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
-#EXTINF:-1 tvg-id="4vOFCDijqZFXmc" tvg-chno="82" group-title="俄罗斯" tvg-logo="",Eurosport 1 Russia
+#EXTINF:-1 tvg-id="4vOFCDijqZFXmc" tvg-chno="65" group-title="俄罗斯" tvg-logo="",Eurosport 1 Russia
 https://s7.iptv-24.net/1439/playlist.m3u8
-#EXTINF:-1 tvg-id="zHRzx1BQHIMJEZ" tvg-chno="83" group-title="俄罗斯" tvg-logo="",Eurosport 2 Russia
+#EXTINF:-1 tvg-id="zHRzx1BQHIMJEZ" tvg-chno="66" group-title="俄罗斯" tvg-logo="",Eurosport 2 Russia
 https://s7.iptv-24.net/1452/playlist.m3u8
-#EXTINF:-1 tvg-id="aRjIA0jbBSoQ8N" tvg-chno="84" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png",FashionTV
+#EXTINF:-1 tvg-id="aRjIA0jbBSoQ8N" tvg-chno="67" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png",FashionTV
 https://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
-#EXTINF:-1 tvg-id="fAUqob7LIqewI8" tvg-chno="85" group-title="俄罗斯" tvg-logo="https://i.imgur.com/tXABQDE.png",Fon Music
+#EXTINF:-1 tvg-id="fAUqob7LIqewI8" tvg-chno="68" group-title="俄罗斯" tvg-logo="https://i.imgur.com/tXABQDE.png",Fon Music
 https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
-#EXTINF:-1 tvg-id="ZKHqGALOOVmCc6" tvg-chno="86" group-title="俄罗斯" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ",FON TV
+#EXTINF:-1 tvg-id="ZKHqGALOOVmCc6" tvg-chno="69" group-title="俄罗斯" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ",FON TV
 https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
-#EXTINF:-1 tvg-id="W7NdP3Tfi9qZIK" tvg-chno="87" group-title="俄罗斯" tvg-logo="https://i.imgur.com/UfmlXxe.png",Friday!
+#EXTINF:-1 tvg-id="W7NdP3Tfi9qZIK" tvg-chno="70" group-title="俄罗斯" tvg-logo="https://i.imgur.com/UfmlXxe.png",Friday!
 https://vod.tuva.ru/friday/index.m3u8
-#EXTINF:-1 tvg-id="rNEpxMUPGPpYkB" tvg-chno="88" group-title="俄罗斯" tvg-logo="https://i.imgur.com/yrN0Vl6.png",Groznyj
+#EXTINF:-1 tvg-id="rNEpxMUPGPpYkB" tvg-chno="71" group-title="俄罗斯" tvg-logo="https://i.imgur.com/yrN0Vl6.png",Groznyj
 https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8
-#EXTINF:-1 tvg-id="mhdcDiXTatKlEo" tvg-chno="89" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ah6VnFJ.png",Hope Channel Russia
+#EXTINF:-1 tvg-id="mhdcDiXTatKlEo" tvg-chno="72" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ah6VnFJ.png",Hope Channel Russia
 https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
-#EXTINF:-1 tvg-id="GUp0mv9qudQwRw" tvg-chno="90" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ZbOqfy4.png",Horoshee Kino
+#EXTINF:-1 tvg-id="GUp0mv9qudQwRw" tvg-chno="73" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ZbOqfy4.png",Horoshee Kino
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
-#EXTINF:-1 tvg-id="QyASYgL5e57Tu7" tvg-chno="91" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Abg1fct.png",Huzur TV
+#EXTINF:-1 tvg-id="QyASYgL5e57Tu7" tvg-chno="74" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Abg1fct.png",Huzur TV
 https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
-#EXTINF:-1 tvg-id="etbkA5a5Tjztc5" tvg-chno="92" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Fw2Hkk4.png",Ingushetia
+#EXTINF:-1 tvg-id="etbkA5a5Tjztc5" tvg-chno="75" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Fw2Hkk4.png",Ingushetia
 https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
-#EXTINF:-1 tvg-id="mWdzDOK4EAxBOl" tvg-chno="93" group-title="俄罗斯" tvg-logo="https://istoki.tv/local/templates/istoki_new/img/logo.png",Istoki
+#EXTINF:-1 tvg-id="mWdzDOK4EAxBOl" tvg-chno="76" group-title="俄罗斯" tvg-logo="https://istoki.tv/local/templates/istoki_new/img/logo.png",Istoki
 https://istoki.tv/live/stream1/playlist.m3u8
-#EXTINF:-1 tvg-id="NnC1GZ5G6E4byn" tvg-chno="94" group-title="俄罗斯" tvg-logo="https://i.imgur.com/r5HzA6J.png",Izvestia
+#EXTINF:-1 tvg-id="NnC1GZ5G6E4byn" tvg-chno="77" group-title="俄罗斯" tvg-logo="https://i.imgur.com/r5HzA6J.png",Izvestia
 https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-#EXTINF:-1 tvg-id="0OJdQZBzc95Tqr" tvg-chno="95" group-title="俄罗斯" tvg-logo="https://i.imgur.com/DyJw1Pi.png",Kavkaz 24
+#EXTINF:-1 tvg-id="0OJdQZBzc95Tqr" tvg-chno="78" group-title="俄罗斯" tvg-logo="https://i.imgur.com/DyJw1Pi.png",Kavkaz 24
 https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
-#EXTINF:-1 tvg-id="iKn0q7ADMYwqbP" tvg-chno="96" group-title="俄罗斯" tvg-logo="https://i.imgur.com/sMpamNO.png",Kino TV
+#EXTINF:-1 tvg-id="iKn0q7ADMYwqbP" tvg-chno="79" group-title="俄罗斯" tvg-logo="https://i.imgur.com/sMpamNO.png",Kino TV
 https://vod.tuva.ru/kinotv/index.m3u8
-#EXTINF:-1 tvg-id="MmRYTko1DhaoGY" tvg-chno="97" group-title="俄罗斯" tvg-logo="https://i.imgur.com/iao7zLZ.png",Kinoseriya
+#EXTINF:-1 tvg-id="MmRYTko1DhaoGY" tvg-chno="80" group-title="俄罗斯" tvg-logo="https://i.imgur.com/iao7zLZ.png",Kinoseriya
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="IqPuEydCaElOV2" tvg-chno="98" group-title="俄罗斯" tvg-logo="https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png",Klukva TV
+#EXTINF:-1 tvg-id="IqPuEydCaElOV2" tvg-chno="81" group-title="俄罗斯" tvg-logo="https://static.kion.ru/tv/channels/images/formats/BLACK_AND_WHITE_40b55fc4ef89aea4a0dff4477f5c14e7.png",Klukva TV
 https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
-#EXTINF:-1 tvg-id="f9wps5E9UYwNAb" tvg-chno="99" group-title="俄罗斯" tvg-logo="",Kongress TV
+#EXTINF:-1 tvg-id="f9wps5E9UYwNAb" tvg-chno="82" group-title="俄罗斯" tvg-logo="",Kongress TV
 https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8
-#EXTINF:-1 tvg-id="0fhHaRwDLyHBDP" tvg-chno="100" group-title="俄罗斯" tvg-logo="https://i.imgur.com/rtuChZR.png",Krik-TV
+#EXTINF:-1 tvg-id="0fhHaRwDLyHBDP" tvg-chno="83" group-title="俄罗斯" tvg-logo="https://i.imgur.com/rtuChZR.png",Krik-TV
 https://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
-#EXTINF:-1 tvg-id="ikWCW6GqvchRKk" tvg-chno="101" group-title="俄罗斯" tvg-logo="https://i.imgur.com/atzrXcz.png",Kuban 24
+#EXTINF:-1 tvg-id="ikWCW6GqvchRKk" tvg-chno="84" group-title="俄罗斯" tvg-logo="https://i.imgur.com/atzrXcz.png",Kuban 24
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
-#EXTINF:-1 tvg-id="hJ1WjFjWrTiHfY" tvg-chno="102" group-title="俄罗斯" tvg-logo="https://smotret.tv/images/kulinar-tv.webp",Kulinar TV
+#EXTINF:-1 tvg-id="hJ1WjFjWrTiHfY" tvg-chno="85" group-title="俄罗斯" tvg-logo="https://smotret.tv/images/kulinar-tv.webp",Kulinar TV
 https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
-#EXTINF:-1 tvg-id="1aAIRengbKXkrk" tvg-chno="103" group-title="俄罗斯" tvg-logo="https://i.imgur.com/hZXBD9F.png",Kuraj-TV
+#EXTINF:-1 tvg-id="1aAIRengbKXkrk" tvg-chno="86" group-title="俄罗斯" tvg-logo="https://i.imgur.com/hZXBD9F.png",Kuraj-TV
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
-#EXTINF:-1 tvg-id="Gw5BJTz0LOIeHh" tvg-chno="104" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Vw3LFLX.png",KVN TV
+#EXTINF:-1 tvg-id="Gw5BJTz0LOIeHh" tvg-chno="87" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Vw3LFLX.png",KVN TV
 https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="S00p2qbV49fypF" tvg-chno="105" group-title="俄罗斯" tvg-logo="https://i.imgur.com/d02uxkB.png",LenTV24
+#EXTINF:-1 tvg-id="S00p2qbV49fypF" tvg-chno="88" group-title="俄罗斯" tvg-logo="https://i.imgur.com/d02uxkB.png",LenTV24
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8
-#EXTINF:-1 tvg-id="IPkLjLkp2JBRTC" tvg-chno="106" group-title="俄罗斯" tvg-logo="https://i.imgur.com/qU9ohQu.png",Leomax 24
+#EXTINF:-1 tvg-id="IPkLjLkp2JBRTC" tvg-chno="89" group-title="俄罗斯" tvg-logo="https://i.imgur.com/qU9ohQu.png",Leomax 24
 https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8
-#EXTINF:-1 tvg-id="VuVzz3cHZwcEIp" tvg-chno="107" group-title="俄罗斯" tvg-logo="https://i.imgur.com/r485aZL.png",Magnat
+#EXTINF:-1 tvg-id="VuVzz3cHZwcEIp" tvg-chno="90" group-title="俄罗斯" tvg-logo="https://i.imgur.com/r485aZL.png",Magnat
 https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
-#EXTINF:-1 tvg-id="gFFIKEqF73szNM" tvg-chno="108" group-title="俄罗斯" tvg-logo="https://i.imgur.com/C8CCjZK.png",Maidan
+#EXTINF:-1 tvg-id="gFFIKEqF73szNM" tvg-chno="91" group-title="俄罗斯" tvg-logo="https://i.imgur.com/C8CCjZK.png",Maidan
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="erxOsx3g2a8Kk4" tvg-chno="109" group-title="俄罗斯" tvg-logo="https://i.imgur.com/hUjLRLy.png",Millet
+#EXTINF:-1 tvg-id="erxOsx3g2a8Kk4" tvg-chno="92" group-title="俄罗斯" tvg-logo="https://i.imgur.com/hUjLRLy.png",Millet
 https://live1.1tvcrimea.ru/milletlive.m3u8
-#EXTINF:-1 tvg-id="J45VohwHQxzbcT" tvg-chno="110" group-title="俄罗斯" tvg-logo="https://i.imgur.com/3P0uvHD.png",Ministerstvo idey
+#EXTINF:-1 tvg-id="J45VohwHQxzbcT" tvg-chno="93" group-title="俄罗斯" tvg-logo="https://i.imgur.com/3P0uvHD.png",Ministerstvo idey
 https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
-#EXTINF:-1 tvg-id="uDtc6dKSG8zrSy" tvg-chno="111" group-title="俄罗斯" tvg-logo="https://i.imgur.com/AqWaJT8.png",Mir
+#EXTINF:-1 tvg-id="uDtc6dKSG8zrSy" tvg-chno="94" group-title="俄罗斯" tvg-logo="https://i.imgur.com/AqWaJT8.png",Mir
 https://tvcdn01.oktv.kz/tv/mir/index.m3u8
-#EXTINF:-1 tvg-id="P3LDP54vU2oJPU" tvg-chno="112" group-title="俄罗斯" tvg-logo="https://i.imgur.com/gXbUMVy.png",Moskva 24
+#EXTINF:-1 tvg-id="P3LDP54vU2oJPU" tvg-chno="95" group-title="俄罗斯" tvg-logo="https://i.imgur.com/gXbUMVy.png",Moskva 24
 https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58
-#EXTINF:-1 tvg-id="1UyRpSwD3INbAX" tvg-chno="113" group-title="俄罗斯" tvg-logo="https://i.imgur.com/QDqDQzt.png",Moskva. Doveriye
+#EXTINF:-1 tvg-id="1UyRpSwD3INbAX" tvg-chno="96" group-title="俄罗斯" tvg-logo="https://i.imgur.com/QDqDQzt.png",Moskva. Doveriye
 https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
-#EXTINF:-1 tvg-id="OHO6qCMuT5qMFT" tvg-chno="114" group-title="俄罗斯" tvg-logo="https://www.cableman.ru/sites/default/files/MM-TV_logo-1%5B1509%5D.png",Moy mir
+#EXTINF:-1 tvg-id="OHO6qCMuT5qMFT" tvg-chno="97" group-title="俄罗斯" tvg-logo="https://www.cableman.ru/sites/default/files/MM-TV_logo-1%5B1509%5D.png",Moy mir
 https://moymir.ru/hls/onair.m3u8
-#EXTINF:-1 tvg-id="CD6tJOVgDMcaFw" tvg-chno="115" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Puk1Bhx.png",Muz Soyuz
+#EXTINF:-1 tvg-id="CD6tJOVgDMcaFw" tvg-chno="98" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Puk1Bhx.png",Muz Soyuz
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
-#EXTINF:-1 tvg-id="VuIxmH07laWpCU" tvg-chno="116" group-title="俄罗斯" tvg-logo="https://i.imgur.com/BtqrHmz.png",Muz-TV
+#EXTINF:-1 tvg-id="VuIxmH07laWpCU" tvg-chno="99" group-title="俄罗斯" tvg-logo="https://i.imgur.com/BtqrHmz.png",Muz-TV
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
-#EXTINF:-1 tvg-id="y7lSiRfLjJWgvc" tvg-chno="117" group-title="俄罗斯" tvg-logo="https://i.imgur.com/xyztpBf.png",Muzhskoy
+#EXTINF:-1 tvg-id="y7lSiRfLjJWgvc" tvg-chno="100" group-title="俄罗斯" tvg-logo="https://i.imgur.com/xyztpBf.png",Muzhskoy
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
-#EXTINF:-1 tvg-id="yWqRPjIHcgYftM" tvg-chno="118" group-title="俄罗斯" tvg-logo="https://i.imgur.com/dYj3XDa.png",Nano
+#EXTINF:-1 tvg-id="yWqRPjIHcgYftM" tvg-chno="101" group-title="俄罗斯" tvg-logo="https://i.imgur.com/dYj3XDa.png",Nano
 https://s1.tv-nano.com/Nano_rec/index.m3u8
-#EXTINF:-1 tvg-id="7So41AwRHhgiOh" tvg-chno="119" group-title="俄罗斯" tvg-logo="https://i.imgur.com/67ZVDKW.png",Nasha Tema
+#EXTINF:-1 tvg-id="7So41AwRHhgiOh" tvg-chno="102" group-title="俄罗斯" tvg-logo="https://i.imgur.com/67ZVDKW.png",Nasha Tema
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
-#EXTINF:-1 tvg-id="nWF8Imk61O9FuP" tvg-chno="120" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ZZxzueO.png",Nauka
+#EXTINF:-1 tvg-id="nWF8Imk61O9FuP" tvg-chno="103" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ZZxzueO.png",Nauka
 https://vod.tuva.ru/nauka2/index.m3u8
-#EXTINF:-1 tvg-id="0K6Sg1G2bk6cyj" tvg-chno="121" group-title="俄罗斯" tvg-logo="https://i.imgur.com/dccsFAu.png",Nika TV
+#EXTINF:-1 tvg-id="0K6Sg1G2bk6cyj" tvg-chno="104" group-title="俄罗斯" tvg-logo="https://i.imgur.com/dccsFAu.png",Nika TV
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="y0xVte051Kr4xO" tvg-chno="122" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ZWgPVIC.png",Nizhniy Novgorod 24
+#EXTINF:-1 tvg-id="y0xVte051Kr4xO" tvg-chno="105" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ZWgPVIC.png",Nizhniy Novgorod 24
 https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
-#EXTINF:-1 tvg-id="faqGeiRxd1lq7S" tvg-chno="123" group-title="俄罗斯" tvg-logo="https://i.imgur.com/2JspHVY.png",NovgorOblTV
+#EXTINF:-1 tvg-id="faqGeiRxd1lq7S" tvg-chno="106" group-title="俄罗斯" tvg-logo="https://i.imgur.com/2JspHVY.png",NovgorOblTV
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
-#EXTINF:-1 tvg-id="nqorl9gKU461MK" tvg-chno="124" group-title="俄罗斯" tvg-logo="https://i.imgur.com/uv2yxa5.png",NST
+#EXTINF:-1 tvg-id="nqorl9gKU461MK" tvg-chno="107" group-title="俄罗斯" tvg-logo="https://i.imgur.com/uv2yxa5.png",NST
 https://vod.tuva.ru/nst/index.m3u8
-#EXTINF:-1 tvg-id="PQJUP9ib8lXjkv" tvg-chno="125" group-title="俄罗斯" tvg-logo="https://i.imgur.com/W9s1flH.png",NTK 21
+#EXTINF:-1 tvg-id="PQJUP9ib8lXjkv" tvg-chno="108" group-title="俄罗斯" tvg-logo="https://i.imgur.com/W9s1flH.png",NTK 21
 https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
-#EXTINF:-1 tvg-id="uxnzXetk0UmPe4" tvg-chno="126" group-title="俄罗斯" tvg-logo="https://i.imgur.com/AH50pGT.png",NTM
+#EXTINF:-1 tvg-id="uxnzXetk0UmPe4" tvg-chno="109" group-title="俄罗斯" tvg-logo="https://i.imgur.com/AH50pGT.png",NTM
 https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ZKYBGybJlsgcz0" tvg-chno="127" group-title="俄罗斯" tvg-logo="https://i.imgur.com/skkDR7q.png",NTS
+#EXTINF:-1 tvg-id="ZKYBGybJlsgcz0" tvg-chno="110" group-title="俄罗斯" tvg-logo="https://i.imgur.com/skkDR7q.png",NTS
 https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
-#EXTINF:-1 tvg-id="r7CIzrnkl8uDaW" tvg-chno="128" group-title="俄罗斯" tvg-logo="https://i.imgur.com/9r1BKzK.png",NTV
+#EXTINF:-1 tvg-id="r7CIzrnkl8uDaW" tvg-chno="111" group-title="俄罗斯" tvg-logo="https://i.imgur.com/9r1BKzK.png",NTV
 https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
-#EXTINF:-1 tvg-id="dEANspwI90Hs8o" tvg-chno="129" group-title="俄罗斯" tvg-logo="https://i.imgur.com/pUcV46F.png",NTV Mir
+#EXTINF:-1 tvg-id="dEANspwI90Hs8o" tvg-chno="112" group-title="俄罗斯" tvg-logo="https://i.imgur.com/pUcV46F.png",NTV Mir
 https://streaming.thestream.cyou/live/213.m3u8
-#EXTINF:-1 tvg-id="Fjtpd5BvjmY1Dr" tvg-chno="130" group-title="俄罗斯" tvg-logo="https://i.imgur.com/LwXNUhf.png",NVK Sakha
+#EXTINF:-1 tvg-id="Fjtpd5BvjmY1Dr" tvg-chno="113" group-title="俄罗斯" tvg-logo="https://i.imgur.com/LwXNUhf.png",NVK Sakha
 https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
-#EXTINF:-1 tvg-id="Dey2lxno90kK7c" tvg-chno="131" group-title="俄罗斯" tvg-logo="https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png",OSN
+#EXTINF:-1 tvg-id="Dey2lxno90kK7c" tvg-chno="114" group-title="俄罗斯" tvg-logo="https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png",OSN
 https://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
-#EXTINF:-1 tvg-id="qr9xvBDjARPSP8" tvg-chno="132" group-title="俄罗斯" tvg-logo="https://i.imgur.com/7orZOJA.png",Otkritiy mir. Zdorove
+#EXTINF:-1 tvg-id="qr9xvBDjARPSP8" tvg-chno="115" group-title="俄罗斯" tvg-logo="https://i.imgur.com/7orZOJA.png",Otkritiy mir. Zdorove
 https://v4.proofix.ru/0mir/index.m3u8
-#EXTINF:-1 tvg-id="JlKHz3NWpcFhMg" tvg-chno="133" group-title="俄罗斯" tvg-logo="",OTR
+#EXTINF:-1 tvg-id="JlKHz3NWpcFhMg" tvg-chno="116" group-title="俄罗斯" tvg-logo="",OTR
 https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
-#EXTINF:-1 tvg-id="CdPsbXmKIYhFzA" tvg-chno="134" group-title="俄罗斯" tvg-logo="https://i.imgur.com/2zd8trG.png",OTV-Prim
+#EXTINF:-1 tvg-id="CdPsbXmKIYhFzA" tvg-chno="117" group-title="俄罗斯" tvg-logo="https://i.imgur.com/2zd8trG.png",OTV-Prim
 https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="kDIn5P06JUE8QJ" tvg-chno="135" group-title="俄罗斯" tvg-logo="https://i.imgur.com/i6hg7QG.png",Perviy Krymskiy
+#EXTINF:-1 tvg-id="kDIn5P06JUE8QJ" tvg-chno="118" group-title="俄罗斯" tvg-logo="https://i.imgur.com/i6hg7QG.png",Perviy Krymskiy
 https://live1.1tvcrimea.ru/1tvcrimea.m3u8
-#EXTINF:-1 tvg-id="kCBrKLRK8wKXax" tvg-chno="136" group-title="俄罗斯" tvg-logo="https://i.imgur.com/4KiYSln.png",Pobeda
+#EXTINF:-1 tvg-id="kCBrKLRK8wKXax" tvg-chno="119" group-title="俄罗斯" tvg-logo="https://i.imgur.com/4KiYSln.png",Pobeda
 https://streaming.thestream.cyou/live/43.m3u8
-#EXTINF:-1 tvg-id="GiUZg4rfUCBFAk" tvg-chno="137" group-title="俄罗斯" tvg-logo="https://i.imgur.com/33XGMch.png",Prima
+#EXTINF:-1 tvg-id="GiUZg4rfUCBFAk" tvg-chno="120" group-title="俄罗斯" tvg-logo="https://i.imgur.com/33XGMch.png",Prima
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
-#EXTINF:-1 tvg-id="h6xlBNAG4NibAI" tvg-chno="138" group-title="俄罗斯" tvg-logo="https://i.imgur.com/1u8KvTD.png",Pro Business
+#EXTINF:-1 tvg-id="h6xlBNAG4NibAI" tvg-chno="121" group-title="俄罗斯" tvg-logo="https://i.imgur.com/1u8KvTD.png",Pro Business
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="baWp5QhTh81ABF" tvg-chno="139" group-title="俄罗斯" tvg-logo="https://i.imgur.com/KlsnfG9.png",Prodvizhenie
+#EXTINF:-1 tvg-id="baWp5QhTh81ABF" tvg-chno="122" group-title="俄罗斯" tvg-logo="https://i.imgur.com/KlsnfG9.png",Prodvizhenie
 https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
-#EXTINF:-1 tvg-id="pcI2j43Wt5LTQp" tvg-chno="140" group-title="俄罗斯" tvg-logo="https://i.imgur.com/uppFhhq.png",Prosveshchenie
+#EXTINF:-1 tvg-id="pcI2j43Wt5LTQp" tvg-chno="123" group-title="俄罗斯" tvg-logo="https://i.imgur.com/uppFhhq.png",Prosveshchenie
 https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
-#EXTINF:-1 tvg-id="8G4v5aSAbUit9l" tvg-chno="141" group-title="俄罗斯" tvg-logo="https://radiopotok.ru/f/station/512/1812.png",Radio 1
+#EXTINF:-1 tvg-id="8G4v5aSAbUit9l" tvg-chno="124" group-title="俄罗斯" tvg-logo="https://radiopotok.ru/f/station/512/1812.png",Radio 1
 https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
-#EXTINF:-1 tvg-id="2Fzund01OrMQR9" tvg-chno="142" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Radio_Rossii_logo.svg/1920px-Radio_Rossii_logo.svg.png",Radio Rossii
+#EXTINF:-1 tvg-id="2Fzund01OrMQR9" tvg-chno="125" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Radio_Rossii_logo.svg/1920px-Radio_Rossii_logo.svg.png",Radio Rossii
 https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
-#EXTINF:-1 tvg-id="uuPEZrmKbOVuZJ" tvg-chno="143" group-title="俄罗斯" tvg-logo="https://i.imgur.com/B5FA62o.png",Radost Moya
+#EXTINF:-1 tvg-id="uuPEZrmKbOVuZJ" tvg-chno="126" group-title="俄罗斯" tvg-logo="https://i.imgur.com/B5FA62o.png",Radost Moya
 https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
-#EXTINF:-1 tvg-id="CEAdR8bknBDUPA" tvg-chno="144" group-title="俄罗斯" tvg-logo="https://i.imgur.com/CwhmJby.png",RBK-TV
+#EXTINF:-1 tvg-id="CEAdR8bknBDUPA" tvg-chno="127" group-title="俄罗斯" tvg-logo="https://i.imgur.com/CwhmJby.png",RBK-TV
 https://online-video.rbc.ru/online2/rbctv.m3u8
-#EXTINF:-1 tvg-id="73U70IdSqhsawL" tvg-chno="145" group-title="俄罗斯" tvg-logo="https://i.imgur.com/TgZ8Uv1.png",Red Line
+#EXTINF:-1 tvg-id="73U70IdSqhsawL" tvg-chno="128" group-title="俄罗斯" tvg-logo="https://i.imgur.com/TgZ8Uv1.png",Red Line
 https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
-#EXTINF:-1 tvg-id="ozSzQOoi5TVpjb" tvg-chno="146" group-title="俄罗斯" tvg-logo="https://i.imgur.com/0Tu5lte.png",REN TV
+#EXTINF:-1 tvg-id="ozSzQOoi5TVpjb" tvg-chno="129" group-title="俄罗斯" tvg-logo="https://i.imgur.com/0Tu5lte.png",REN TV
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
-#EXTINF:-1 tvg-id="7cwJKMK6fPevgm" tvg-chno="147" group-title="俄罗斯" tvg-logo="https://dtil.tmsimg.com/assets/s142401_ld_h15_aa.png?lock=720x540",RT
+#EXTINF:-1 tvg-id="7cwJKMK6fPevgm" tvg-chno="130" group-title="俄罗斯" tvg-logo="https://dtil.tmsimg.com/assets/s142401_ld_h15_aa.png?lock=720x540",RT
 https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
-#EXTINF:-1 tvg-id="JnxjBtQt6s0RPO" tvg-chno="148" group-title="俄罗斯" tvg-logo="https://i.imgur.com/G8vGrn1.png",RT Arabic
+#EXTINF:-1 tvg-id="JnxjBtQt6s0RPO" tvg-chno="131" group-title="俄罗斯" tvg-logo="https://i.imgur.com/G8vGrn1.png",RT Arabic
 https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
-#EXTINF:-1 tvg-id="34A7Mvo7IKnKfr" tvg-chno="149" group-title="俄罗斯" tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg",RT Balkan
+#EXTINF:-1 tvg-id="34A7Mvo7IKnKfr" tvg-chno="132" group-title="俄罗斯" tvg-logo="https://pbs.twimg.com/media/FiHmjBrWIBsN41d.jpg",RT Balkan
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
-#EXTINF:-1 tvg-id="Slt5syXsekpkl9" tvg-chno="150" group-title="俄罗斯" tvg-logo="",RT Documentary English
+#EXTINF:-1 tvg-id="Slt5syXsekpkl9" tvg-chno="133" group-title="俄罗斯" tvg-logo="",RT Documentary English
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
-#EXTINF:-1 tvg-id="0mulGVhtSW9kDC" tvg-chno="151" group-title="俄罗斯" tvg-logo="",RT Documentary Russian
+#EXTINF:-1 tvg-id="0mulGVhtSW9kDC" tvg-chno="134" group-title="俄罗斯" tvg-logo="",RT Documentary Russian
 https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-#EXTINF:-1 tvg-id="xyviT4pxyVKqDh" tvg-chno="152" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png",RT en Espanol
+#EXTINF:-1 tvg-id="xyviT4pxyVKqDh" tvg-chno="135" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png",RT en Espanol
 https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
-#EXTINF:-1 tvg-id="Y1NYjl7GEsAG9i" tvg-chno="153" group-title="俄罗斯" tvg-logo="",RTR Planeta Europe
+#EXTINF:-1 tvg-id="Y1NYjl7GEsAG9i" tvg-chno="136" group-title="俄罗斯" tvg-logo="",RTR Planeta Europe
 https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
-#EXTINF:-1 tvg-id="LMGu9PwKHxomgY" tvg-chno="154" group-title="俄罗斯" tvg-logo="",RTVi
+#EXTINF:-1 tvg-id="LMGu9PwKHxomgY" tvg-chno="137" group-title="俄罗斯" tvg-logo="",RTVi
 https://shift03.isp.bg/RTVi/index.m3u8
-#EXTINF:-1 tvg-id="X0UpythUDXPOp6" tvg-chno="155" group-title="俄罗斯" tvg-logo="",Russia RTR Asia
+#EXTINF:-1 tvg-id="X0UpythUDXPOp6" tvg-chno="138" group-title="俄罗斯" tvg-logo="",Russia RTR Asia
 https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d
-#EXTINF:-1 tvg-id="YPsL7XyEBO32tl" tvg-chno="156" group-title="俄罗斯" tvg-logo="",Russia RTR CIS
+#EXTINF:-1 tvg-id="YPsL7XyEBO32tl" tvg-chno="139" group-title="俄罗斯" tvg-logo="",Russia RTR CIS
 https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410
-#EXTINF:-1 tvg-id="OGCmN6tl6MdX8f" tvg-chno="157" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Osd2JHL.png",Russia-1
+#EXTINF:-1 tvg-id="OGCmN6tl6MdX8f" tvg-chno="140" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Osd2JHL.png",Russia-1
 https://live-gtrk.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Ja7yqNZoYSPH50" tvg-chno="158" group-title="俄罗斯" tvg-logo="",Russia-1 +1
+#EXTINF:-1 tvg-id="Ja7yqNZoYSPH50" tvg-chno="141" group-title="俄罗斯" tvg-logo="",Russia-1 +1
 https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
-#EXTINF:-1 tvg-id="16vkhM9HRv5quo" tvg-chno="159" group-title="俄罗斯" tvg-logo="",Russia-1 +2
+#EXTINF:-1 tvg-id="16vkhM9HRv5quo" tvg-chno="142" group-title="俄罗斯" tvg-logo="",Russia-1 +2
 https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
-#EXTINF:-1 tvg-id="jqu72mCDb5rRwZ" tvg-chno="160" group-title="俄罗斯" tvg-logo="",Russia-1 +3
+#EXTINF:-1 tvg-id="jqu72mCDb5rRwZ" tvg-chno="143" group-title="俄罗斯" tvg-logo="",Russia-1 +3
 https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
-#EXTINF:-1 tvg-id="VIpQhpIIufju2t" tvg-chno="161" group-title="俄罗斯" tvg-logo="",Russia-1 +4
+#EXTINF:-1 tvg-id="VIpQhpIIufju2t" tvg-chno="144" group-title="俄罗斯" tvg-logo="",Russia-1 +4
 https://live-gtrk.smotrim.ru/vgtrk/4/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="6MvJYtTWgVAC4l" tvg-chno="162" group-title="俄罗斯" tvg-logo="",Russia-1 +5
+#EXTINF:-1 tvg-id="6MvJYtTWgVAC4l" tvg-chno="145" group-title="俄罗斯" tvg-logo="",Russia-1 +5
 https://live-gtrk.smotrim.ru/vgtrk/5/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="oDQiiYKl12j3H0" tvg-chno="163" group-title="俄罗斯" tvg-logo="",Russia-1 +6
+#EXTINF:-1 tvg-id="oDQiiYKl12j3H0" tvg-chno="146" group-title="俄罗斯" tvg-logo="",Russia-1 +6
 https://live-gtrk.smotrim.ru/vgtrk/6/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="4FuqOUjkFFlW9t" tvg-chno="164" group-title="俄罗斯" tvg-logo="",Russia-1 +7
+#EXTINF:-1 tvg-id="4FuqOUjkFFlW9t" tvg-chno="147" group-title="俄罗斯" tvg-logo="",Russia-1 +7
 https://live-gtrk.smotrim.ru/vgtrk/7/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="K5RqjR1iVuv9gU" tvg-chno="165" group-title="俄罗斯" tvg-logo="",Russia-1 +8
+#EXTINF:-1 tvg-id="K5RqjR1iVuv9gU" tvg-chno="148" group-title="俄罗斯" tvg-logo="",Russia-1 +8
 https://live-gtrk.smotrim.ru/vgtrk/8/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="fFlDI4uWoDre1f" tvg-chno="166" group-title="俄罗斯" tvg-logo="",Russia-1 +9
+#EXTINF:-1 tvg-id="fFlDI4uWoDre1f" tvg-chno="149" group-title="俄罗斯" tvg-logo="",Russia-1 +9
 https://live-gtrk.smotrim.ru/vgtrk/9/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="kE9bsHhgT7dCv2" tvg-chno="167" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png",Russia-24
+#EXTINF:-1 tvg-id="kE9bsHhgT7dCv2" tvg-chno="150" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png",Russia-24
 https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
-#EXTINF:-1 tvg-id="p36vvpwTrBuj6A" tvg-chno="168" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png",Russia-K
+#EXTINF:-1 tvg-id="p36vvpwTrBuj6A" tvg-chno="151" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png",Russia-K
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
-#EXTINF:-1 tvg-id="8EfGIvqAjVy1kO" tvg-chno="169" group-title="俄罗斯" tvg-logo="",Russia-K +2
+#EXTINF:-1 tvg-id="8EfGIvqAjVy1kO" tvg-chno="152" group-title="俄罗斯" tvg-logo="",Russia-K +2
 https://live-gtrk.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8
-#EXTINF:-1 tvg-id="5hNO7LE4eKlazu" tvg-chno="170" group-title="俄罗斯" tvg-logo="",Russia-K +4
+#EXTINF:-1 tvg-id="5hNO7LE4eKlazu" tvg-chno="153" group-title="俄罗斯" tvg-logo="",Russia-K +4
 https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8
-#EXTINF:-1 tvg-id="8mu9CSmgxMfxh1" tvg-chno="171" group-title="俄罗斯" tvg-logo="",Russia-K +7
+#EXTINF:-1 tvg-id="8mu9CSmgxMfxh1" tvg-chno="154" group-title="俄罗斯" tvg-logo="",Russia-K +7
 https://live-gtrk.smotrim.ru/vgtrk/7/kultura-hd/index.m3u8
-#EXTINF:-1 tvg-id="txZM6XCGS8gAEh" tvg-chno="172" group-title="俄罗斯" tvg-logo="https://i.imgur.com/cQN0P2B.png",Russkiy roman
+#EXTINF:-1 tvg-id="txZM6XCGS8gAEh" tvg-chno="155" group-title="俄罗斯" tvg-logo="https://i.imgur.com/cQN0P2B.png",Russkiy roman
 https://vod.tuva.ru/rusroman/index.m3u8
-#EXTINF:-1 tvg-id="Yglik68ssWvklf" tvg-chno="173" group-title="俄罗斯" tvg-logo="https://i.imgur.com/chNBF5t.png",S1
+#EXTINF:-1 tvg-id="Yglik68ssWvklf" tvg-chno="156" group-title="俄罗斯" tvg-logo="https://i.imgur.com/chNBF5t.png",S1
 https://sitv.ru/hls/stv.m3u8
-#EXTINF:-1 tvg-id="0iCtP4Yw0JqFxI" tvg-chno="174" group-title="俄罗斯" tvg-logo="https://i.imgur.com/FfULLr1.png",Salyam
+#EXTINF:-1 tvg-id="0iCtP4Yw0JqFxI" tvg-chno="157" group-title="俄罗斯" tvg-logo="https://i.imgur.com/FfULLr1.png",Salyam
 https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
-#EXTINF:-1 tvg-id="jDmD5bAQTT9Nmw" tvg-chno="175" group-title="俄罗斯" tvg-logo="https://i.imgur.com/YUe3Dwd.png",Samara 24
+#EXTINF:-1 tvg-id="jDmD5bAQTT9Nmw" tvg-chno="158" group-title="俄罗斯" tvg-logo="https://i.imgur.com/YUe3Dwd.png",Samara 24
 https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
-#EXTINF:-1 tvg-id="8Hde8aJv6IJm4i" tvg-chno="176" group-title="俄罗斯" tvg-logo="https://samaragis.ru/wp-includes/images/logo.png",Samara-GIS
+#EXTINF:-1 tvg-id="8Hde8aJv6IJm4i" tvg-chno="159" group-title="俄罗斯" tvg-logo="https://samaragis.ru/wp-includes/images/logo.png",Samara-GIS
 https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="hQgDaeyJfdzNfx" tvg-chno="177" group-title="俄罗斯" tvg-logo="https://i.imgur.com/9At4oG7.png",Sankt-Peterburg
+#EXTINF:-1 tvg-id="hQgDaeyJfdzNfx" tvg-chno="160" group-title="俄罗斯" tvg-logo="https://i.imgur.com/9At4oG7.png",Sankt-Peterburg
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
-#EXTINF:-1 tvg-id="vOtrXXsk5F3fig" tvg-chno="178" group-title="俄罗斯" tvg-logo="https://i.imgur.com/sTOQLYl.png",Sever
+#EXTINF:-1 tvg-id="vOtrXXsk5F3fig" tvg-chno="161" group-title="俄罗斯" tvg-logo="https://i.imgur.com/sTOQLYl.png",Sever
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Xmq0ko3zys05Tb" tvg-chno="179" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Fk4sd8t.png",Shanson TV
+#EXTINF:-1 tvg-id="Xmq0ko3zys05Tb" tvg-chno="162" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Fk4sd8t.png",Shanson TV
 https://streaming.thestream.cyou/live/7009.m3u8
-#EXTINF:-1 tvg-id="smZ8zWafuMXzbV" tvg-chno="180" group-title="俄罗斯" tvg-logo="https://i.imgur.com/EMmGnjV.png",Shopping Live
+#EXTINF:-1 tvg-id="smZ8zWafuMXzbV" tvg-chno="163" group-title="俄罗斯" tvg-logo="https://i.imgur.com/EMmGnjV.png",Shopping Live
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="OU8aCzJR3XgtbJ" tvg-chno="181" group-title="俄罗斯" tvg-logo="https://i.imgur.com/S2QJ3bc.png",Simferopol 24
+#EXTINF:-1 tvg-id="OU8aCzJR3XgtbJ" tvg-chno="164" group-title="俄罗斯" tvg-logo="https://i.imgur.com/S2QJ3bc.png",Simferopol 24
 https://simf.1tvcrimea.ru/simferopol24.m3u8
-#EXTINF:-1 tvg-id="JIPUpjryYJZoMO" tvg-chno="182" group-title="俄罗斯" tvg-logo="https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png",Smile TV
+#EXTINF:-1 tvg-id="JIPUpjryYJZoMO" tvg-chno="165" group-title="俄罗斯" tvg-logo="https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png",Smile TV
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
-#EXTINF:-1 tvg-id="rzeNGQqOs9ouwZ" tvg-chno="183" group-title="俄罗斯" tvg-logo="https://i.imgur.com/1hsNeTa.png",Smotrim 100% Detskoe
+#EXTINF:-1 tvg-id="rzeNGQqOs9ouwZ" tvg-chno="166" group-title="俄罗斯" tvg-logo="https://i.imgur.com/1hsNeTa.png",Smotrim 100% Detskoe
 https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
-#EXTINF:-1 tvg-id="orDXxZRC4vUyeM" tvg-chno="184" group-title="俄罗斯" tvg-logo="https://i.imgur.com/dB3cJzO.png",Smotrim 100% Fakty
+#EXTINF:-1 tvg-id="orDXxZRC4vUyeM" tvg-chno="167" group-title="俄罗斯" tvg-logo="https://i.imgur.com/dB3cJzO.png",Smotrim 100% Fakty
 https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
-#EXTINF:-1 tvg-id="P6c62FIGYBpOCz" tvg-chno="185" group-title="俄罗斯" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg",Smotrim 100% Gorkogo
+#EXTINF:-1 tvg-id="P6c62FIGYBpOCz" tvg-chno="168" group-title="俄罗斯" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg",Smotrim 100% Gorkogo
 https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
-#EXTINF:-1 tvg-id="yaRDKweFFKMGgV" tvg-chno="186" group-title="俄罗斯" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg",Smotrim 100% k 1
+#EXTINF:-1 tvg-id="yaRDKweFFKMGgV" tvg-chno="169" group-title="俄罗斯" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg",Smotrim 100% k 1
 https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
-#EXTINF:-1 tvg-id="6UMqfCWAL6fJyw" tvg-chno="187" group-title="俄罗斯" tvg-logo="https://i.imgur.com/aASNpKq.png",Smotrim 100% Klassika
+#EXTINF:-1 tvg-id="6UMqfCWAL6fJyw" tvg-chno="170" group-title="俄罗斯" tvg-logo="https://i.imgur.com/aASNpKq.png",Smotrim 100% Klassika
 https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
-#EXTINF:-1 tvg-id="AEW5rUSukyBObX" tvg-chno="188" group-title="俄罗斯" tvg-logo="https://i.imgur.com/4EFh0nu.png",Smotrim 100% Lyubov
+#EXTINF:-1 tvg-id="AEW5rUSukyBObX" tvg-chno="171" group-title="俄罗斯" tvg-logo="https://i.imgur.com/4EFh0nu.png",Smotrim 100% Lyubov
 https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
-#EXTINF:-1 tvg-id="xskSlYuVIwl8pa" tvg-chno="189" group-title="俄罗斯" tvg-logo="https://i.imgur.com/UY3fjYU.png",Smotrim 100% Muzhskoe
+#EXTINF:-1 tvg-id="xskSlYuVIwl8pa" tvg-chno="172" group-title="俄罗斯" tvg-logo="https://i.imgur.com/UY3fjYU.png",Smotrim 100% Muzhskoe
 https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
-#EXTINF:-1 tvg-id="xmXphKZ88u1bWW" tvg-chno="190" group-title="俄罗斯" tvg-logo="https://i.imgur.com/NEcqFse.png",Smotrim 100% Prazdnik
+#EXTINF:-1 tvg-id="xmXphKZ88u1bWW" tvg-chno="173" group-title="俄罗斯" tvg-logo="https://i.imgur.com/NEcqFse.png",Smotrim 100% Prazdnik
 https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
-#EXTINF:-1 tvg-id="6LPOsj4meN6QE4" tvg-chno="191" group-title="俄罗斯" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg",Smotrim 100% Serial
+#EXTINF:-1 tvg-id="6LPOsj4meN6QE4" tvg-chno="174" group-title="俄罗斯" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg",Smotrim 100% Serial
 https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
-#EXTINF:-1 tvg-id="TvZoRyqMQXK4zU" tvg-chno="192" group-title="俄罗斯" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg",Smotrim 100% Talk-show
+#EXTINF:-1 tvg-id="TvZoRyqMQXK4zU" tvg-chno="175" group-title="俄罗斯" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg",Smotrim 100% Talk-show
 https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
-#EXTINF:-1 tvg-id="XsDojCA8SLZ0wU" tvg-chno="193" group-title="俄罗斯" tvg-logo="",Smotrim Chestnyy Detektiv
+#EXTINF:-1 tvg-id="XsDojCA8SLZ0wU" tvg-chno="176" group-title="俄罗斯" tvg-logo="",Smotrim Chestnyy Detektiv
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="jVAavKgp3OBX31" tvg-chno="194" group-title="俄罗斯" tvg-logo="https://i.imgur.com/HCefxaK.png",Solnce
+#EXTINF:-1 tvg-id="jVAavKgp3OBX31" tvg-chno="177" group-title="俄罗斯" tvg-logo="https://i.imgur.com/HCefxaK.png",Solnce
 https://tv.mediacdn.ru/live/solntse/playlist.m3u8
-#EXTINF:-1 tvg-id="gG2sCG4QdpdTl7" tvg-chno="195" group-title="俄罗斯" tvg-logo="https://i.imgur.com/w3OewHc.png",Soyuz
+#EXTINF:-1 tvg-id="gG2sCG4QdpdTl7" tvg-chno="178" group-title="俄罗斯" tvg-logo="https://i.imgur.com/w3OewHc.png",Soyuz
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-#EXTINF:-1 tvg-id="3w30y8OQCcGoAy" tvg-chno="196" group-title="俄罗斯" tvg-logo="https://i.imgur.com/yY39nMg.png",Spas
+#EXTINF:-1 tvg-id="3w30y8OQCcGoAy" tvg-chno="179" group-title="俄罗斯" tvg-logo="https://i.imgur.com/yY39nMg.png",Spas
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
-#EXTINF:-1 tvg-id="SlVG4fjzQNKF0Y" tvg-chno="197" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ujS6mMo.png",Sportivnyy
+#EXTINF:-1 tvg-id="SlVG4fjzQNKF0Y" tvg-chno="180" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ujS6mMo.png",Sportivnyy
 https://live-3.otcnet.ru/sportivny/index.m3u8
-#EXTINF:-1 tvg-id="bGtZkBQX1pajI4" tvg-chno="198" group-title="俄罗斯" tvg-logo="https://i.imgur.com/5sis895.png",Star Cinema
+#EXTINF:-1 tvg-id="bGtZkBQX1pajI4" tvg-chno="181" group-title="俄罗斯" tvg-logo="https://i.imgur.com/5sis895.png",Star Cinema
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="HNOf8nkgiaINaY" tvg-chno="199" group-title="俄罗斯" tvg-logo="https://i.imgur.com/eGuGHnZ.png",Star Family
+#EXTINF:-1 tvg-id="HNOf8nkgiaINaY" tvg-chno="182" group-title="俄罗斯" tvg-logo="https://i.imgur.com/eGuGHnZ.png",Star Family
 https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="Q2BhpM1IToL6dc" tvg-chno="200" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ilUzAeb.png",STS
+#EXTINF:-1 tvg-id="4fSWekqVzO4BQS" tvg-chno="183" group-title="俄罗斯" tvg-logo="https://i.imgur.com/WsPlKJJ.png",Strana FM
+https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Q2BhpM1IToL6dc" tvg-chno="184" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ilUzAeb.png",STS
 https://tshift-1.telecoma.tv/sts/index.m3u8
-#EXTINF:-1 tvg-id="d8wK3YuIEkuIYv" tvg-chno="201" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png",STS Love
+#EXTINF:-1 tvg-id="d8wK3YuIEkuIYv" tvg-chno="185" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/3/35/%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg/1920px-%D0%A1%D0%A2%D0%A1_Love_%282023%29.svg.png",STS Love
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
-#EXTINF:-1 tvg-id="eKfYqU6hglotWE" tvg-chno="202" group-title="俄罗斯" tvg-logo="https://i.imgur.com/nsk8PpB.png",Subbota!
+#EXTINF:-1 tvg-id="eKfYqU6hglotWE" tvg-chno="186" group-title="俄罗斯" tvg-logo="https://i.imgur.com/nsk8PpB.png",Subbota!
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
-#EXTINF:-1 tvg-id="VvHs0le0kh5DyD" tvg-chno="203" group-title="俄罗斯" tvg-logo="https://i.imgur.com/OxvqXMt.png",Surgut 24
+#EXTINF:-1 tvg-id="VvHs0le0kh5DyD" tvg-chno="187" group-title="俄罗斯" tvg-logo="https://i.imgur.com/OxvqXMt.png",Surgut 24
 https://sitv.ru/vgtrk/stv.m3u8
-#EXTINF:-1 tvg-id="nb5MYVmBj2KvUf" tvg-chno="204" group-title="俄罗斯" tvg-logo="https://i.imgur.com/3cP2fmX.png",Svoyo TV
+#EXTINF:-1 tvg-id="nb5MYVmBj2KvUf" tvg-chno="188" group-title="俄罗斯" tvg-logo="https://i.imgur.com/3cP2fmX.png",Svoyo TV
 https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
-#EXTINF:-1 tvg-id="99DtWOF0uOZLNA" tvg-chno="205" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Ia3acCB.png",Tamyr
+#EXTINF:-1 tvg-id="99DtWOF0uOZLNA" tvg-chno="189" group-title="俄罗斯" tvg-logo="https://i.imgur.com/Ia3acCB.png",Tamyr
 https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
-#EXTINF:-1 tvg-id="ozRj7AWKTero4N" tvg-chno="206" group-title="俄罗斯" tvg-logo="https://i.imgur.com/071JRrb.png",TeleDom
+#EXTINF:-1 tvg-id="ozRj7AWKTero4N" tvg-chno="190" group-title="俄罗斯" tvg-logo="https://i.imgur.com/071JRrb.png",TeleDom
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
-#EXTINF:-1 tvg-id="IjfaeT61g4IFJ9" tvg-chno="207" group-title="俄罗斯" tvg-logo="https://i.imgur.com/YVtutzp.png",Telekanal Krasnodar
+#EXTINF:-1 tvg-id="IjfaeT61g4IFJ9" tvg-chno="191" group-title="俄罗斯" tvg-logo="https://i.imgur.com/YVtutzp.png",Telekanal Krasnodar
 https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="4LYbtSIziaVivG" tvg-chno="208" group-title="俄罗斯" tvg-logo="https://i.imgur.com/1zbcZ3p.png",Telplus
+#EXTINF:-1 tvg-id="4LYbtSIziaVivG" tvg-chno="192" group-title="俄罗斯" tvg-logo="https://i.imgur.com/1zbcZ3p.png",Telplus
 https://streaming.astrakhan.ru/telplushd/playlist.m3u8
-#EXTINF:-1 tvg-id="71Pdcutjm0Hj5T" tvg-chno="209" group-title="俄罗斯" tvg-logo="https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png",The Explorers
+#EXTINF:-1 tvg-id="71Pdcutjm0Hj5T" tvg-chno="193" group-title="俄罗斯" tvg-logo="https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png",The Explorers
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
-#EXTINF:-1 tvg-id="ifTYV3LUxWMK3L" tvg-chno="210" group-title="俄罗斯" tvg-logo="https://i.imgur.com/T4A6rEI.png",TNT
+#EXTINF:-1 tvg-id="ifTYV3LUxWMK3L" tvg-chno="194" group-title="俄罗斯" tvg-logo="https://i.imgur.com/T4A6rEI.png",TNT
 https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3u8
-#EXTINF:-1 tvg-id="pHCP5XUV54XUTL" tvg-chno="211" group-title="俄罗斯" tvg-logo="https://i.imgur.com/gBokU5i.png",TNT4
+#EXTINF:-1 tvg-id="pHCP5XUV54XUTL" tvg-chno="195" group-title="俄罗斯" tvg-logo="https://i.imgur.com/gBokU5i.png",TNT4
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
-#EXTINF:-1 tvg-id="6yBLRoSzypIDNJ" tvg-chno="212" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ijA1zDw.png",TNV-Planet
+#EXTINF:-1 tvg-id="6yBLRoSzypIDNJ" tvg-chno="196" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ijA1zDw.png",TNV-Planet
 https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
-#EXTINF:-1 tvg-id="Ds3HryXQoDHbVI" tvg-chno="213" group-title="俄罗斯" tvg-logo="https://i.imgur.com/58u9TQT.png",TNV-Tatarstan
+#EXTINF:-1 tvg-id="Ds3HryXQoDHbVI" tvg-chno="197" group-title="俄罗斯" tvg-logo="https://i.imgur.com/58u9TQT.png",TNV-Tatarstan
 https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
-#EXTINF:-1 tvg-id="qNo5nKmdri2pF3" tvg-chno="214" group-title="俄罗斯" tvg-logo="https://i.imgur.com/l7JZ79P.png",Tolk
+#EXTINF:-1 tvg-id="qNo5nKmdri2pF3" tvg-chno="198" group-title="俄罗斯" tvg-logo="https://i.imgur.com/l7JZ79P.png",Tolk
 https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="rOQGdTPomjbnWK" tvg-chno="215" group-title="俄罗斯" tvg-logo="https://tooku.ru/wp-content/uploads/2024/11/tooku-kanal-logo.png",Tooku
+#EXTINF:-1 tvg-id="rOQGdTPomjbnWK" tvg-chno="199" group-title="俄罗斯" tvg-logo="https://tooku.ru/wp-content/uploads/2024/11/tooku-kanal-logo.png",Tooku
 https://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
-#EXTINF:-1 tvg-id="0hiQdgKd6nMh6h" tvg-chno="216" group-title="俄罗斯" tvg-logo="https://i.imgur.com/vLpm8tN.png",TV BRICS Russian
+#EXTINF:-1 tvg-id="0hiQdgKd6nMh6h" tvg-chno="200" group-title="俄罗斯" tvg-logo="https://i.imgur.com/vLpm8tN.png",TV BRICS Russian
 https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
-#EXTINF:-1 tvg-id="Szpgy7EpmRPYV0" tvg-chno="217" group-title="俄罗斯" tvg-logo="",TV Centr
+#EXTINF:-1 tvg-id="Szpgy7EpmRPYV0" tvg-chno="201" group-title="俄罗斯" tvg-logo="",TV Centr
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="jtxJjjvaYlzacH" tvg-chno="218" group-title="俄罗斯" tvg-logo="",TV Rain
+#EXTINF:-1 tvg-id="jtxJjjvaYlzacH" tvg-chno="202" group-title="俄罗斯" tvg-logo="",TV Rain
 https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
-#EXTINF:-1 tvg-id="2oOBy2H7RVg3AY" tvg-chno="219" group-title="俄罗斯" tvg-logo="https://i.imgur.com/JLAvq8O.png",TV-3
+#EXTINF:-1 tvg-id="2oOBy2H7RVg3AY" tvg-chno="203" group-title="俄罗斯" tvg-logo="https://i.imgur.com/JLAvq8O.png",TV-3
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
-#EXTINF:-1 tvg-id="kdCila39s1AU8k" tvg-chno="220" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%A2%D0%92%D0%9A_%282015%29.png",TVK
+#EXTINF:-1 tvg-id="kdCila39s1AU8k" tvg-chno="204" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%A2%D0%92%D0%9A_%282015%29.png",TVK
 https://air.tvk6.ru/tvk24/playlist.m3u8
-#EXTINF:-1 tvg-id="iKbsITYVtirmyF" tvg-chno="221" group-title="俄罗斯" tvg-logo="https://i.imgur.com/KDZvt0Q.png",U
+#EXTINF:-1 tvg-id="iKbsITYVtirmyF" tvg-chno="205" group-title="俄罗斯" tvg-logo="https://i.imgur.com/KDZvt0Q.png",U
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
-#EXTINF:-1 tvg-id="HLEoRKBCS06HUI" tvg-chno="222" group-title="俄罗斯" tvg-logo="https://i.imgur.com/561FRwI.png",Ugra-TV
+#EXTINF:-1 tvg-id="HLEoRKBCS06HUI" tvg-chno="206" group-title="俄罗斯" tvg-logo="https://i.imgur.com/561FRwI.png",Ugra-TV
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
-#EXTINF:-1 tvg-id="Q27dRR6RQ05HWA" tvg-chno="223" group-title="俄罗斯" tvg-logo="https://i.imgur.com/eoI4KuB.png",Ural 24
+#EXTINF:-1 tvg-id="3OOeiozk8ilduN" tvg-chno="207" group-title="俄罗斯" tvg-logo="https://i.imgur.com/r3u0mxr.png",Univer TV
+https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Q27dRR6RQ05HWA" tvg-chno="208" group-title="俄罗斯" tvg-logo="https://i.imgur.com/eoI4KuB.png",Ural 24
 https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
-#EXTINF:-1 tvg-id="Tk0mG4VFLQVdIQ" tvg-chno="224" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ZBHqSZj.png",Vesti FM
+#EXTINF:-1 tvg-id="Tk0mG4VFLQVdIQ" tvg-chno="209" group-title="俄罗斯" tvg-logo="https://i.imgur.com/ZBHqSZj.png",Vesti FM
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
-#EXTINF:-1 tvg-id="kWfaJQgh0HQrfv" tvg-chno="225" group-title="俄罗斯" tvg-logo="https://i.imgur.com/lzQsVfn.png",Vitrina TV
+#EXTINF:-1 tvg-id="kWfaJQgh0HQrfv" tvg-chno="210" group-title="俄罗斯" tvg-logo="https://i.imgur.com/lzQsVfn.png",Vitrina TV
 https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8
-#EXTINF:-1 tvg-id="K5EAZFvuWObb4f" tvg-chno="226" group-title="俄罗斯" tvg-logo="https://i.imgur.com/OFhQQCD.png",VIVA Russia
+#EXTINF:-1 tvg-id="K5EAZFvuWObb4f" tvg-chno="211" group-title="俄罗斯" tvg-logo="https://i.imgur.com/OFhQQCD.png",VIVA Russia
 https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
-#EXTINF:-1 tvg-id="pnRdmB03EI7cgW" tvg-chno="227" group-title="俄罗斯" tvg-logo="https://i.imgur.com/KI1qZNc.png",Vmeste-RF
+#EXTINF:-1 tvg-id="pnRdmB03EI7cgW" tvg-chno="212" group-title="俄罗斯" tvg-logo="https://i.imgur.com/KI1qZNc.png",Vmeste-RF
 https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CX3tgybrTddfmZ" tvg-chno="228" group-title="俄罗斯" tvg-logo="https://i.imgur.com/xHs1pr1.png",Volga
+#EXTINF:-1 tvg-id="CX3tgybrTddfmZ" tvg-chno="213" group-title="俄罗斯" tvg-logo="https://i.imgur.com/xHs1pr1.png",Volga
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
-#EXTINF:-1 tvg-id="hWsWhIPRN4ygFz" tvg-chno="229" group-title="俄罗斯" tvg-logo="https://i.imgur.com/gFMnaU5.png",Volgograd 24
+#EXTINF:-1 tvg-id="hWsWhIPRN4ygFz" tvg-chno="214" group-title="俄罗斯" tvg-logo="https://i.imgur.com/gFMnaU5.png",Volgograd 24
 https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="hpYinYTd4zpJZX" tvg-chno="230" group-title="俄罗斯" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png",Volleyball
+#EXTINF:-1 tvg-id="hpYinYTd4zpJZX" tvg-chno="215" group-title="俄罗斯" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png",Volleyball
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
-#EXTINF:-1 tvg-id="yjqlyDxVZ1PJXX" tvg-chno="231" group-title="俄罗斯" tvg-logo="https://i.imgur.com/YEXDsMn.png",Vostok 24
+#EXTINF:-1 tvg-id="yjqlyDxVZ1PJXX" tvg-chno="216" group-title="俄罗斯" tvg-logo="https://i.imgur.com/YEXDsMn.png",Vostok 24
 https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
-#EXTINF:-1 tvg-id="UduqqsC4bcIebm" tvg-chno="232" group-title="俄罗斯" tvg-logo="https://i.imgur.com/IcWtXCZ.png",Yuvelirochka
+#EXTINF:-1 tvg-id="UduqqsC4bcIebm" tvg-chno="217" group-title="俄罗斯" tvg-logo="https://i.imgur.com/IcWtXCZ.png",Yuvelirochka
 https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
-#EXTINF:-1 tvg-id="j0RqOgL18RE99W" tvg-chno="233" group-title="俄罗斯" tvg-logo="https://i.imgur.com/HerCP0u.png",Zapad 24
+#EXTINF:-1 tvg-id="j0RqOgL18RE99W" tvg-chno="218" group-title="俄罗斯" tvg-logo="https://i.imgur.com/HerCP0u.png",Zapad 24
 https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
-#EXTINF:-1 tvg-id="RRz92yn8V5E9Cn" tvg-chno="234" group-title="俄罗斯" tvg-logo="https://i.imgur.com/4PAcpfM.png",Zvezda
+#EXTINF:-1 tvg-id="RRz92yn8V5E9Cn" tvg-chno="219" group-title="俄罗斯" tvg-logo="https://i.imgur.com/4PAcpfM.png",Zvezda
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
-#EXTINF:-1 tvg-id="VXgZWR9GlvTCmv" tvg-chno="235" group-title="俄罗斯" tvg-logo="https://i.imgur.com/NNmjD9Z.png",Zvezda Plus
+#EXTINF:-1 tvg-id="VXgZWR9GlvTCmv" tvg-chno="220" group-title="俄罗斯" tvg-logo="https://i.imgur.com/NNmjD9Z.png",Zvezda Plus
 https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
-#EXTINF:-1 tvg-id="JsbwFfNdUCfjhv" tvg-chno="236" group-title="俄罗斯" tvg-logo="https://i.imgur.com/U3TC4yz.png",Кино 1 International
+#EXTINF:-1 tvg-id="JsbwFfNdUCfjhv" tvg-chno="221" group-title="俄罗斯" tvg-logo="https://i.imgur.com/U3TC4yz.png",Кино 1 International
 https://autopilot.catcast.tv/content/38617/index.m3u8
-#EXTINF:-1 tvg-id="7gbCv4uxxssFoR" tvg-chno="237" group-title="俄罗斯" tvg-logo="",Мир +7
+#EXTINF:-1 tvg-id="7gbCv4uxxssFoR" tvg-chno="222" group-title="俄罗斯" tvg-logo="",Мир +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
-#EXTINF:-1 tvg-id="UptrzheOmTQwWu" tvg-chno="238" group-title="俄罗斯" tvg-logo="",Музыка 1 International
+#EXTINF:-1 tvg-id="UptrzheOmTQwWu" tvg-chno="223" group-title="俄罗斯" tvg-logo="",Музыка 1 International
 https://kino-1.catcast.tv/content/37742/index.m3u8
-#EXTINF:-1 tvg-id="UCMJJw8ybEUxDH" tvg-chno="239" group-title="俄罗斯" tvg-logo="",Музыка Кино International
+#EXTINF:-1 tvg-id="UCMJJw8ybEUxDH" tvg-chno="224" group-title="俄罗斯" tvg-logo="",Музыка Кино International
 https://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:-1 tvg-id="MebfmIDc5IgnOG" tvg-chno="240" group-title="俄罗斯" tvg-logo="",Первый канал Европа
+#EXTINF:-1 tvg-id="MebfmIDc5IgnOG" tvg-chno="225" group-title="俄罗斯" tvg-logo="",Первый канал Европа
 https://streaming.thestream.cyou/live/210.m3u8
-#EXTINF:-1 tvg-id="zTYteTMdw2g1Lm" tvg-chno="241" group-title="俄罗斯" tvg-logo="",Россия 1 (+1)
+#EXTINF:-1 tvg-id="zTYteTMdw2g1Lm" tvg-chno="226" group-title="俄罗斯" tvg-logo="",Россия 1 (+1)
 https://live-gtrk.smotrim.ru/vgtrk/1/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="q7X2EmDkkDHYKJ" tvg-chno="242" group-title="俄罗斯" tvg-logo="",Россия 1 (+2)
+#EXTINF:-1 tvg-id="q7X2EmDkkDHYKJ" tvg-chno="227" group-title="俄罗斯" tvg-logo="",Россия 1 (+2)
 https://live-gtrk.smotrim.ru/vgtrk/2/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="OUtQ4dENOs3ZNR" tvg-chno="243" group-title="俄罗斯" tvg-logo="",Россия 1 (+3)
+#EXTINF:-1 tvg-id="OUtQ4dENOs3ZNR" tvg-chno="228" group-title="俄罗斯" tvg-logo="",Россия 1 (+3)
 https://live-gtrk.smotrim.ru/vgtrk/3/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="sOV1WdQKBXWeXT" tvg-chno="244" group-title="俄罗斯" tvg-logo="",Сибирь 24 (Красноярск)
+#EXTINF:-1 tvg-id="sOV1WdQKBXWeXT" tvg-chno="229" group-title="俄罗斯" tvg-logo="",Сибирь 24 (Красноярск)
 https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
-#EXTINF:-1 tvg-id="TrUNBgDVktZHv3" tvg-chno="245" group-title="俄罗斯" tvg-logo="",Сибирь 24 (Новосибирск)
+#EXTINF:-1 tvg-id="TrUNBgDVktZHv3" tvg-chno="230" group-title="俄罗斯" tvg-logo="",Сибирь 24 (Новосибирск)
 https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8

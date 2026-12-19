@@ -17,32 +17,32 @@ https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
 https://indexforce.com/tvhighres/mystream/playlist.m3u8
 #EXTINF:-1 tvg-id="uIjblLy9ix24di" tvg-chno="9" group-title="伊拉克" tvg-logo="https://i.imgur.com/PeAcXB9.png",Al Sharqiya News
 https://indexforce.com/newshighres/mystream/playlist.m3u8
-#EXTINF:-1 tvg-id="gqagHcGI6e4lYf" tvg-chno="10" group-title="伊拉克" tvg-logo="https://i.imgur.com/Eo3UYCK.png",Al-Jawadain TV
-https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
-#EXTINF:-1 tvg-id="sNovQ9z7x1J0Qw" tvg-chno="11" group-title="伊拉克" tvg-logo="https://gitlab.com/alabbassia-tv/alabbassia-tv-source/-/raw/main/Logo_PNG.png",Alabbassia TV
+#EXTINF:-1 tvg-id="sNovQ9z7x1J0Qw" tvg-chno="10" group-title="伊拉克" tvg-logo="https://gitlab.com/alabbassia-tv/alabbassia-tv-source/-/raw/main/Logo_PNG.png",Alabbassia TV
 https://stream.alabbassia.com/live/alabbassia/index.m3u8
-#EXTINF:-1 tvg-id="R7SX5bbq2ADuZ9" tvg-chno="12" group-title="伊拉克" tvg-logo="https://i.imgur.com/3Kv0t3X.png",Alawla TV
+#EXTINF:-1 tvg-id="R7SX5bbq2ADuZ9" tvg-chno="11" group-title="伊拉克" tvg-logo="https://i.imgur.com/3Kv0t3X.png",Alawla TV
 https://live.alawla.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-id="btizWb8V9F8EOG" tvg-chno="13" group-title="伊拉克" tvg-logo="https://i.imgur.com/YPj6kXq.png",Alghadeer TV
+#EXTINF:-1 tvg-id="btizWb8V9F8EOG" tvg-chno="12" group-title="伊拉克" tvg-logo="https://i.imgur.com/YPj6kXq.png",Alghadeer TV
 https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
-#EXTINF:-1 tvg-id="oH3JHlocRjrWih" tvg-chno="14" group-title="伊拉克" tvg-logo="https://i.imgur.com/lqVwrAF.png",Alquran
+#EXTINF:-1 tvg-id="oH3JHlocRjrWih" tvg-chno="13" group-title="伊拉克" tvg-logo="https://i.imgur.com/lqVwrAF.png",Alquran
 https://ktvlive.online/stream/hls/ch1.m3u8
-#EXTINF:-1 tvg-id="kWWdIE2o9smmGw" tvg-chno="15" group-title="伊拉克" tvg-logo="https://i.imgur.com/sseqFsO.png",Amozhgary TV
+#EXTINF:-1 tvg-id="kWWdIE2o9smmGw" tvg-chno="14" group-title="伊拉克" tvg-logo="https://i.imgur.com/sseqFsO.png",Amozhgary TV
 https://app-live.org/live/3268334b/index.m3u8
-#EXTINF:-1 tvg-id="62oTY1cpZiXnL5" tvg-chno="16" group-title="伊拉克" tvg-logo="",AVA Family
+#EXTINF:-1 tvg-id="62oTY1cpZiXnL5" tvg-chno="15" group-title="伊拉克" tvg-logo="",AVA Family
 https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="IUX8TFnb9XiEJu" tvg-chno="16" group-title="伊拉克" tvg-logo="https://github.com/user-attachments/assets/a9259f18-b9f2-4aa0-86f0-8fba1f343e69",AVA Media
+https://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8
 #EXTINF:-1 tvg-id="I677KvGkPDPSil" tvg-chno="17" group-title="伊拉克" tvg-logo="https://i.imgur.com/JazFBkW.jpeg",Avar TV
 https://avr.host247.net/live/AvarTv/playlist.m3u8
 #EXTINF:-1 tvg-id="bBdVVt0cpWEQfg" tvg-chno="18" group-title="伊拉克" tvg-logo="https://i.imgur.com/s8PfUQy.png",BeitolAbbas TV Channel
 https://live.beitolabbas.tv/live/beitolabbastv.m3u8
 #EXTINF:-1 tvg-id="wvAfxSiJHCHWj1" tvg-chno="19" group-title="伊拉克" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png",Channel8
 https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="MIpBDCxySOyKyM" tvg-chno="20" group-title="伊拉克" tvg-logo="https://i.imgur.com/kyzH3G5.png",Dijlah TV
-https://ghaasiflu.online/Dijlah/index.m3u8
-#EXTINF:-1 tvg-id="umvB9tV3Rb1OXe" tvg-chno="21" group-title="伊拉克" tvg-logo="https://i.imgur.com/QmgaPSi.png",EmanTv
+#EXTINF:-1 tvg-id="umvB9tV3Rb1OXe" tvg-chno="20" group-title="伊拉克" tvg-logo="https://i.imgur.com/QmgaPSi.png",EmanTv
 https://avr.host247.net/live/emantv/playlist.m3u8
-#EXTINF:-1 tvg-id="HF0s5qptKRRfON" tvg-chno="22" group-title="伊拉克" tvg-logo="https://i.imgur.com/x4KCQlH.png",FarmodaTV
+#EXTINF:-1 tvg-id="HF0s5qptKRRfON" tvg-chno="21" group-title="伊拉克" tvg-logo="https://i.imgur.com/x4KCQlH.png",FarmodaTV
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
+#EXTINF:-1 tvg-id="5F2s1uM9md4N38" tvg-chno="22" group-title="伊拉克" tvg-logo="https://i.imgur.com/9lOuzHQ.png",I News
+https://live.i-news.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="HjSyVfRfsJOuSb" tvg-chno="23" group-title="伊拉克" tvg-logo="https://i.imgur.com/Z7woTe5.png",Iraq Future
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="X9gLOfHKZiwazd" tvg-chno="24" group-title="伊拉克" tvg-logo="https://i.imgur.com/qzApokm.png",Ishtar TV

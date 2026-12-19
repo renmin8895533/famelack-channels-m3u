@@ -31,204 +31,204 @@ https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="FM7JnUFlNQHUFD" tvg-chno="16" group-title="德国" tvg-logo="https://i.imgur.com/BmklHs8.png",DASDING 90.8
 https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
-#EXTINF:-1 tvg-id="E3Fuo7LqwAfWE9" tvg-chno="17" group-title="德国" tvg-logo="https://i.imgur.com/Qu7t15Y.png",Deluxe Dance
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
-#EXTINF:-1 tvg-id="hoEK50b8RIgSOh" tvg-chno="18" group-title="德国" tvg-logo="https://i.imgur.com/HimuPPb.png",Deluxe Music
+#EXTINF:-1 tvg-id="hoEK50b8RIgSOh" tvg-chno="17" group-title="德国" tvg-logo="https://i.imgur.com/HimuPPb.png",Deluxe Music
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-#EXTINF:-1 tvg-id="kxfwLfpFpzHMm2" tvg-chno="19" group-title="德国" tvg-logo="https://i.imgur.com/s3h67hx.png",Deluxe Rap
+#EXTINF:-1 tvg-id="kxfwLfpFpzHMm2" tvg-chno="18" group-title="德国" tvg-logo="https://i.imgur.com/s3h67hx.png",Deluxe Rap
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
-#EXTINF:-1 tvg-id="04DHM2NaCjakkb" tvg-chno="20" group-title="德国" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg",DMF
+#EXTINF:-1 tvg-id="04DHM2NaCjakkb" tvg-chno="19" group-title="德国" tvg-logo="https://i.imgur.com/sJaBU7X.jpeg",DMF
 https://d-m-f.iptv-playoutcenter.de/dmf/dmf1/playlist.m3u8
-#EXTINF:-1 tvg-id="FQVKNsI92Y63Vf" tvg-chno="21" group-title="德国" tvg-logo="https://i.imgur.com/GadfTwF.png",Dokusat
+#EXTINF:-1 tvg-id="FQVKNsI92Y63Vf" tvg-chno="20" group-title="德国" tvg-logo="https://i.imgur.com/GadfTwF.png",Dokusat
 https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
-#EXTINF:-1 tvg-id="yDe8P2yjEx9yM2" tvg-chno="22" group-title="德国" tvg-logo="",DW Arabic
+#EXTINF:-1 tvg-id="yDe8P2yjEx9yM2" tvg-chno="21" group-title="德国" tvg-logo="",DW Arabic
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
-#EXTINF:-1 tvg-id="lpYmUDR5HpXALT" tvg-chno="23" group-title="德国" tvg-logo="",DW English
+#EXTINF:-1 tvg-id="lpYmUDR5HpXALT" tvg-chno="22" group-title="德国" tvg-logo="",DW English
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
-#EXTINF:-1 tvg-id="H4HR8svz54XngH" tvg-chno="24" group-title="德国" tvg-logo="",DW Espanol
+#EXTINF:-1 tvg-id="H4HR8svz54XngH" tvg-chno="23" group-title="德国" tvg-logo="",DW Espanol
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
-#EXTINF:-1 tvg-id="ptE116wUMswJaQ" tvg-chno="25" group-title="德国" tvg-logo="",DW Russian
+#EXTINF:-1 tvg-id="ptE116wUMswJaQ" tvg-chno="24" group-title="德国" tvg-logo="",DW Russian
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
-#EXTINF:-1 tvg-id="VVcQY1hOdMpI1U" tvg-chno="26" group-title="德国" tvg-logo="https://i.ibb.co/ccNRGVj/download-10.png",EchtJetzt TV
+#EXTINF:-1 tvg-id="VVcQY1hOdMpI1U" tvg-chno="25" group-title="德国" tvg-logo="https://i.ibb.co/ccNRGVj/download-10.png",EchtJetzt TV
 https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="dikaN7zl5U7F3z" tvg-chno="27" group-title="德国" tvg-logo="https://i.imgur.com/6FHl9B1.png",Erz-TV Stollberg
+#EXTINF:-1 tvg-id="dikaN7zl5U7F3z" tvg-chno="26" group-title="德国" tvg-logo="https://i.imgur.com/6FHl9B1.png",Erz-TV Stollberg
 https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="uDLeBfdzdIX1Oi" tvg-chno="28" group-title="德国" tvg-logo="https://i.imgur.com/NXeygNk.png",EWTN
+#EXTINF:-1 tvg-id="uDLeBfdzdIX1Oi" tvg-chno="27" group-title="德国" tvg-logo="https://i.imgur.com/NXeygNk.png",EWTN
 https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="0deWs8tTLyJPRE" tvg-chno="29" group-title="德国" tvg-logo="",FilmGold Germany
+#EXTINF:-1 tvg-id="0deWs8tTLyJPRE" tvg-chno="28" group-title="德国" tvg-logo="",FilmGold Germany
 https://mainstreamfilmgold-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CiGC7hiaz7dMhM" tvg-chno="30" group-title="德国" tvg-logo="https://i.imgur.com/19iKLvf.png",Filstalwelle
+#EXTINF:-1 tvg-id="CiGC7hiaz7dMhM" tvg-chno="29" group-title="德国" tvg-logo="https://i.imgur.com/19iKLvf.png",Filstalwelle
 https://h055.video-stream-hosting.de/filstalwelle-live/_definst_/mp4:livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="JUHY7ZFUwE8O9n" tvg-chno="31" group-title="德国" tvg-logo="https://i.imgur.com/1uoP10V.png",Finest TV
+#EXTINF:-1 tvg-id="JUHY7ZFUwE8O9n" tvg-chno="30" group-title="德国" tvg-logo="https://i.imgur.com/1uoP10V.png",Finest TV
 https://media.finest.tv/hls/live.m3u8
-#EXTINF:-1 tvg-id="6ftPsR4C1PTDrI" tvg-chno="32" group-title="德国" tvg-logo="",Fluss Monster
+#EXTINF:-1 tvg-id="6ftPsR4C1PTDrI" tvg-chno="31" group-title="德国" tvg-logo="",Fluss Monster
 https://rivermonstergermany-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="cmt0eNnG0G5SGu" tvg-chno="33" group-title="德国" tvg-logo="https://i.imgur.com/3pGGLLD.png",Franken Fernsehen
+#EXTINF:-1 tvg-id="cmt0eNnG0G5SGu" tvg-chno="32" group-title="德国" tvg-logo="https://i.imgur.com/3pGGLLD.png",Franken Fernsehen
 https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="XvhMxajfmHe1iL" tvg-chno="34" group-title="德国" tvg-logo="",FrankenPlus
+#EXTINF:-1 tvg-id="XvhMxajfmHe1iL" tvg-chno="33" group-title="德国" tvg-logo="",FrankenPlus
 https://stream01.welocal.stream/stream/fhd-frankenplus_119/ngrp:stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="NYCRxxM21wcIxY" tvg-chno="35" group-title="德国" tvg-logo="",Graham Norton Germany
+#EXTINF:-1 tvg-id="NYCRxxM21wcIxY" tvg-chno="34" group-title="德国" tvg-logo="",Graham Norton Germany
 https://amg00654-itv-amg00654c37-rakuten-de-7600.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="KWubgLKIN9lBtR" tvg-chno="36" group-title="德国" tvg-logo="https://i.imgur.com/oMIygVf.png",Handystar
+#EXTINF:-1 tvg-id="KWubgLKIN9lBtR" tvg-chno="35" group-title="德国" tvg-logo="https://i.imgur.com/oMIygVf.png",Handystar
 https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8
-#EXTINF:-1 tvg-id="9akXuoxRiw2xMb" tvg-chno="37" group-title="德国" tvg-logo="",Hell's Kitchen Germany
+#EXTINF:-1 tvg-id="9akXuoxRiw2xMb" tvg-chno="36" group-title="德国" tvg-logo="",Hell's Kitchen Germany
 https://hellskitchengermany-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="C38uFQgyi8ggWU" tvg-chno="38" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png",hr-fernsehen
+#EXTINF:-1 tvg-id="C38uFQgyi8ggWU" tvg-chno="37" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/HR-Fernsehen_Logo_2023.svg/960px-HR-Fernsehen_Logo_2023.svg.png",hr-fernsehen
 https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
-#EXTINF:-1 tvg-id="00SFFti9BYGccf" tvg-chno="39" group-title="德国" tvg-logo="https://i.imgur.com/IecRNCk.png",HSE
+#EXTINF:-1 tvg-id="00SFFti9BYGccf" tvg-chno="38" group-title="德国" tvg-logo="https://i.imgur.com/IecRNCk.png",HSE
 https://hse24.akamaized.net/hls/live/2006663/hse24/playlist.m3u8
-#EXTINF:-1 tvg-id="soxgLbqzLAaHgC" tvg-chno="40" group-title="德国" tvg-logo="https://i.imgur.com/nvMpbip.png",HSE Extra
+#EXTINF:-1 tvg-id="soxgLbqzLAaHgC" tvg-chno="39" group-title="德国" tvg-logo="https://i.imgur.com/nvMpbip.png",HSE Extra
 https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8
-#EXTINF:-1 tvg-id="fglFXMh5Qykdut" tvg-chno="41" group-title="德国" tvg-logo="https://i.imgur.com/qwh2urX.png",HSE Trend
+#EXTINF:-1 tvg-id="fglFXMh5Qykdut" tvg-chno="40" group-title="德国" tvg-logo="https://i.imgur.com/qwh2urX.png",HSE Trend
 https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8
-#EXTINF:-1 tvg-id="fpJtwlTBFuWrLw" tvg-chno="42" group-title="德国" tvg-logo="https://i.imgur.com/vmX8Qin.png",Juwelo
+#EXTINF:-1 tvg-id="fpJtwlTBFuWrLw" tvg-chno="41" group-title="德国" tvg-logo="https://i.imgur.com/vmX8Qin.png",Juwelo
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8
-#EXTINF:-1 tvg-id="NVz2ZnKyBDLvrQ" tvg-chno="43" group-title="德国" tvg-logo="https://i.imgur.com/6pulSHZ.png",kabel eins
+#EXTINF:-1 tvg-id="NVz2ZnKyBDLvrQ" tvg-chno="42" group-title="德国" tvg-logo="https://i.imgur.com/6pulSHZ.png",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="hkGnYbKbnHGzDM" tvg-chno="44" group-title="德国" tvg-logo="https://i.imgur.com/CVJWiM0.png",KaufBei TV
+#EXTINF:-1 tvg-id="hkGnYbKbnHGzDM" tvg-chno="43" group-title="德国" tvg-logo="https://i.imgur.com/CVJWiM0.png",KaufBei TV
 https://elephant.t62a.com/hls/8103/index.m3u8
-#EXTINF:-1 tvg-id="0yjVBN9zD5VvoM" tvg-chno="45" group-title="德国" tvg-logo="https://i.imgur.com/vZdNp5S.png",KiKA
+#EXTINF:-1 tvg-id="0yjVBN9zD5VvoM" tvg-chno="44" group-title="德国" tvg-logo="https://i.imgur.com/vZdNp5S.png",KiKA
 https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
-#EXTINF:-1 tvg-id="Ztcv27i6GrEiFD" tvg-chno="46" group-title="德国" tvg-logo="https://i.imgur.com/4kYF4bK.png",Lausitzwelle
+#EXTINF:-1 tvg-id="Ztcv27i6GrEiFD" tvg-chno="45" group-title="德国" tvg-logo="https://i.imgur.com/4kYF4bK.png",Lausitzwelle
 https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2/playlist.m3u8?ref=
-#EXTINF:-1 tvg-id="HWTSet3C8bbwKJ" tvg-chno="47" group-title="德国" tvg-logo="",LooLoo Kids TV
+#EXTINF:-1 tvg-id="HWTSet3C8bbwKJ" tvg-chno="46" group-title="德国" tvg-logo="",LooLoo Kids TV
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
-#EXTINF:-1 tvg-id="xwu9RwQkvtgOhW" tvg-chno="48" group-title="德国" tvg-logo="",Love The Planet DE
+#EXTINF:-1 tvg-id="xwu9RwQkvtgOhW" tvg-chno="47" group-title="德国" tvg-logo="",Love The Planet DE
 https://amg01821-amg01821c12-rlaxx-gb-10461.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="D9DLpbpBMDweEB" tvg-chno="49" group-title="德国" tvg-logo="",MDR Fernsehen Sachsen
+#EXTINF:-1 tvg-id="D9DLpbpBMDweEB" tvg-chno="48" group-title="德国" tvg-logo="",MDR Fernsehen Sachsen
 https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8
-#EXTINF:-1 tvg-id="dbXdJRoj2kmSYn" tvg-chno="50" group-title="德国" tvg-logo="",MDR Fernsehen Sachsen-Anhalt
+#EXTINF:-1 tvg-id="dbXdJRoj2kmSYn" tvg-chno="49" group-title="德国" tvg-logo="",MDR Fernsehen Sachsen-Anhalt
 https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8
-#EXTINF:-1 tvg-id="mUa6AudaIQeV3S" tvg-chno="51" group-title="德国" tvg-logo="",MDR Fernsehen Thüringen
+#EXTINF:-1 tvg-id="mUa6AudaIQeV3S" tvg-chno="50" group-title="德国" tvg-logo="",MDR Fernsehen Thüringen
 https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/index.m3u8
-#EXTINF:-1 tvg-id="xYgLb0tc6pAHED" tvg-chno="52" group-title="德国" tvg-logo="https://i.imgur.com/SLrjImc.png",More Than Sports TV
+#EXTINF:-1 tvg-id="xYgLb0tc6pAHED" tvg-chno="51" group-title="德国" tvg-logo="https://i.imgur.com/SLrjImc.png",More Than Sports TV
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#EXTINF:-1 tvg-id="ojY3PgU9rwk9x4" tvg-chno="53" group-title="德国" tvg-logo="https://i.imgur.com/v4kj8pI.png",Motorvision
+#EXTINF:-1 tvg-id="ojY3PgU9rwk9x4" tvg-chno="52" group-title="德国" tvg-logo="https://i.imgur.com/v4kj8pI.png",Motorvision
 https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
-#EXTINF:-1 tvg-id="5zsvZbp5i40Gds" tvg-chno="54" group-title="德国" tvg-logo="https://i.imgur.com/5cs5GkJ.png",Motorvision+
+#EXTINF:-1 tvg-id="5zsvZbp5i40Gds" tvg-chno="53" group-title="德国" tvg-logo="https://i.imgur.com/5cs5GkJ.png",Motorvision+
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="YY7dAU666LVx7L" tvg-chno="55" group-title="德国" tvg-logo="https://i.imgur.com/lt7xNWW.png",Munchen TV
+#EXTINF:-1 tvg-id="YY7dAU666LVx7L" tvg-chno="54" group-title="德国" tvg-logo="https://i.imgur.com/lt7xNWW.png",Munchen TV
 https://muenchentv.iptv-playoutcenter.de/muenchentv/muenchentv.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="sUPjf9t1EEmdsB" tvg-chno="56" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png",n-tv
+#EXTINF:-1 tvg-id="sUPjf9t1EEmdsB" tvg-chno="55" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/N-tv_logo-september2017.svg/960px-N-tv_logo-september2017.svg.png",n-tv
 https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="w5lhgktYgsc1eM" tvg-chno="57" group-title="德国" tvg-logo="https://i.imgur.com/CwxYslK.png",Nachrichten 360
+#EXTINF:-1 tvg-id="w5lhgktYgsc1eM" tvg-chno="56" group-title="德国" tvg-logo="https://i.imgur.com/CwxYslK.png",Nachrichten 360
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01821-lovetvfast-nachrichten360-samsungde/playlist.m3u8
-#EXTINF:-1 tvg-id="4YOpv1CYox1W50" tvg-chno="58" group-title="德国" tvg-logo="",Naruto Germany
+#EXTINF:-1 tvg-id="4YOpv1CYox1W50" tvg-chno="57" group-title="德国" tvg-logo="",Naruto Germany
 https://palatinmedia-naruto-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ZUrwxBDVVmyicG" tvg-chno="59" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png",NDR Fernsehen International
+#EXTINF:-1 tvg-id="ZUrwxBDVVmyicG" tvg-chno="58" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/960px-Logo_NDR_Fernsehen_2017.svg.png",NDR Fernsehen International
 https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8
-#EXTINF:-1 tvg-id="9oFKf7u6XNNE0e" tvg-chno="60" group-title="德国" tvg-logo="",NDR Hamburg
+#EXTINF:-1 tvg-id="9oFKf7u6XNNE0e" tvg-chno="59" group-title="德国" tvg-logo="",NDR Hamburg
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
-#EXTINF:-1 tvg-id="u7771iaNTRU3FW" tvg-chno="61" group-title="德国" tvg-logo="",NDR Mecklenburg-Vorpommern
+#EXTINF:-1 tvg-id="u7771iaNTRU3FW" tvg-chno="60" group-title="德国" tvg-logo="",NDR Mecklenburg-Vorpommern
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
-#EXTINF:-1 tvg-id="xYvqRG0CoSA3Kr" tvg-chno="62" group-title="德国" tvg-logo="",NDR Niedersachsen
+#EXTINF:-1 tvg-id="xYvqRG0CoSA3Kr" tvg-chno="61" group-title="德国" tvg-logo="",NDR Niedersachsen
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
-#EXTINF:-1 tvg-id="pAkeooQ64YDbIU" tvg-chno="63" group-title="德国" tvg-logo="",NDR Schleswig-Holstein
+#EXTINF:-1 tvg-id="pAkeooQ64YDbIU" tvg-chno="62" group-title="德国" tvg-logo="",NDR Schleswig-Holstein
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
-#EXTINF:-1 tvg-id="d8YHTAnPVAiw8c" tvg-chno="64" group-title="德国" tvg-logo="https://i.imgur.com/9uaMgTk.png",Niederbayern TV
+#EXTINF:-1 tvg-id="d8YHTAnPVAiw8c" tvg-chno="63" group-title="德国" tvg-logo="https://i.imgur.com/9uaMgTk.png",Niederbayern TV
 https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u8
-#EXTINF:-1 tvg-id="5HPuRsaIZ7wi9S" tvg-chno="65" group-title="德国" tvg-logo="https://i.imgur.com/mAaIh3C.png",Niederbayern TV Deggendorf & Straubing
+#EXTINF:-1 tvg-id="5HPuRsaIZ7wi9S" tvg-chno="64" group-title="德国" tvg-logo="https://i.imgur.com/mAaIh3C.png",Niederbayern TV Deggendorf & Straubing
 https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/index.m3u8
-#EXTINF:-1 tvg-id="dqYeIYeXXFZBkI" tvg-chno="66" group-title="德国" tvg-logo="https://i.imgur.com/5sHzZAh.png",Niederbayern TV Landshut
+#EXTINF:-1 tvg-id="dqYeIYeXXFZBkI" tvg-chno="65" group-title="德国" tvg-logo="https://i.imgur.com/5sHzZAh.png",Niederbayern TV Landshut
 https://stream03.welocal.stream/stream/fhd-nbylandshut_75262/ngrp:stream_all/index.m3u8
-#EXTINF:-1 tvg-id="0xxDuqMMk42taZ" tvg-chno="67" group-title="德国" tvg-logo="https://i.imgur.com/0wnFhNi.png",Niederbayern TV Passau
+#EXTINF:-1 tvg-id="0xxDuqMMk42taZ" tvg-chno="66" group-title="德国" tvg-logo="https://i.imgur.com/0wnFhNi.png",Niederbayern TV Passau
 https://stream03.welocal.stream/stream/fhd-nbypassau_49171/ngrp:stream_all/index.m3u8
-#EXTINF:-1 tvg-id="9LxrSDS23mgklk" tvg-chno="68" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png",Nitro
+#EXTINF:-1 tvg-id="9LxrSDS23mgklk" tvg-chno="67" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png",Nitro
 https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="1lj5zvclavtoue" tvg-chno="69" group-title="德国" tvg-logo="https://i.imgur.com/7A2LRKI.png",noa4 Hamburg
+#EXTINF:-1 tvg-id="1lj5zvclavtoue" tvg-chno="68" group-title="德国" tvg-logo="https://i.imgur.com/7A2LRKI.png",noa4 Hamburg
 https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
-#EXTINF:-1 tvg-id="tP3635LuUuZ9t3" tvg-chno="70" group-title="德国" tvg-logo="https://i.imgur.com/941nrGb.png",noa4 Norderstedt
+#EXTINF:-1 tvg-id="tP3635LuUuZ9t3" tvg-chno="69" group-title="德国" tvg-logo="https://i.imgur.com/941nrGb.png",noa4 Norderstedt
 https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
-#EXTINF:-1 tvg-id="n5ymbDrWCTS135" tvg-chno="71" group-title="德国" tvg-logo="https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg",NordTV24
+#EXTINF:-1 tvg-id="n5ymbDrWCTS135" tvg-chno="70" group-title="德国" tvg-logo="https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg",NordTV24
 https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
-#EXTINF:-1 tvg-id="dYt045ogXamqS6" tvg-chno="72" group-title="德国" tvg-logo="https://i.imgur.com/RkF2Kmx.png",NRWision
+#EXTINF:-1 tvg-id="dYt045ogXamqS6" tvg-chno="71" group-title="德国" tvg-logo="https://i.imgur.com/RkF2Kmx.png",NRWision
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="uulIpGX9jYzIDT" tvg-chno="73" group-title="德国" tvg-logo="https://i.imgur.com/ISI5KDd.png",Oberpfalz TV
+#EXTINF:-1 tvg-id="uulIpGX9jYzIDT" tvg-chno="72" group-title="德国" tvg-logo="https://i.imgur.com/ISI5KDd.png",Oberpfalz TV
 https://oberpfalztv.iptv-playoutcenter.de/oberpfalztv/oberpfalztv.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="ixhyYhnKxhDZBe" tvg-chno="74" group-title="德国" tvg-logo="https://i.imgur.com/NPbfgQC.png",OK Flensburg
+#EXTINF:-1 tvg-id="ixhyYhnKxhDZBe" tvg-chno="73" group-title="德国" tvg-logo="https://i.imgur.com/NPbfgQC.png",OK Flensburg
 https://live-cdn.oksh.de/play/hls/flensburgtv/index.m3u8
-#EXTINF:-1 tvg-id="D4nMjd2d15gJap" tvg-chno="75" group-title="德国" tvg-logo="https://i.imgur.com/MRrETTh.png",OK Kaiserslautern
+#EXTINF:-1 tvg-id="D4nMjd2d15gJap" tvg-chno="74" group-title="德国" tvg-logo="https://i.imgur.com/MRrETTh.png",OK Kaiserslautern
 https://s.ok54.de/abr_okkl/webstream/playlist.m3u8
-#EXTINF:-1 tvg-id="TAd1Ubg7TEmAUU" tvg-chno="76" group-title="德国" tvg-logo="https://i.imgur.com/eToHabX.png",OK Kiel
+#EXTINF:-1 tvg-id="TAd1Ubg7TEmAUU" tvg-chno="75" group-title="德国" tvg-logo="https://i.imgur.com/eToHabX.png",OK Kiel
 https://live-cdn.oksh.de/play/hls/kieltv/index.m3u8
-#EXTINF:-1 tvg-id="WXS0fra9wbJjZY" tvg-chno="77" group-title="德国" tvg-logo="https://i.imgur.com/XsmPI4N.jpg",OK Rhein-Main
+#EXTINF:-1 tvg-id="WXS0fra9wbJjZY" tvg-chno="76" group-title="德国" tvg-logo="https://i.imgur.com/XsmPI4N.jpg",OK Rhein-Main
 https://s.ok54.de/mok-rm/mok-rm/playlist.m3u8
-#EXTINF:-1 tvg-id="F23o0isfrVABPH" tvg-chno="78" group-title="德国" tvg-logo="https://i.imgur.com/nq32HIs.png",OK Trier
+#EXTINF:-1 tvg-id="F23o0isfrVABPH" tvg-chno="77" group-title="德国" tvg-logo="https://i.imgur.com/nq32HIs.png",OK Trier
 https://s.ok54.de/ott/webstream/playlist.m3u8
-#EXTINF:-1 tvg-id="8i2J4ObjaTLwEP" tvg-chno="79" group-title="德国" tvg-logo="https://i.imgur.com/cUlMOlt.png",OK4
+#EXTINF:-1 tvg-id="8i2J4ObjaTLwEP" tvg-chno="78" group-title="德国" tvg-logo="https://i.imgur.com/cUlMOlt.png",OK4
 https://s.ok54.de/abr_ok4/live/playlist.m3u8
-#EXTINF:-1 tvg-id="yxO2PJ4t5WokqS" tvg-chno="80" group-title="德国" tvg-logo="https://ok54.de/wp-content/uploads/2013/04/ok54_logo_schwarz.png",OK54
+#EXTINF:-1 tvg-id="yxO2PJ4t5WokqS" tvg-chno="79" group-title="德国" tvg-logo="https://ok54.de/wp-content/uploads/2013/04/ok54_logo_schwarz.png",OK54
 https://s.ok54.de/ott/webstream/tv/webstream_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="hKXziqHmvJRVZi" tvg-chno="81" group-title="德国" tvg-logo="https://i.imgur.com/mksEgwx.png",Parlamentsfernsehen 1
+#EXTINF:-1 tvg-id="hKXziqHmvJRVZi" tvg-chno="80" group-title="德国" tvg-logo="https://i.imgur.com/mksEgwx.png",Parlamentsfernsehen 1
 https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8
-#EXTINF:-1 tvg-id="2mtONGj8VqZ5YV" tvg-chno="82" group-title="德国" tvg-logo="https://i.imgur.com/T1532t9.png",phoenix
+#EXTINF:-1 tvg-id="2mtONGj8VqZ5YV" tvg-chno="81" group-title="德国" tvg-logo="https://i.imgur.com/T1532t9.png",phoenix
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
-#EXTINF:-1 tvg-id="Ubrmy3xb62Fg9U" tvg-chno="83" group-title="德国" tvg-logo="https://i.imgur.com/zZOk3nh.png",ProSieben
+#EXTINF:-1 tvg-id="Ubrmy3xb62Fg9U" tvg-chno="82" group-title="德国" tvg-logo="https://i.imgur.com/zZOk3nh.png",ProSieben
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="KH90AFKJdwGqWU" tvg-chno="84" group-title="德国" tvg-logo="https://i.imgur.com/wsTOcuX.png",Radio Bremen Fernsehen
+#EXTINF:-1 tvg-id="KH90AFKJdwGqWU" tvg-chno="83" group-title="德国" tvg-logo="https://i.imgur.com/wsTOcuX.png",Radio Bremen Fernsehen
 https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
-#EXTINF:-1 tvg-id="o4WP2rghGfCA5R" tvg-chno="85" group-title="德国" tvg-logo="",RBB Berlin
+#EXTINF:-1 tvg-id="o4WP2rghGfCA5R" tvg-chno="84" group-title="德国" tvg-logo="",RBB Berlin
 https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8
-#EXTINF:-1 tvg-id="BaknNityjlaYBa" tvg-chno="86" group-title="德国" tvg-logo="",RBB Brandenburg
+#EXTINF:-1 tvg-id="BaknNityjlaYBa" tvg-chno="85" group-title="德国" tvg-logo="",RBB Brandenburg
 https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8
-#EXTINF:-1 tvg-id="D4fjmuUPITRfet" tvg-chno="87" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png",rbb Fernsehen
+#EXTINF:-1 tvg-id="D4fjmuUPITRfet" tvg-chno="86" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png",rbb Fernsehen
 https://dash2.antik.sk/live/test_rbb_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="i2oVTNlM3TCzLz" tvg-chno="88" group-title="德国" tvg-logo="https://i.imgur.com/3koyLef.png",Regio TV Bodensee
+#EXTINF:-1 tvg-id="i2oVTNlM3TCzLz" tvg-chno="87" group-title="德国" tvg-logo="https://i.imgur.com/3koyLef.png",Regio TV Bodensee
 https://regiotv-b.iptv-playoutcenter.de/regiotv-b/regiotv-b.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="1BfHLDA67bx4O6" tvg-chno="89" group-title="德国" tvg-logo="https://i.imgur.com/3koyLef.png",Regio TV Stuttgart
+#EXTINF:-1 tvg-id="1BfHLDA67bx4O6" tvg-chno="88" group-title="德国" tvg-logo="https://i.imgur.com/3koyLef.png",Regio TV Stuttgart
 https://regiotv-s.iptv-playoutcenter.de/regiotv-s/regiotv-s.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="6I4CQI5DQQYidR" tvg-chno="90" group-title="德国" tvg-logo="https://i.imgur.com/8DZa7in.png",RFH
+#EXTINF:-1 tvg-id="6I4CQI5DQQYidR" tvg-chno="89" group-title="德国" tvg-logo="https://i.imgur.com/8DZa7in.png",RFH
 https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:RFH_high/index.m3u8
-#EXTINF:-1 tvg-id="50AOLuz78mWfKm" tvg-chno="91" group-title="德国" tvg-logo="https://i.imgur.com/4wMZ8Em.png",RiC
+#EXTINF:-1 tvg-id="50AOLuz78mWfKm" tvg-chno="90" group-title="德国" tvg-logo="https://i.imgur.com/4wMZ8Em.png",RiC
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
-#EXTINF:-1 tvg-id="4uVJ6q6wliLG97" tvg-chno="92" group-title="德国" tvg-logo="https://i.imgur.com/v1PIbB2.png",RT DE
+#EXTINF:-1 tvg-id="4uVJ6q6wliLG97" tvg-chno="91" group-title="德国" tvg-logo="https://i.imgur.com/v1PIbB2.png",RT DE
 https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8
-#EXTINF:-1 tvg-id="8vAqpTND3MkcrO" tvg-chno="93" group-title="德国" tvg-logo="https://i.imgur.com/94K94k2.png",RTL
+#EXTINF:-1 tvg-id="8vAqpTND3MkcrO" tvg-chno="92" group-title="德国" tvg-logo="https://i.imgur.com/94K94k2.png",RTL
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="g84vhHwCj4wZxe" tvg-chno="94" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png",RTL Zwei
+#EXTINF:-1 tvg-id="g84vhHwCj4wZxe" tvg-chno="93" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/RTLZWEI_Logo_2019.svg/960px-RTLZWEI_Logo_2019.svg.png",RTL Zwei
 https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="5GZMPi9AV9upaO" tvg-chno="95" group-title="德国" tvg-logo="https://i.imgur.com/OodehFV.png",Saarland Fernsehen 1
+#EXTINF:-1 tvg-id="5GZMPi9AV9upaO" tvg-chno="94" group-title="德国" tvg-logo="https://i.imgur.com/OodehFV.png",Saarland Fernsehen 1
 https://saarland1.iptv-playoutcenter.de/saarland1/saarland1.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="fUPLgxn46ADnP7" tvg-chno="96" group-title="德国" tvg-logo="https://i.imgur.com/Yv7j4ia.png",Saarland Fernsehen 2
+#EXTINF:-1 tvg-id="fUPLgxn46ADnP7" tvg-chno="95" group-title="德国" tvg-logo="https://i.imgur.com/Yv7j4ia.png",Saarland Fernsehen 2
 https://saarland2.iptv-playoutcenter.de/saarland2/saarland2.stream_2/playlist.m3u8
-#EXTINF:-1 tvg-id="7piv9vbkWJv13J" tvg-chno="97" group-title="德国" tvg-logo="https://i.imgur.com/2EXNdd8.png",Sachsen Eins
+#EXTINF:-1 tvg-id="7piv9vbkWJv13J" tvg-chno="96" group-title="德国" tvg-logo="https://i.imgur.com/2EXNdd8.png",Sachsen Eins
 https://sachsen1.iptv-playoutcenter.de/sachsen1/sachsen1.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="2vJDADluU5tnYG" tvg-chno="98" group-title="德国" tvg-logo="https://i.imgur.com/4SEAbVf.png",Sachsen Fernsehen Chemnitz
+#EXTINF:-1 tvg-id="2vJDADluU5tnYG" tvg-chno="97" group-title="德国" tvg-logo="https://i.imgur.com/4SEAbVf.png",Sachsen Fernsehen Chemnitz
 https://chemnitz.iptv-playoutcenter.de/chemnitz/chemnitzfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="AtD4MGqRmLyT2k" tvg-chno="99" group-title="德国" tvg-logo="https://i.imgur.com/rnvprGj.png",Sachsen Fernsehen Dresden
+#EXTINF:-1 tvg-id="AtD4MGqRmLyT2k" tvg-chno="98" group-title="德国" tvg-logo="https://i.imgur.com/rnvprGj.png",Sachsen Fernsehen Dresden
 https://dresden.iptv-playoutcenter.de/dresden/dresdenfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="HcBGbHAxvXnicl" tvg-chno="100" group-title="德国" tvg-logo="https://i.imgur.com/easmJUw.png",Sachsen Fernsehen Leipzig
+#EXTINF:-1 tvg-id="HcBGbHAxvXnicl" tvg-chno="99" group-title="德国" tvg-logo="https://i.imgur.com/easmJUw.png",Sachsen Fernsehen Leipzig
 https://leipzig.iptv-playoutcenter.de/leipzig/leipzigfernsehen.stream_1/playlist.m3u8
-#EXTINF:-1 tvg-id="UFym6UV0MF6AZF" tvg-chno="101" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png",SAT.1 Gold
+#EXTINF:-1 tvg-id="UFym6UV0MF6AZF" tvg-chno="100" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sat.1_Gold_Logo_2019.svg/960px-Sat.1_Gold_Logo_2019.svg.png",SAT.1 Gold
 https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="5J132TbInkq065" tvg-chno="102" group-title="德国" tvg-logo="https://i.imgur.com/3TgBg9v.jpg",Seenluft24
+#EXTINF:-1 tvg-id="5J132TbInkq065" tvg-chno="101" group-title="德国" tvg-logo="https://i.imgur.com/3TgBg9v.jpg",Seenluft24
 https://h056.video-stream-hosting.de/easycast7-live/_definst_/mp4:livestreamhd20/playlist.m3u8?ref=
-#EXTINF:-1 tvg-id="RYdZg82PmuShbI" tvg-chno="103" group-title="德国" tvg-logo="",Sender Neu Jerusalem
+#EXTINF:-1 tvg-id="RYdZg82PmuShbI" tvg-chno="102" group-title="德国" tvg-logo="",Sender Neu Jerusalem
 https://bild-und-ton.stream/snj-de/snj-de.smil/.m3u8
-#EXTINF:-1 tvg-id="fWZxKZWO7ZnqqI" tvg-chno="104" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png",sixx
+#EXTINF:-1 tvg-id="fWZxKZWO7ZnqqI" tvg-chno="103" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Sixx_Logo.svg/960px-Sixx_Logo.svg.png",sixx
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="e8rG5QU8htEE7k" tvg-chno="105" group-title="德国" tvg-logo="https://i.imgur.com/1hNgHbB.png",Sophia TV
+#EXTINF:-1 tvg-id="e8rG5QU8htEE7k" tvg-chno="104" group-title="德国" tvg-logo="https://i.imgur.com/1hNgHbB.png",Sophia TV
 https://bild-und-ton.stream/sophiatv-en/smil:sophia-tv-en.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="JaVEBZI59FJaVc" tvg-chno="106" group-title="德国" tvg-logo="https://i.imgur.com/T2JPCq2.png",Sophia TV Espanol
+#EXTINF:-1 tvg-id="JaVEBZI59FJaVc" tvg-chno="105" group-title="德国" tvg-logo="https://i.imgur.com/T2JPCq2.png",Sophia TV Espanol
 https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="1gbXonkFceJ3sY" tvg-chno="107" group-title="德国" tvg-logo="https://i.imgur.com/T2JPCq2.png",Sophia TV Francais
+#EXTINF:-1 tvg-id="1gbXonkFceJ3sY" tvg-chno="106" group-title="德国" tvg-logo="https://i.imgur.com/T2JPCq2.png",Sophia TV Francais
 https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="kCoc9rR86J1iBd" tvg-chno="108" group-title="德国" tvg-logo="https://i.imgur.com/Tsjt7v9.png",Sport1
+#EXTINF:-1 tvg-id="kCoc9rR86J1iBd" tvg-chno="107" group-title="德国" tvg-logo="https://i.imgur.com/Tsjt7v9.png",Sport1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="7GzTauEieAnCzl" tvg-chno="109" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png",SR Fernsehen
+#EXTINF:-1 tvg-id="7GzTauEieAnCzl" tvg-chno="108" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png",SR Fernsehen
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
-#EXTINF:-1 tvg-id="fPZSt9vCYtA22m" tvg-chno="110" group-title="德国" tvg-logo="https://i.imgur.com/PxSgxRO.jpg",SWR 3 Visual Radio
+#EXTINF:-1 tvg-id="fPZSt9vCYtA22m" tvg-chno="109" group-title="德国" tvg-logo="https://i.imgur.com/PxSgxRO.jpg",SWR 3 Visual Radio
 https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master.m3u8
-#EXTINF:-1 tvg-id="z0n7LNqsLBdlPj" tvg-chno="111" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",SWR Fernsehen Baden-Wurttemberg
+#EXTINF:-1 tvg-id="z0n7LNqsLBdlPj" tvg-chno="110" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",SWR Fernsehen Baden-Wurttemberg
 https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
-#EXTINF:-1 tvg-id="QI9tblHy5Mfhsp" tvg-chno="112" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",SWR Fernsehen HD
+#EXTINF:-1 tvg-id="QI9tblHy5Mfhsp" tvg-chno="111" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",SWR Fernsehen HD
 https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
-#EXTINF:-1 tvg-id="UVie6AQ1A0Ge9j" tvg-chno="113" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",SWR Fernsehen Rheinland-Pfalz
+#EXTINF:-1 tvg-id="UVie6AQ1A0Ge9j" tvg-chno="112" group-title="德国" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png",SWR Fernsehen Rheinland-Pfalz
 https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
-#EXTINF:-1 tvg-id="dViXNUvwXWn2sW" tvg-chno="114" group-title="德国" tvg-logo="https://i.imgur.com/LH0Gctv.png",tagesschau24
+#EXTINF:-1 tvg-id="dViXNUvwXWn2sW" tvg-chno="113" group-title="德国" tvg-logo="https://i.imgur.com/LH0Gctv.png",tagesschau24
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
-#EXTINF:-1 tvg-id="APsiDTtaBUvYQA" tvg-chno="115" group-title="德国" tvg-logo="https://i.imgur.com/G0cImlU.png",teltOwkanal
+#EXTINF:-1 tvg-id="APsiDTtaBUvYQA" tvg-chno="114" group-title="德国" tvg-logo="https://i.imgur.com/G0cImlU.png",teltOwkanal
 https://h056.video-stream-hosting.de/easycast8-live/_definst_/mp4:livestreamhd8/playlist.m3u8
+#EXTINF:-1 tvg-id="Dh2uUg08yXJN7u" tvg-chno="115" group-title="德国" tvg-logo="",Tennis Channel Germany
+https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="zSAQDtp3HsePwB" tvg-chno="116" group-title="德国" tvg-logo="",Top Sci-Fi
 https://amg00609-amg00609c5-rakuten-uk-3764.playouts.now.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="PWJyz4VQQm82vO" tvg-chno="117" group-title="德国" tvg-logo="",Top Serien

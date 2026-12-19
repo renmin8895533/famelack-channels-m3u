@@ -157,82 +157,82 @@ https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m
 https://lbl.netmedya.net/hls/lalegultv.m3u8
 #EXTINF:-1 tvg-id="sIsIH2RBxpGiQq" tvg-chno="79" group-title="土耳其" tvg-logo="https://i.imgur.com/lWeJxm0.png",Life TV
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-#EXTINF:-1 tvg-id="VOTDSHArm72ENB" tvg-chno="80" group-title="土耳其" tvg-logo="https://i.imgur.com/9EruWIQ.png",Luys TV
+#EXTINF:-1 tvg-id="1XTuK8yl6RBDGO" tvg-chno="80" group-title="土耳其" tvg-logo="https://i.imgur.com/6GNp7f8.png",Line TV
+https://edge2.taksimbilisim.com/linetv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="VOTDSHArm72ENB" tvg-chno="81" group-title="土耳其" tvg-logo="https://i.imgur.com/9EruWIQ.png",Luys TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="mtrakHpwzJnbET" tvg-chno="81" group-title="土耳其" tvg-logo="https://i.imgur.com/FUaWv4s.png",Malatya Vuslat TV
+#EXTINF:-1 tvg-id="mtrakHpwzJnbET" tvg-chno="82" group-title="土耳其" tvg-logo="https://i.imgur.com/FUaWv4s.png",Malatya Vuslat TV
 https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8
-#EXTINF:-1 tvg-id="WQHcxODZjwPaLc" tvg-chno="82" group-title="土耳其" tvg-logo="https://i.imgur.com/wyWappU.png",MaviKaradeniz TV
+#EXTINF:-1 tvg-id="WQHcxODZjwPaLc" tvg-chno="83" group-title="土耳其" tvg-logo="https://i.imgur.com/wyWappU.png",MaviKaradeniz TV
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
-#EXTINF:-1 tvg-id="drX7A4kD0qM9Kr" tvg-chno="83" group-title="土耳其" tvg-logo="https://i.imgur.com/q7iVchl.png",Mekameleen TV
+#EXTINF:-1 tvg-id="drX7A4kD0qM9Kr" tvg-chno="84" group-title="土耳其" tvg-logo="https://i.imgur.com/q7iVchl.png",Mekameleen TV
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="kAe6ZeSL18s1wy" tvg-chno="84" group-title="土耳其" tvg-logo="https://i.imgur.com/C3m6w5S.png",Meltem TV
+#EXTINF:-1 tvg-id="kAe6ZeSL18s1wy" tvg-chno="85" group-title="土耳其" tvg-logo="https://i.imgur.com/C3m6w5S.png",Meltem TV
 https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
-#EXTINF:-1 tvg-id="oLXvhYRIcgw3Zr" tvg-chno="85" group-title="土耳其" tvg-logo="https://i.imgur.com/3CWV8bS.png",Mercan TV
+#EXTINF:-1 tvg-id="oLXvhYRIcgw3Zr" tvg-chno="86" group-title="土耳其" tvg-logo="https://i.imgur.com/3CWV8bS.png",Mercan TV
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
-#EXTINF:-1 tvg-id="UuFMTGs8Wi2JhV" tvg-chno="86" group-title="土耳其" tvg-logo="https://i.imgur.com/VCywMTv.png",Minika Cocuk
+#EXTINF:-1 tvg-id="UuFMTGs8Wi2JhV" tvg-chno="87" group-title="土耳其" tvg-logo="https://i.imgur.com/VCywMTv.png",Minika Cocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-#EXTINF:-1 tvg-id="2bms8LIelvHhKd" tvg-chno="87" group-title="土耳其" tvg-logo="https://i.imgur.com/qIoipDq.png",Minika Go
+#EXTINF:-1 tvg-id="2bms8LIelvHhKd" tvg-chno="88" group-title="土耳其" tvg-logo="https://i.imgur.com/qIoipDq.png",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-#EXTINF:-1 tvg-id="rJDPZS4cWYItW4" tvg-chno="88" group-title="土耳其" tvg-logo="https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",Moj TV
+#EXTINF:-1 tvg-id="rJDPZS4cWYItW4" tvg-chno="89" group-title="土耳其" tvg-logo="https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png",Moj TV
 https://mojhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MCKeVsf4AtVXMv" tvg-chno="89" group-title="土耳其" tvg-logo="https://i.imgur.com/xj1gvrq.png",MTurk TV
+#EXTINF:-1 tvg-id="MCKeVsf4AtVXMv" tvg-chno="90" group-title="土耳其" tvg-logo="https://i.imgur.com/xj1gvrq.png",MTurk TV
 https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="GIntzeUgHcQOIa" tvg-chno="90" group-title="土耳其" tvg-logo="https://i.imgur.com/slwbux7.png",Number 1 Ask
+#EXTINF:-1 tvg-id="rXzETOXt9hjdyU" tvg-chno="91" group-title="土耳其" tvg-logo="https://i.imgur.com/5EYjWK7.png",NOW
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:-1 tvg-id="GIntzeUgHcQOIa" tvg-chno="92" group-title="土耳其" tvg-logo="https://i.imgur.com/slwbux7.png",Number 1 Ask
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
-#EXTINF:-1 tvg-id="Qe2ak6SCt98R2p" tvg-chno="91" group-title="土耳其" tvg-logo="https://i.imgur.com/rYtbAGZ.png",Number 1 Damar
+#EXTINF:-1 tvg-id="Qe2ak6SCt98R2p" tvg-chno="93" group-title="土耳其" tvg-logo="https://i.imgur.com/rYtbAGZ.png",Number 1 Damar
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-#EXTINF:-1 tvg-id="yWrfqyUbeSLDpm" tvg-chno="92" group-title="土耳其" tvg-logo="https://i.imgur.com/ZM4PSyq.png",Number 1 Dance
+#EXTINF:-1 tvg-id="yWrfqyUbeSLDpm" tvg-chno="94" group-title="土耳其" tvg-logo="https://i.imgur.com/ZM4PSyq.png",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-#EXTINF:-1 tvg-id="pJj7CtCAurdOs8" tvg-chno="93" group-title="土耳其" tvg-logo="https://i.imgur.com/02cDIBi.png",Number 1 TV
+#EXTINF:-1 tvg-id="pJj7CtCAurdOs8" tvg-chno="95" group-title="土耳其" tvg-logo="https://i.imgur.com/02cDIBi.png",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="qLXfQD2klCqMpo" tvg-chno="94" group-title="土耳其" tvg-logo="https://obbtv.com/obbtv-yeni/assets/logo.png",OBB TV
+#EXTINF:-1 tvg-id="qLXfQD2klCqMpo" tvg-chno="96" group-title="土耳其" tvg-logo="https://obbtv.com/obbtv-yeni/assets/logo.png",OBB TV
 https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
-#EXTINF:-1 tvg-id="0p72M9hjYW3qLy" tvg-chno="95" group-title="土耳其" tvg-logo="",OlayTurk TV
+#EXTINF:-1 tvg-id="0p72M9hjYW3qLy" tvg-chno="97" group-title="土耳其" tvg-logo="",OlayTurk TV
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
-#EXTINF:-1 tvg-id="GhgRziNqEHb8Jk" tvg-chno="96" group-title="土耳其" tvg-logo="https://i.imgur.com/qGRa1KI.png",On4 TV
+#EXTINF:-1 tvg-id="GhgRziNqEHb8Jk" tvg-chno="98" group-title="土耳其" tvg-logo="https://i.imgur.com/qGRa1KI.png",On4 TV
 https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Kh4lyaX0vxjcuK" tvg-chno="97" group-title="土耳其" tvg-logo="https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png",Pati TV
+#EXTINF:-1 tvg-id="Kh4lyaX0vxjcuK" tvg-chno="99" group-title="土耳其" tvg-logo="https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png",Pati TV
 https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
-#EXTINF:-1 tvg-id="pGp24DvGOMHEiZ" tvg-chno="98" group-title="土耳其" tvg-logo="",Persiana Turkiye
+#EXTINF:-1 tvg-id="pGp24DvGOMHEiZ" tvg-chno="100" group-title="土耳其" tvg-logo="",Persiana Turkiye
 https://turkhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="fEdPdOM5VlxlUw" tvg-chno="99" group-title="土耳其" tvg-logo="https://i.imgur.com/QpPteBO.png",Power Dance
+#EXTINF:-1 tvg-id="fEdPdOM5VlxlUw" tvg-chno="101" group-title="土耳其" tvg-logo="https://i.imgur.com/QpPteBO.png",Power Dance
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="XNTHGJZeFfDgvw" tvg-chno="100" group-title="土耳其" tvg-logo="https://i.imgur.com/0RzUswR.png",Power Love
+#EXTINF:-1 tvg-id="XNTHGJZeFfDgvw" tvg-chno="102" group-title="土耳其" tvg-logo="https://i.imgur.com/0RzUswR.png",Power Love
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AGEdurc99puGj1" tvg-chno="101" group-title="土耳其" tvg-logo="https://i.imgur.com/XSL1gd7.png",Power TV
+#EXTINF:-1 tvg-id="AGEdurc99puGj1" tvg-chno="103" group-title="土耳其" tvg-logo="https://i.imgur.com/XSL1gd7.png",Power TV
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="0dpxRMyEdoEj6k" tvg-chno="102" group-title="土耳其" tvg-logo="https://i.imgur.com/driabBO.png",PowerTurk Akustik
+#EXTINF:-1 tvg-id="0dpxRMyEdoEj6k" tvg-chno="104" group-title="土耳其" tvg-logo="https://i.imgur.com/driabBO.png",PowerTurk Akustik
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ZJBNWGiPmC8D7J" tvg-chno="103" group-title="土耳其" tvg-logo="https://i.imgur.com/tQSoQXW.png",PowerTurk Slow
+#EXTINF:-1 tvg-id="ZJBNWGiPmC8D7J" tvg-chno="105" group-title="土耳其" tvg-logo="https://i.imgur.com/tQSoQXW.png",PowerTurk Slow
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="7rycRdywaNyoH1" tvg-chno="104" group-title="土耳其" tvg-logo="https://i.imgur.com/a5nW3HU.png",PowerTurk Taptaze
+#EXTINF:-1 tvg-id="7rycRdywaNyoH1" tvg-chno="106" group-title="土耳其" tvg-logo="https://i.imgur.com/a5nW3HU.png",PowerTurk Taptaze
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="h3VH5nC3Ffse2G" tvg-chno="105" group-title="土耳其" tvg-logo="https://i.imgur.com/9OPoXQG.png",PowerTurk TV
+#EXTINF:-1 tvg-id="h3VH5nC3Ffse2G" tvg-chno="107" group-title="土耳其" tvg-logo="https://i.imgur.com/9OPoXQG.png",PowerTurk TV
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="4uzKD8gUrU9s8R" tvg-chno="106" group-title="土耳其" tvg-logo="https://i.imgur.com/fpkaw78.png",Rehber TV
+#EXTINF:-1 tvg-id="4uzKD8gUrU9s8R" tvg-chno="108" group-title="土耳其" tvg-logo="https://i.imgur.com/fpkaw78.png",Rehber TV
 https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="h0LixAqfar2ZLy" tvg-chno="107" group-title="土耳其" tvg-logo="",Ruha TV
+#EXTINF:-1 tvg-id="h0LixAqfar2ZLy" tvg-chno="109" group-title="土耳其" tvg-logo="",Ruha TV
 https://ruhatv.radyotelekom.com.tr:3515/live/ruhatvlive.m3u8
-#EXTINF:-1 tvg-id="73xSFKpT68qZuL" tvg-chno="108" group-title="土耳其" tvg-logo="https://i.imgur.com/UVGGrQd.png",Semerkand TV
+#EXTINF:-1 tvg-id="73xSFKpT68qZuL" tvg-chno="110" group-title="土耳其" tvg-logo="https://i.imgur.com/UVGGrQd.png",Semerkand TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="GOBdXHd7gdoheA" tvg-chno="109" group-title="土耳其" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg",Sercem TV
+#EXTINF:-1 tvg-id="GOBdXHd7gdoheA" tvg-chno="111" group-title="土耳其" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg",Sercem TV
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="e6ku1z7iZYh6lv" tvg-chno="110" group-title="土耳其" tvg-logo="https://i.imgur.com/456FWA7.png",Show Max
+#EXTINF:-1 tvg-id="e6ku1z7iZYh6lv" tvg-chno="112" group-title="土耳其" tvg-logo="https://i.imgur.com/456FWA7.png",Show Max
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
-#EXTINF:-1 tvg-id="ZdIRSKAffdWiUt" tvg-chno="111" group-title="土耳其" tvg-logo="https://i.imgur.com/fdZpGDj.png",Show Turk
+#EXTINF:-1 tvg-id="ZdIRSKAffdWiUt" tvg-chno="113" group-title="土耳其" tvg-logo="https://i.imgur.com/fdZpGDj.png",Show Turk
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
-#EXTINF:-1 tvg-id="415mzJdt7wNzLf" tvg-chno="112" group-title="土耳其" tvg-logo="https://i.imgur.com/1l7SCCu.png",Show TV
+#EXTINF:-1 tvg-id="415mzJdt7wNzLf" tvg-chno="114" group-title="土耳其" tvg-logo="https://i.imgur.com/1l7SCCu.png",Show TV
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
-#EXTINF:-1 tvg-id="1GHn7hBwkPvtBl" tvg-chno="113" group-title="土耳其" tvg-logo="",Sonmez TV
-https://sonmeztv.ozelip.com.tr:3826/live/sonmeztvlive.m3u8
-#EXTINF:-1 tvg-id="zBlO9YDZ68nfoc" tvg-chno="114" group-title="土耳其" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png",Spacetoon Turkey
+#EXTINF:-1 tvg-id="zBlO9YDZ68nfoc" tvg-chno="115" group-title="土耳其" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png",Spacetoon Turkey
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-#EXTINF:-1 tvg-id="MDiKVfb3NSPHvZ" tvg-chno="115" group-title="土耳其" tvg-logo="https://i.imgur.com/64tph9N.png",Sun RTV
+#EXTINF:-1 tvg-id="MDiKVfb3NSPHvZ" tvg-chno="116" group-title="土耳其" tvg-logo="https://i.imgur.com/64tph9N.png",Sun RTV
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
-#EXTINF:-1 tvg-id="InVI6XNTBkTyM8" tvg-chno="116" group-title="土耳其" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png",TBMM TV
+#EXTINF:-1 tvg-id="InVI6XNTBkTyM8" tvg-chno="117" group-title="土耳其" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png",TBMM TV
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
-#EXTINF:-1 tvg-id="5GoagSnDbPwxmH" tvg-chno="117" group-title="土耳其" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png",Tele 1
-https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #EXTINF:-1 tvg-id="rqkOBR323x5UjG" tvg-chno="118" group-title="土耳其" tvg-logo="https://i.imgur.com/tZpx32y.png",Tempo TV
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
 #EXTINF:-1 tvg-id="brUJhCIZbgC3FC" tvg-chno="119" group-title="土耳其" tvg-logo="https://i.imgur.com/PrxwKDw.png",TGRT Haber

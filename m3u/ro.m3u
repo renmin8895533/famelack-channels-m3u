@@ -139,81 +139,83 @@ https://media.3netmedia.ro/hls/stream.m3u8
 https://stream3.srr.ro/live/antenasatelor/chunklist_w1642210843.m3u8
 #EXTINF:-1 tvg-id="0hTvnidOr78iNU" tvg-chno="70" group-title="罗马尼亚" tvg-logo="",Radio Romania Iasi
 https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
-#EXTINF:-1 tvg-id="lu21lJ2ydo0AAT" tvg-chno="71" group-title="罗马尼亚" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-romania-targu-mures/fb_cover.jpg",Radio Romania Targu Mures
+#EXTINF:-1 tvg-id="okDHJ83ZlAyFOY" tvg-chno="71" group-title="罗马尼亚" tvg-logo="https://www.rador.ro/wp-content/uploads/2017/06/logo-radio-oltenia-craiova.png",Radio Romania Oltenia-Craiova
+https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8
+#EXTINF:-1 tvg-id="lu21lJ2ydo0AAT" tvg-chno="72" group-title="罗马尼亚" tvg-logo="https://myradioonline.ro/public/uploads/radio_img/radio-romania-targu-mures/fb_cover.jpg",Radio Romania Targu Mures
 https://stream3.srr.ro/live/radio-muresr/playlist.m3u8
-#EXTINF:-1 tvg-id="pOHRct9Et3AyRM" tvg-chno="72" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/mwMG7BB.png",Rapsodia TV
+#EXTINF:-1 tvg-id="pOHRct9Et3AyRM" tvg-chno="73" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/mwMG7BB.png",Rapsodia TV
 https://hls02ns.antenaplay.ro/hls/rapsoida-tv-sd/index.m3u8
-#EXTINF:-1 tvg-id="lqwB4yNlkBI0X1" tvg-chno="73" group-title="罗马尼亚" tvg-logo="",RepublikaNews TV
+#EXTINF:-1 tvg-id="lqwB4yNlkBI0X1" tvg-chno="74" group-title="罗马尼亚" tvg-logo="",RepublikaNews TV
 https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8
-#EXTINF:-1 tvg-id="ANI4hASUhHAk6D" tvg-chno="74" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/VB88A5V.png",Rock TV
+#EXTINF:-1 tvg-id="ANI4hASUhHAk6D" tvg-chno="75" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/VB88A5V.png",Rock TV
 https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8
-#EXTINF:-1 tvg-id="BcuPHrC9bsxRXv" tvg-chno="75" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/ZIfEp5I.png",Romania TV
+#EXTINF:-1 tvg-id="BcuPHrC9bsxRXv" tvg-chno="76" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/ZIfEp5I.png",Romania TV
 https://hls01ns.antenaplay.ro/hls/romania-tv-sd/index.m3u8
-#EXTINF:-1 tvg-id="bUaFKYa76wVfhc" tvg-chno="76" group-title="罗马尼亚" tvg-logo="https://sangeorztv.ro/wp-content/uploads/2025/12/sangeorz-tv-3.png",Sangeorz TV
+#EXTINF:-1 tvg-id="bUaFKYa76wVfhc" tvg-chno="77" group-title="罗马尼亚" tvg-logo="https://sangeorztv.ro/wp-content/uploads/2025/12/sangeorz-tv-3.png",Sangeorz TV
 https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1
-#EXTINF:-1 tvg-id="iX8TW3q2fi8FGK" tvg-chno="77" group-title="罗马尼亚" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523",Sens TV
+#EXTINF:-1 tvg-id="iX8TW3q2fi8FGK" tvg-chno="78" group-title="罗马尼亚" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523",Sens TV
 https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8
-#EXTINF:-1 tvg-id="trH7SqpEADmNbG" tvg-chno="78" group-title="罗马尼亚" tvg-logo="https://www.smartradio.ro/wp-content/themes/smart-radio/img/Logo_SmartRadio.png",Smart Radio
+#EXTINF:-1 tvg-id="trH7SqpEADmNbG" tvg-chno="79" group-title="罗马尼亚" tvg-logo="https://www.smartradio.ro/wp-content/themes/smart-radio/img/Logo_SmartRadio.png",Smart Radio
 https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8
-#EXTINF:-1 tvg-id="cEMV3sTofwZv22" tvg-chno="79" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/3QUH7WS.png",Smart TV
+#EXTINF:-1 tvg-id="cEMV3sTofwZv22" tvg-chno="80" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/3QUH7WS.png",Smart TV
 https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="4apagZXEOsADeK" tvg-chno="80" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/KUyqQCX.png",SperantaTV
+#EXTINF:-1 tvg-id="4apagZXEOsADeK" tvg-chno="81" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/KUyqQCX.png",SperantaTV
 https://jstre.am/live/jsl:2gNjpghXRLE.m3u8
-#EXTINF:-1 tvg-id="W23ezSBBqa825D" tvg-chno="81" group-title="罗马尼亚" tvg-logo="https://sptfm.ro/wp-content/uploads/2021/05/logo-sport-total-fm-01.png",Sport Total FM
+#EXTINF:-1 tvg-id="W23ezSBBqa825D" tvg-chno="82" group-title="罗马尼亚" tvg-logo="https://sptfm.ro/wp-content/uploads/2021/05/logo-sport-total-fm-01.png",Sport Total FM
 https://livesptfm.com/SPTFM/Live/playlist.m3u8
-#EXTINF:-1 tvg-id="Uvcll90KSqDPmB" tvg-chno="82" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/0iuwjbK.png",Taraf TV
+#EXTINF:-1 tvg-id="Uvcll90KSqDPmB" tvg-chno="83" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/0iuwjbK.png",Taraf TV
 https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8
-#EXTINF:-1 tvg-id="o5xFTwZ5XqqWJt" tvg-chno="83" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/CheqyWH.png",Tele7ABC HD
+#EXTINF:-1 tvg-id="o5xFTwZ5XqqWJt" tvg-chno="84" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/CheqyWH.png",Tele7ABC HD
 https://live.tele7abc.ro/hls/stream/index.m3u8
-#EXTINF:-1 tvg-id="Njn8bJGKqOkI3F" tvg-chno="84" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/11b5W8u.png",Tele7music
+#EXTINF:-1 tvg-id="Njn8bJGKqOkI3F" tvg-chno="85" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/11b5W8u.png",Tele7music
 https://live.tele7music.ro/hls/stream/index.m3u8
-#EXTINF:-1 tvg-id="hIj4Fm6gOaC8Wj" tvg-chno="85" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/8z0zLjw.jpeg",TeleMoldova +
+#EXTINF:-1 tvg-id="hIj4Fm6gOaC8Wj" tvg-chno="86" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/8z0zLjw.jpeg",TeleMoldova +
 https://vdo.ssl-stream.com:3247/stream/play.m3u8
-#EXTINF:-1 tvg-id="xgGgBivUKaFSsJ" tvg-chno="86" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/BTKh5ef.png",Telestar1
+#EXTINF:-1 tvg-id="xgGgBivUKaFSsJ" tvg-chno="87" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/BTKh5ef.png",Telestar1
 https://dvb.tennet.ro/mobile_tv/telestar.m3u8
-#EXTINF:-1 tvg-id="jEPGXGbsLAf0No" tvg-chno="87" group-title="罗马尼亚" tvg-logo="https://tequilamusic.net/imagini/tv-logo.png",Tequila Music TV
+#EXTINF:-1 tvg-id="jEPGXGbsLAf0No" tvg-chno="88" group-title="罗马尼亚" tvg-logo="https://tequilamusic.net/imagini/tv-logo.png",Tequila Music TV
 https://stream.tequilamusic.net/hls/tequila_tv.m3u8
-#EXTINF:-1 tvg-id="u0hkmFoeexuAOa" tvg-chno="88" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/s3Sqd4L.png",Timeless Dizi Channel
+#EXTINF:-1 tvg-id="u0hkmFoeexuAOa" tvg-chno="89" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/s3Sqd4L.png",Timeless Dizi Channel
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
-#EXTINF:-1 tvg-id="wnXZGbTAyHEypM" tvg-chno="89" group-title="罗马尼亚" tvg-logo="",TraLaLa DSN
+#EXTINF:-1 tvg-id="wnXZGbTAyHEypM" tvg-chno="90" group-title="罗马尼亚" tvg-logo="",TraLaLa DSN
 https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
-#EXTINF:-1 tvg-id="XUYPIY4ntZdroJ" tvg-chno="90" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/xJBMnjy.png",TraLaLa TV
+#EXTINF:-1 tvg-id="XUYPIY4ntZdroJ" tvg-chno="91" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/xJBMnjy.png",TraLaLa TV
 https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
-#EXTINF:-1 tvg-id="lYU8MwJ7rLlvO8" tvg-chno="91" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/4dMeEQO.png",Travel Mix
+#EXTINF:-1 tvg-id="lYU8MwJ7rLlvO8" tvg-chno="92" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/4dMeEQO.png",Travel Mix
 https://hls02ns.antenaplay.ro/hls/travel-mix-hd/index.m3u8
-#EXTINF:-1 tvg-id="zOxDRevVPSzLb6" tvg-chno="92" group-title="罗马尼亚" tvg-logo="",Trinitas TV
+#EXTINF:-1 tvg-id="zOxDRevVPSzLb6" tvg-chno="93" group-title="罗马尼亚" tvg-logo="",Trinitas TV
 https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
-#EXTINF:-1 tvg-id="hO8kcCt0dgNVQq" tvg-chno="93" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/4yZV72X.png",TV Arad
+#EXTINF:-1 tvg-id="hO8kcCt0dgNVQq" tvg-chno="94" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/4yZV72X.png",TV Arad
 https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8
-#EXTINF:-1 tvg-id="FQViCO5nY1aKWo" tvg-chno="94" group-title="罗马尼亚" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=20241117150631",TV AS
+#EXTINF:-1 tvg-id="FQViCO5nY1aKWo" tvg-chno="95" group-title="罗马尼亚" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=20241117150631",TV AS
 https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
-#EXTINF:-1 tvg-id="DKhhhSET195MGM" tvg-chno="95" group-title="罗马尼亚" tvg-logo="https://tv1sm.ro/uploads/logo/logo_6725d98a792221-79839652.jpg",TV1
+#EXTINF:-1 tvg-id="DKhhhSET195MGM" tvg-chno="96" group-title="罗马尼亚" tvg-logo="https://tv1sm.ro/uploads/logo/logo_6725d98a792221-79839652.jpg",TV1
 https://netstreaming.eu/tv1.m3u8
-#EXTINF:-1 tvg-id="rMcJnRPCctPt1F" tvg-chno="96" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/CcUX1gB.png",TVR 1
+#EXTINF:-1 tvg-id="rMcJnRPCctPt1F" tvg-chno="97" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/CcUX1gB.png",TVR 1
 https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="aSwhkd8O6WnBnD" tvg-chno="97" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/mKouHIZ.png",TVR 2
+#EXTINF:-1 tvg-id="aSwhkd8O6WnBnD" tvg-chno="98" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/mKouHIZ.png",TVR 2
 https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="L8huPDS6MhGzMC" tvg-chno="98" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/yHCuTap.png",TVR 3
+#EXTINF:-1 tvg-id="L8huPDS6MhGzMC" tvg-chno="99" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/yHCuTap.png",TVR 3
 https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="VtcHR41kw8nIt8" tvg-chno="99" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/RkDra93.png",TVR Cluj
+#EXTINF:-1 tvg-id="VtcHR41kw8nIt8" tvg-chno="100" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/RkDra93.png",TVR Cluj
 https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="5U2zNKFRDXgbSV" tvg-chno="100" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/vxWbQiy.png",TVR Craiova
+#EXTINF:-1 tvg-id="5U2zNKFRDXgbSV" tvg-chno="101" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/vxWbQiy.png",TVR Craiova
 https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AgdBh1G6zjQQ1P" tvg-chno="101" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/U9i70C9.png",TVR Cultural
+#EXTINF:-1 tvg-id="AgdBh1G6zjQQ1P" tvg-chno="102" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/U9i70C9.png",TVR Cultural
 https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="pZ7DVIEngrRQGF" tvg-chno="102" group-title="罗马尼亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",TVR Folclor
+#EXTINF:-1 tvg-id="pZ7DVIEngrRQGF" tvg-chno="103" group-title="罗马尼亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TVR_Folclor_Logo_2023.svg/960px-TVR_Folclor_Logo_2023.svg.png",TVR Folclor
 https://tvr-folclor.lg.mncdn.com/tvrfolclor/smil:tvrfolclor.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="9cILsiM6Ok0SlN" tvg-chno="103" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/Kxkihds.png",TVR Iasi
+#EXTINF:-1 tvg-id="9cILsiM6Ok0SlN" tvg-chno="104" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/Kxkihds.png",TVR Iasi
 https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="QmyDk7u02PWKpA" tvg-chno="104" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/7oE7ThR.png",TVR Info
+#EXTINF:-1 tvg-id="QmyDk7u02PWKpA" tvg-chno="105" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/7oE7ThR.png",TVR Info
 https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="otbytoTxWQ2OOt" tvg-chno="105" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/w28wcHs.png",TVR International
+#EXTINF:-1 tvg-id="otbytoTxWQ2OOt" tvg-chno="106" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/w28wcHs.png",TVR International
 https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="lX8llbHeMkmnOY" tvg-chno="106" group-title="罗马尼亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",TVR Sport
+#EXTINF:-1 tvg-id="lX8llbHeMkmnOY" tvg-chno="107" group-title="罗马尼亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",TVR Sport
 https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ZDopo4R7djDObF" tvg-chno="107" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/9Hptdqj.png",TVR Targu-Mures
+#EXTINF:-1 tvg-id="ZDopo4R7djDObF" tvg-chno="108" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/9Hptdqj.png",TVR Targu-Mures
 https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="jtHnKdBTp3Dn99" tvg-chno="108" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/0x6Edei.png",TVR Timisoara
+#EXTINF:-1 tvg-id="jtHnKdBTp3Dn99" tvg-chno="109" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/0x6Edei.png",TVR Timisoara
 https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="mWfFlD5CEk8pJo" tvg-chno="109" group-title="罗马尼亚" tvg-logo="https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp",Zece TV
+#EXTINF:-1 tvg-id="mWfFlD5CEk8pJo" tvg-chno="110" group-title="罗马尼亚" tvg-logo="https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp",Zece TV
 https://zecetv.ilink.ro:8088/hls/live.m3u8

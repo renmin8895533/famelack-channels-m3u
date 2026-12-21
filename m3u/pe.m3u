@@ -177,8 +177,8 @@ https://live.obslivestream.com/telecolormux/index.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/telelimaSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="wmJ1QxQIvPF4LM" tvg-chno="89" group-title="秘鲁" tvg-logo="https://i.imgur.com/cu7hTn8.png",Teleselva
 https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8
-#EXTINF:-1 tvg-id="9ltSFxew8mPrM6" tvg-chno="90" group-title="秘鲁" tvg-logo="https://i.imgur.com/CI4CNgL.jpeg",Telesystem TV
-https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="StOVmvLhNdQ5uq" tvg-chno="90" group-title="秘鲁" tvg-logo="https://i.imgur.com/Dzen7sh.png",Television Tarapoto
+https://live-evg11.tv360.bitel.com.pe/bitel/tvtarapotoSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="K0qZuL6YkWBA5O" tvg-chno="91" group-title="秘鲁" tvg-logo="https://i.imgur.com/LcZ2Hhd.jpeg",Tevesur
 https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="IimzzIwURjFsYr" tvg-chno="92" group-title="秘鲁" tvg-logo="https://i.imgur.com/tiNvihZ.png",Top TV

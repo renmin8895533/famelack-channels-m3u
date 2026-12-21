@@ -37,81 +37,79 @@ https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8
 https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8
 #EXTINF:-1 tvg-id="kQoJODyIVFBenm" tvg-chno="19" group-title="希腊" tvg-logo="https://i.imgur.com/zuyYIca.png",Egnatia TV
 https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8
-#EXTINF:-1 tvg-id="HQxmczuRTCLJHk" tvg-chno="20" group-title="希腊" tvg-logo="https://i.ibb.co/y0ydCNB/unnamed-4.png",Ellinikos FM
-https://rtmp.win:3603/live/ellinikosfmlive.m3u8
-#EXTINF:-1 tvg-id="W3ePyy3g6gIjfs" tvg-chno="21" group-title="希腊" tvg-logo="https://i.imgur.com/3g3yjAq.png",ENA Channel
+#EXTINF:-1 tvg-id="W3ePyy3g6gIjfs" tvg-chno="20" group-title="希腊" tvg-logo="https://i.imgur.com/3g3yjAq.png",ENA Channel
 https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8
-#EXTINF:-1 tvg-id="cwC9NJaJZp5UMP" tvg-chno="22" group-title="希腊" tvg-logo="https://i.imgur.com/3S4P7ob.png",Epiloges TV
+#EXTINF:-1 tvg-id="cwC9NJaJZp5UMP" tvg-chno="21" group-title="希腊" tvg-logo="https://i.imgur.com/3S4P7ob.png",Epiloges TV
 https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8
-#EXTINF:-1 tvg-id="5o0HvT9oCfm4QZ" tvg-chno="23" group-title="希腊" tvg-logo="",Epsilon TV
+#EXTINF:-1 tvg-id="5o0HvT9oCfm4QZ" tvg-chno="22" group-title="希腊" tvg-logo="",Epsilon TV
 https://neon.streams.gr:8081/epsilontv/index.m3u8
-#EXTINF:-1 tvg-id="GI28zdliqFumzw" tvg-chno="24" group-title="希腊" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png",ERT Cosmos
+#EXTINF:-1 tvg-id="GI28zdliqFumzw" tvg-chno="23" group-title="希腊" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png",ERT Cosmos
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
-#EXTINF:-1 tvg-id="lQUaMVorKskNow" tvg-chno="25" group-title="希腊" tvg-logo="https://i.imgur.com/HXbsPfB.png",ERT News
+#EXTINF:-1 tvg-id="lQUaMVorKskNow" tvg-chno="24" group-title="希腊" tvg-logo="https://i.imgur.com/HXbsPfB.png",ERT News
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
-#EXTINF:-1 tvg-id="9dl7OtlflRXkkz" tvg-chno="26" group-title="希腊" tvg-logo="https://www.eurotv.gr/assets/logo-dark-96.webp",Euro TV
+#EXTINF:-1 tvg-id="9dl7OtlflRXkkz" tvg-chno="25" group-title="希腊" tvg-logo="https://www.eurotv.gr/assets/logo-dark-96.webp",Euro TV
 https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8
-#EXTINF:-1 tvg-id="rNwXK8U9QtgSSA" tvg-chno="27" group-title="希腊" tvg-logo="https://i.imgur.com/7xtz1Jo.png",Faros TV2
+#EXTINF:-1 tvg-id="rNwXK8U9QtgSSA" tvg-chno="26" group-title="希腊" tvg-logo="https://i.imgur.com/7xtz1Jo.png",Faros TV2
 https://s1.cystream.net/live/faros2/playlist.m3u8
-#EXTINF:-1 tvg-id="BBnkN7RuoWZuoo" tvg-chno="28" group-title="希腊" tvg-logo="https://i.ibb.co/ZNCXr79/gnomi-logo.png",Gnomi TV
+#EXTINF:-1 tvg-id="BBnkN7RuoWZuoo" tvg-chno="27" group-title="希腊" tvg-logo="https://i.ibb.co/ZNCXr79/gnomi-logo.png",Gnomi TV
 https://live.streams.ovh:8081/gnomitv/index.m3u8
-#EXTINF:-1 tvg-id="zfdgzXgQZmoAvu" tvg-chno="29" group-title="希腊" tvg-logo="https://i.imgur.com/o2cvqv3.png",Hellenic Parliament TV
+#EXTINF:-1 tvg-id="zfdgzXgQZmoAvu" tvg-chno="28" group-title="希腊" tvg-logo="https://i.imgur.com/o2cvqv3.png",Hellenic Parliament TV
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8
-#EXTINF:-1 tvg-id="AURLtstTTkUIiV" tvg-chno="30" group-title="希腊" tvg-logo="https://i.imgur.com/sbgWQEo.jpg",Hlektra TV
+#EXTINF:-1 tvg-id="AURLtstTTkUIiV" tvg-chno="29" group-title="希腊" tvg-logo="https://i.imgur.com/sbgWQEo.jpg",Hlektra TV
 https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
-#EXTINF:-1 tvg-id="zSgRIxf4rZgvt7" tvg-chno="31" group-title="希腊" tvg-logo="https://i.imgur.com/JILN3kS.png",Ionian TV
+#EXTINF:-1 tvg-id="zSgRIxf4rZgvt7" tvg-chno="30" group-title="希腊" tvg-logo="https://i.imgur.com/JILN3kS.png",Ionian TV
 https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="slRsHngNcym3tq" tvg-chno="32" group-title="希腊" tvg-logo="https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png",Kontra Channel
+#EXTINF:-1 tvg-id="slRsHngNcym3tq" tvg-chno="31" group-title="希腊" tvg-logo="https://kontrachannel.gr/wp-content/uploads/2026/09/kontrachannel24.png",Kontra Channel
 https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8
-#EXTINF:-1 tvg-id="xWjSZw9S9xgZ2w" tvg-chno="33" group-title="希腊" tvg-logo="https://i.imgur.com/bdJnQ1W.png",Kos TV
+#EXTINF:-1 tvg-id="xWjSZw9S9xgZ2w" tvg-chno="32" group-title="希腊" tvg-logo="https://i.imgur.com/bdJnQ1W.png",Kos TV
 https://eu1.streams.gr:8081/kostv/index.m3u8
-#EXTINF:-1 tvg-id="1vkifiAz0M09X4" tvg-chno="34" group-title="希腊" tvg-logo="https://i.imgur.com/X7jKwYl.png",Kriti TV
+#EXTINF:-1 tvg-id="1vkifiAz0M09X4" tvg-chno="33" group-title="希腊" tvg-logo="https://i.imgur.com/X7jKwYl.png",Kriti TV
 https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-id="aD4cUpbRFASr0S" tvg-chno="35" group-title="希腊" tvg-logo="https://static-media.streema.com/media/cache/52/5e/525e3ae49d881cb702f2d4156b3c14a3.jpg",Lepanto TV
+#EXTINF:-1 tvg-id="aD4cUpbRFASr0S" tvg-chno="34" group-title="希腊" tvg-logo="https://static-media.streema.com/media/cache/52/5e/525e3ae49d881cb702f2d4156b3c14a3.jpg",Lepanto TV
 https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
-#EXTINF:-1 tvg-id="2apPJ99Ajw9gRX" tvg-chno="36" group-title="希腊" tvg-logo="https://i.imgur.com/Z3k7iA0.png",Mega News
+#EXTINF:-1 tvg-id="2apPJ99Ajw9gRX" tvg-chno="35" group-title="希腊" tvg-logo="https://i.imgur.com/Z3k7iA0.png",Mega News
 https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
-#EXTINF:-1 tvg-id="5gU0KM4Sn73Y6s" tvg-chno="37" group-title="希腊" tvg-logo="https://i.imgur.com/WEYrIrC.png",Messatida TV
+#EXTINF:-1 tvg-id="5gU0KM4Sn73Y6s" tvg-chno="36" group-title="希腊" tvg-logo="https://i.imgur.com/WEYrIrC.png",Messatida TV
 https://rtmp.streams.ovh:8081/mtv/index.m3u8
-#EXTINF:-1 tvg-id="YpG1ImfWO1Q3HO" tvg-chno="38" group-title="希腊" tvg-logo="https://i.imgur.com/9OFdMud.png",Naftemporiki TV
+#EXTINF:-1 tvg-id="YpG1ImfWO1Q3HO" tvg-chno="37" group-title="希腊" tvg-logo="https://i.imgur.com/9OFdMud.png",Naftemporiki TV
 https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
-#EXTINF:-1 tvg-id="nOgaKVJqtjFRdy" tvg-chno="39" group-title="希腊" tvg-logo="https://i.imgur.com/nvNW8G7.png",Nea TV
+#EXTINF:-1 tvg-id="nOgaKVJqtjFRdy" tvg-chno="38" group-title="希腊" tvg-logo="https://i.imgur.com/nvNW8G7.png",Nea TV
 https://live.neatv.gr:8888/hls/neatv.m3u8
-#EXTINF:-1 tvg-id="va1T6JmoihYIa4" tvg-chno="40" group-title="希腊" tvg-logo="https://i.imgur.com/Nq00n8h.png",Notioi TV
+#EXTINF:-1 tvg-id="va1T6JmoihYIa4" tvg-chno="39" group-title="希腊" tvg-logo="https://i.imgur.com/Nq00n8h.png",Notioi TV
 https://srv.streamserver.gr:3451/stream/play.m3u8
-#EXTINF:-1 tvg-id="NRZMBeU73QGtG9" tvg-chno="41" group-title="希腊" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/37/One_Channel_Logo_2019.png",One Channel
+#EXTINF:-1 tvg-id="NRZMBeU73QGtG9" tvg-chno="40" group-title="希腊" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/37/One_Channel_Logo_2019.png",One Channel
 https://onechannel.siliconweb.com/one/stream/chunks.m3u8
-#EXTINF:-1 tvg-id="683Au0Smr1WBQb" tvg-chno="42" group-title="希腊" tvg-logo="https://opentv-static.siliconweb.com/images/Mac-512pt.png",Open TV
+#EXTINF:-1 tvg-id="683Au0Smr1WBQb" tvg-chno="41" group-title="希腊" tvg-logo="https://opentv-static.siliconweb.com/images/Mac-512pt.png",Open TV
 https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
-#EXTINF:-1 tvg-id="L3j1vKGF6lnpfD" tvg-chno="43" group-title="希腊" tvg-logo="https://i.imgur.com/13C3CPr.png",Panik TV
+#EXTINF:-1 tvg-id="L3j1vKGF6lnpfD" tvg-chno="42" group-title="希腊" tvg-logo="https://i.imgur.com/13C3CPr.png",Panik TV
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
-#EXTINF:-1 tvg-id="PbQQ9Uu2aVWAvl" tvg-chno="44" group-title="希腊" tvg-logo="https://i.imgur.com/JnDXKZo.png",Pella TV
+#EXTINF:-1 tvg-id="PbQQ9Uu2aVWAvl" tvg-chno="43" group-title="希腊" tvg-logo="https://i.imgur.com/JnDXKZo.png",Pella TV
 https://video.streams.ovh:1936/pellatv/pellatv/master.m3u8
-#EXTINF:-1 tvg-id="SYSVGuqhHvNwMc" tvg-chno="45" group-title="希腊" tvg-logo="https://i.ibb.co/zGQpM3Y/download-7.png",Pronews TV
+#EXTINF:-1 tvg-id="SYSVGuqhHvNwMc" tvg-chno="44" group-title="希腊" tvg-logo="https://i.ibb.co/zGQpM3Y/download-7.png",Pronews TV
 https://pro.free.hr:3887/live/pronewslive.m3u8
-#EXTINF:-1 tvg-id="ybJn55xfWl712U" tvg-chno="46" group-title="希腊" tvg-logo="https://i.ibb.co/0t1KZR0/331060270-1228498987772287-4242923007504860527-n.jpg",Real Music TV
+#EXTINF:-1 tvg-id="ybJn55xfWl712U" tvg-chno="45" group-title="希腊" tvg-logo="https://i.ibb.co/0t1KZR0/331060270-1228498987772287-4242923007504860527-n.jpg",Real Music TV
 https://webtv.topwebhost.gr:3302/stream/play.m3u8
-#EXTINF:-1 tvg-id="tIsI0Q7tcEru0t" tvg-chno="47" group-title="希腊" tvg-logo="",Skai TV
+#EXTINF:-1 tvg-id="tIsI0Q7tcEru0t" tvg-chno="46" group-title="希腊" tvg-logo="",Skai TV
 https://skai-live-back.siliconweb.com/media/cambria4/index.m3u8
-#EXTINF:-1 tvg-id="HzfqSOVb2ipubL" tvg-chno="48" group-title="希腊" tvg-logo="https://i.imgur.com/6NUpxhr.png",Star Channel
+#EXTINF:-1 tvg-id="HzfqSOVb2ipubL" tvg-chno="47" group-title="希腊" tvg-logo="https://i.imgur.com/6NUpxhr.png",Star Channel
 https://livestar.siliconweb.com/starvod/star4/star4.m3u8
-#EXTINF:-1 tvg-id="yPVwjKCneNspdH" tvg-chno="49" group-title="希腊" tvg-logo="https://i.imgur.com/6NUpxhr.png",Star Channel International
+#EXTINF:-1 tvg-id="yPVwjKCneNspdH" tvg-chno="48" group-title="希腊" tvg-logo="https://i.imgur.com/6NUpxhr.png",Star Channel International
 https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
-#EXTINF:-1 tvg-id="J0odgAtajSNXf0" tvg-chno="50" group-title="希腊" tvg-logo="https://i.imgur.com/ZBt6beo.png",Star Kentrikis Elladas
+#EXTINF:-1 tvg-id="J0odgAtajSNXf0" tvg-chno="49" group-title="希腊" tvg-logo="https://i.imgur.com/ZBt6beo.png",Star Kentrikis Elladas
 https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
-#EXTINF:-1 tvg-id="lH4dJFZ2RLNxKP" tvg-chno="51" group-title="希腊" tvg-logo="https://i.imgur.com/arQe5qS.png",Syros TV1
+#EXTINF:-1 tvg-id="lH4dJFZ2RLNxKP" tvg-chno="50" group-title="希腊" tvg-logo="https://i.imgur.com/arQe5qS.png",Syros TV1
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
-#EXTINF:-1 tvg-id="Nhov9FRmWvJ4cy" tvg-chno="52" group-title="希腊" tvg-logo="https://i.imgur.com/3ITSnqT.png",Thraki Net TV
+#EXTINF:-1 tvg-id="Nhov9FRmWvJ4cy" tvg-chno="51" group-title="希腊" tvg-logo="https://i.imgur.com/3ITSnqT.png",Thraki Net TV
 https://cdn.onestreaming.com/thrakinettv/thrakinettv/playlist.m3u8
-#EXTINF:-1 tvg-id="L7DGt24WcQkuGo" tvg-chno="53" group-title="希腊" tvg-logo="https://i.imgur.com/SfV2gJg.png",Top Channel
+#EXTINF:-1 tvg-id="L7DGt24WcQkuGo" tvg-chno="52" group-title="希腊" tvg-logo="https://i.imgur.com/SfV2gJg.png",Top Channel
 https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8
-#EXTINF:-1 tvg-id="m8BDyIFQ09DrYt" tvg-chno="54" group-title="希腊" tvg-logo="https://i.imgur.com/g0jPOcC.png",TRT
+#EXTINF:-1 tvg-id="m8BDyIFQ09DrYt" tvg-chno="53" group-title="希腊" tvg-logo="https://i.imgur.com/g0jPOcC.png",TRT
 https://av.hellasnet.tv/rst/trt/main_stream.m3u8
-#EXTINF:-1 tvg-id="TGMLWTxBfujR39" tvg-chno="55" group-title="希腊" tvg-logo="https://i.imgur.com/OBH2DfE.png",TV 100
+#EXTINF:-1 tvg-id="TGMLWTxBfujR39" tvg-chno="54" group-title="希腊" tvg-logo="https://i.imgur.com/OBH2DfE.png",TV 100
 https://gwebstream.net/hls/master.m3u8
-#EXTINF:-1 tvg-id="Xstsz3HxvmyGSQ" tvg-chno="56" group-title="希腊" tvg-logo="https://i.imgur.com/CpIeJyt.png",TV Creta
+#EXTINF:-1 tvg-id="Xstsz3HxvmyGSQ" tvg-chno="55" group-title="希腊" tvg-logo="https://i.imgur.com/CpIeJyt.png",TV Creta
 https://live.streams.ovh/tvcreta/tvcreta/chunklist.m3u8
-#EXTINF:-1 tvg-id="W0eR3e1TOw519U" tvg-chno="57" group-title="希腊" tvg-logo="https://i.imgur.com/1u9a6G7.png",TV Rodopi
+#EXTINF:-1 tvg-id="W0eR3e1TOw519U" tvg-chno="56" group-title="希腊" tvg-logo="https://i.imgur.com/1u9a6G7.png",TV Rodopi
 https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8
-#EXTINF:-1 tvg-id="at2mNido4XOnuc" tvg-chno="58" group-title="希腊" tvg-logo="https://i.imgur.com/AmW9d6H.jpg",Zougla TV
+#EXTINF:-1 tvg-id="at2mNido4XOnuc" tvg-chno="57" group-title="希腊" tvg-logo="https://i.imgur.com/AmW9d6H.jpg",Zougla TV
 https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8

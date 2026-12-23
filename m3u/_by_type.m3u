@@ -77,7 +77,7 @@ https://tvf-tvfm.otteravision.com/tvf/tvfm/tvfm_720.m3u8
 https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8
 #EXTINF:-1 tvg-id="HeXayd4ifeh0ao" tvg-chno="39" group-title="新闻·东亚" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang TV
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MLoSafen2Et7rW" tvg-chno="40" group-title="新闻·东亚" tvg-logo="https://i.imgur.com/Jdy3WNm.png",Arirang UN
+#EXTINF:-1 tvg-id="MLoSafen2Et7rW" tvg-chno="40" group-title="新闻·东亚" tvg-logo="",Arirang UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Re5Rs60C2x03XD" tvg-chno="41" group-title="新闻·东亚" tvg-logo="https://i.imgur.com/U8d4Is6.png",CCTV+ 1
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
@@ -5123,7 +5123,7 @@ https://faithnow-hls.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u
 https://faithworldtv.abs.tv/1826926230/index.m3u8
 #EXTINF:-1 tvg-id="zwddtNggcoJeiE" tvg-chno="2562" group-title="宗教·欧洲" tvg-logo="https://i.imgur.com/hW4g2oe.png",GOD TV
 https://cdn.pishow.tv/ott/live/1391/master.m3u8
-#EXTINF:-1 tvg-id="SujmGQGFwzlzC0" tvg-chno="2563" group-title="宗教·欧洲" tvg-logo="https://i.imgur.com/hW4g2oe.png",GOD TV Asia
+#EXTINF:-1 tvg-id="SujmGQGFwzlzC0" tvg-chno="2563" group-title="宗教·欧洲" tvg-logo="",GOD TV Asia
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
 #EXTINF:-1 tvg-id="1hR84SIj6p8xoC" tvg-chno="2564" group-title="宗教·欧洲" tvg-logo="",Himlen TV7
 https://vod.tv7.fi/tv7-se/smil:tv7-se.smil/playlist.m3u8

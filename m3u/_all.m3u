@@ -6743,7 +6743,7 @@ https://vod2.abn.co.kr/IPHONE/abn.m3u8
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HeXayd4ifeh0ao" tvg-chno="3372" group-title="韩国" tvg-logo="https://i.imgur.com/Asu5pE9.png",Arirang TV
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MLoSafen2Et7rW" tvg-chno="3373" group-title="韩国" tvg-logo="https://i.imgur.com/Jdy3WNm.png",Arirang UN
+#EXTINF:-1 tvg-id="MLoSafen2Et7rW" tvg-chno="3373" group-title="韩国" tvg-logo="",Arirang UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="dCaOunns8imgD4" tvg-chno="3374" group-title="韩国" tvg-logo="https://i.imgur.com/01UmXRe.png",BBS TV
 https://bbstv.clouducs.com/bbstv-live/livestream/playlist.m3u8
@@ -10021,7 +10021,7 @@ https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 https://amg00353-amg00353c18-vizio-us-2661.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-ghosthunters-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="zwddtNggcoJeiE" tvg-chno="5011" group-title="英国" tvg-logo="https://i.imgur.com/hW4g2oe.png",GOD TV
 https://cdn.pishow.tv/ott/live/1391/master.m3u8
-#EXTINF:-1 tvg-id="SujmGQGFwzlzC0" tvg-chno="5012" group-title="英国" tvg-logo="https://i.imgur.com/hW4g2oe.png",GOD TV Asia
+#EXTINF:-1 tvg-id="SujmGQGFwzlzC0" tvg-chno="5012" group-title="英国" tvg-logo="",GOD TV Asia
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
 #EXTINF:-1 tvg-id="aZ7OPQQXDiuZF3" tvg-chno="5013" group-title="英国" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png",GREAT! movies
 https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8

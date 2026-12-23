@@ -125,7 +125,7 @@ https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 https://amg00353-amg00353c18-vizio-us-2661.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-ghosthunters-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="zwddtNggcoJeiE" tvg-chno="63" group-title="英国" tvg-logo="https://i.imgur.com/hW4g2oe.png",GOD TV
 https://cdn.pishow.tv/ott/live/1391/master.m3u8
-#EXTINF:-1 tvg-id="SujmGQGFwzlzC0" tvg-chno="64" group-title="英国" tvg-logo="https://i.imgur.com/hW4g2oe.png",GOD TV Asia
+#EXTINF:-1 tvg-id="SujmGQGFwzlzC0" tvg-chno="64" group-title="英国" tvg-logo="",GOD TV Asia
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
 #EXTINF:-1 tvg-id="aZ7OPQQXDiuZF3" tvg-chno="65" group-title="英国" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png",GREAT! movies
 https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8

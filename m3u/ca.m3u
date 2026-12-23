@@ -145,84 +145,84 @@ https://amagi-streams.akamaized.net/hls/live/2120484/schittscreek/master.m3u8
 https://cdn12.henico.net:8443/live/ssct/index.m3u8
 #EXTINF:-1 tvg-id="Fap14DtXmRg1DV" tvg-chno="73" group-title="加拿大" tvg-logo="https://i.ibb.co/dtzjKfT/Sohail-TV.png",Sohail TV
 https://iptv.sohailtv.com/sohail/playlist/index.m3u8
-#EXTINF:-1 tvg-id="7Cp1Y1X0LUUt6R" tvg-chno="74" group-title="加拿大" tvg-logo="",Stingray Christian Hits
-https://lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="qpF7m9G3h7D2Qo" tvg-chno="75" group-title="加拿大" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s",Stingray Cityscapes
-https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="sMtLcZJ0VSsWq6" tvg-chno="76" group-title="加拿大" tvg-logo="https://i.imgur.com/FBgu8yB.png",Stingray Classic Rock
-https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="5t53vL5oPCm3CM" tvg-chno="77" group-title="加拿大" tvg-logo="https://i.imgur.com/nh1k5RC.png",Stingray Classica
-https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="LuDNPxab0f0pCa" tvg-chno="78" group-title="加拿大" tvg-logo="",Stingray Country Greats
-https://lotus.stingray.com/manifest/ose-109ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="UGxPWRWN0Sji0R" tvg-chno="79" group-title="加拿大" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s",Stingray Cozy Cafe
-https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="tGCcprlVTCHu3P" tvg-chno="80" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png",Stingray DJAZZ
-https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="VPFun0juaZjIN3" tvg-chno="81" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Easy Listening
-https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="44qSwmjsmwXRek" tvg-chno="82" group-title="加拿大" tvg-logo="",Stingray Epoca Dorada Del Cine Mexicano
-https://lotus.stingray.com/manifest/ose-219ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="8qLFxbuQRNnGX0" tvg-chno="83" group-title="加拿大" tvg-logo="https://i.imgur.com/FyhO9U5.png",Stingray Euro Hits
-https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="pvJhcGmeEkVjBx" tvg-chno="84" group-title="加拿大" tvg-logo="https://i.imgur.com/6E3wYrb.png",Stingray Everything '80s
-https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="Mf8pXy8d01VBSw" tvg-chno="85" group-title="加拿大" tvg-logo="",Stingray Exitos Regional Mexicanos
-https://lotus.stingray.com/manifest/ose-226ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="zD4Y5y6wXaKfn5" tvg-chno="86" group-title="加拿大" tvg-logo="",Stingray Fado Classics
-https://lotus.stingray.com/manifest/ose-346ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="NHOjcsTXpu7xp8" tvg-chno="87" group-title="加拿大" tvg-logo="https://i.imgur.com/jf5C9QF.png",Stingray Flashback 70's
-https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ImEGEUJO9h6seT" tvg-chno="88" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Franco Country
-https://lotus.stingray.com/manifest/ose-010ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="zmeUtA6KPvzbRz" tvg-chno="89" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Franco Pop
-https://lotus.stingray.com/manifest/ose-013ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="JfEJD3MFXGcCEF" tvg-chno="90" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Franco Retro
-https://lotus.stingray.com/manifest/ose-043ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="PLyzg7bEbVaYeq" tvg-chno="91" group-title="加拿大" tvg-logo="",Stingray Greatest Hits
-https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883053
-#EXTINF:-1 tvg-id="dGnnFAIWlrqRDZ" tvg-chno="92" group-title="加拿大" tvg-logo="",Stingray Green Noise
-https://lotus.stingray.com/manifest/ose-815ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="pYy3yuvkXW9VTm" tvg-chno="93" group-title="加拿大" tvg-logo="https://i.imgur.com/lgpIwId.png",Stingray Hit List
-https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="1VVSP3wvxZoS1t" tvg-chno="94" group-title="加拿大" tvg-logo="https://i.imgur.com/4xVVKH8.png",Stingray Holiday Hits
-https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="bGBVYmklyH3Rjz" tvg-chno="95" group-title="加拿大" tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png",Stingray Holidayscapes
-https://d10cyxntpn0bwm.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="J1T4cNu5RBkAKP" tvg-chno="96" group-title="加拿大" tvg-logo="https://i.imgur.com/PZhxyIT.png",Stingray Hot Country
-https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="1pdHY2BpwdxFvj" tvg-chno="97" group-title="加拿大" tvg-logo="https://i.imgur.com/GKc7RFz.png",Stingray iConcerts
-https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
-#EXTINF:-1 tvg-id="ptxvnMl5xYixJn" tvg-chno="98" group-title="加拿大" tvg-logo="",Stingray Italo Disco
-https://lotus.stingray.com/manifest/ose-311ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="JEGxm42oQErOhy" tvg-chno="99" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Jukebox Oldies
-https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="apMu1i3Pub5wzT" tvg-chno="100" group-title="加拿大" tvg-logo="https://i.imgur.com/9TLTLS3.png",Stingray Karaoke
-https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="KDjUhSdm8BA6Kn" tvg-chno="101" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray le Palmares
-https://lotus.stingray.com/manifest/ose-060ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="tq0GAgkxyADPHu" tvg-chno="102" group-title="加拿大" tvg-logo="",Stingray MPB
-https://lotus.stingray.com/manifest/ose-204ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="CWjXSZP10aUpsz" tvg-chno="103" group-title="加拿大" tvg-logo="",Stingray Music For Focus
-https://lotus.stingray.com/manifest/ose-814ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="CPmWhvF9GttjNW" tvg-chno="104" group-title="加拿大" tvg-logo="https://i.imgur.com/882kd90.png",Stingray Naturescape
-https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="Ajrkql15svESoZ" tvg-chno="105" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Nostalgie
-https://lotus.stingray.com/manifest/ose-014ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="kRY39mIs1mv9Fd" tvg-chno="106" group-title="加拿大" tvg-logo="https://i.imgur.com/Tq3I0po.png",Stingray Nothin' But 90s
-https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="7epLhNu81uLgOv" tvg-chno="107" group-title="加拿大" tvg-logo="",Stingray Peaceful Piano
-https://lotus.stingray.com/manifest/ose-807ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="bZP0GZceldYWok" tvg-chno="108" group-title="加拿大" tvg-logo="https://i.imgur.com/H2ugC9L.png",Stingray Pop Adult
-https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="ul9PRIJfc2YuKR" tvg-chno="109" group-title="加拿大" tvg-logo="",Stingray Pop Mexicano 80s
-https://lotus.stingray.com/manifest/ose-218ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="aGL6uO2fdWf1pG" tvg-chno="110" group-title="加拿大" tvg-logo="",Stingray Reggaeton
-https://lotus.stingray.com/manifest/ose-176ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-id="s9cbqCrX4IcCvh" tvg-chno="111" group-title="加拿大" tvg-logo="https://i.imgur.com/duwc8E8.png",Stingray Remember the 80s
-https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8
-#EXTINF:-1 tvg-id="25ZNUn4YbArAJM" tvg-chno="112" group-title="加拿大" tvg-logo="https://i.imgur.com/mt8ulVX.png",Stingray Rock Alternative
+#EXTINF:-1 tvg-id="25ZNUn4YbArAJM" tvg-chno="74" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Alternative
 https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="7Cp1Y1X0LUUt6R" tvg-chno="75" group-title="加拿大" tvg-logo="",Stingray Christian Hits
+https://lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="qpF7m9G3h7D2Qo" tvg-chno="76" group-title="加拿大" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s",Stingray Cityscapes
+https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="sMtLcZJ0VSsWq6" tvg-chno="77" group-title="加拿大" tvg-logo="https://i.imgur.com/FBgu8yB.png",Stingray Classic Rock
+https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="5t53vL5oPCm3CM" tvg-chno="78" group-title="加拿大" tvg-logo="https://i.imgur.com/nh1k5RC.png",Stingray Classica
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="LuDNPxab0f0pCa" tvg-chno="79" group-title="加拿大" tvg-logo="",Stingray Country Greats
+https://lotus.stingray.com/manifest/ose-109ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="UGxPWRWN0Sji0R" tvg-chno="80" group-title="加拿大" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s",Stingray Cozy Cafe
+https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="tGCcprlVTCHu3P" tvg-chno="81" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png",Stingray DJAZZ
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="VPFun0juaZjIN3" tvg-chno="82" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Easy Listening
+https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="44qSwmjsmwXRek" tvg-chno="83" group-title="加拿大" tvg-logo="",Stingray Epoca Dorada Del Cine Mexicano
+https://lotus.stingray.com/manifest/ose-219ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="8qLFxbuQRNnGX0" tvg-chno="84" group-title="加拿大" tvg-logo="https://i.imgur.com/FyhO9U5.png",Stingray Euro Hits
+https://lotus.stingray.com/manifest/ose-214ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="pvJhcGmeEkVjBx" tvg-chno="85" group-title="加拿大" tvg-logo="https://i.imgur.com/6E3wYrb.png",Stingray Everything '80s
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="Mf8pXy8d01VBSw" tvg-chno="86" group-title="加拿大" tvg-logo="",Stingray Exitos Regional Mexicanos
+https://lotus.stingray.com/manifest/ose-226ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="zD4Y5y6wXaKfn5" tvg-chno="87" group-title="加拿大" tvg-logo="",Stingray Fado Classics
+https://lotus.stingray.com/manifest/ose-346ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="NHOjcsTXpu7xp8" tvg-chno="88" group-title="加拿大" tvg-logo="https://i.imgur.com/jf5C9QF.png",Stingray Flashback 70's
+https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="ImEGEUJO9h6seT" tvg-chno="89" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Franco Country
+https://lotus.stingray.com/manifest/ose-010ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="zmeUtA6KPvzbRz" tvg-chno="90" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Franco Pop
+https://lotus.stingray.com/manifest/ose-013ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="JfEJD3MFXGcCEF" tvg-chno="91" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Franco Retro
+https://lotus.stingray.com/manifest/ose-043ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="PLyzg7bEbVaYeq" tvg-chno="92" group-title="加拿大" tvg-logo="",Stingray Greatest Hits
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883053
+#EXTINF:-1 tvg-id="dGnnFAIWlrqRDZ" tvg-chno="93" group-title="加拿大" tvg-logo="",Stingray Green Noise
+https://lotus.stingray.com/manifest/ose-815ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="pYy3yuvkXW9VTm" tvg-chno="94" group-title="加拿大" tvg-logo="https://i.imgur.com/lgpIwId.png",Stingray Hit List
+https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="1VVSP3wvxZoS1t" tvg-chno="95" group-title="加拿大" tvg-logo="https://i.imgur.com/4xVVKH8.png",Stingray Holiday Hits
+https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="bGBVYmklyH3Rjz" tvg-chno="96" group-title="加拿大" tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png",Stingray Holidayscapes
+https://d10cyxntpn0bwm.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="J1T4cNu5RBkAKP" tvg-chno="97" group-title="加拿大" tvg-logo="https://i.imgur.com/PZhxyIT.png",Stingray Hot Country
+https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="1pdHY2BpwdxFvj" tvg-chno="98" group-title="加拿大" tvg-logo="https://i.imgur.com/GKc7RFz.png",Stingray iConcerts
+https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
+#EXTINF:-1 tvg-id="ptxvnMl5xYixJn" tvg-chno="99" group-title="加拿大" tvg-logo="",Stingray Italo Disco
+https://lotus.stingray.com/manifest/ose-311ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="JEGxm42oQErOhy" tvg-chno="100" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Jukebox Oldies
+https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="apMu1i3Pub5wzT" tvg-chno="101" group-title="加拿大" tvg-logo="https://i.imgur.com/9TLTLS3.png",Stingray Karaoke
+https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="KDjUhSdm8BA6Kn" tvg-chno="102" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray le Palmares
+https://lotus.stingray.com/manifest/ose-060ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="tq0GAgkxyADPHu" tvg-chno="103" group-title="加拿大" tvg-logo="",Stingray MPB
+https://lotus.stingray.com/manifest/ose-204ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="CWjXSZP10aUpsz" tvg-chno="104" group-title="加拿大" tvg-logo="",Stingray Music For Focus
+https://lotus.stingray.com/manifest/ose-814ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="CPmWhvF9GttjNW" tvg-chno="105" group-title="加拿大" tvg-logo="https://i.imgur.com/882kd90.png",Stingray Naturescape
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="Ajrkql15svESoZ" tvg-chno="106" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Nostalgie
+https://lotus.stingray.com/manifest/ose-014ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="kRY39mIs1mv9Fd" tvg-chno="107" group-title="加拿大" tvg-logo="https://i.imgur.com/Tq3I0po.png",Stingray Nothin' But 90s
+https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="7epLhNu81uLgOv" tvg-chno="108" group-title="加拿大" tvg-logo="",Stingray Peaceful Piano
+https://lotus.stingray.com/manifest/ose-807ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="bZP0GZceldYWok" tvg-chno="109" group-title="加拿大" tvg-logo="https://i.imgur.com/H2ugC9L.png",Stingray Pop Adult
+https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="ul9PRIJfc2YuKR" tvg-chno="110" group-title="加拿大" tvg-logo="",Stingray Pop Mexicano 80s
+https://lotus.stingray.com/manifest/ose-218ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="aGL6uO2fdWf1pG" tvg-chno="111" group-title="加拿大" tvg-logo="",Stingray Reggaeton
+https://lotus.stingray.com/manifest/ose-176ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="s9cbqCrX4IcCvh" tvg-chno="112" group-title="加拿大" tvg-logo="https://i.imgur.com/duwc8E8.png",Stingray Remember the 80s
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8
 #EXTINF:-1 tvg-id="bUJfCS9FEheI15" tvg-chno="113" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",Stingray Romance Latino
 https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="aMQGaf9VQTtBOz" tvg-chno="114" group-title="加拿大" tvg-logo="https://i.imgur.com/h1DsOzH.png",Stingray Smooth Jazz

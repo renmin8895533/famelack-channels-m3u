@@ -1459,7 +1459,7 @@ https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
 #EXTINF:-1 tvg-id="FisH1US2wvGJGI" tvg-chno="730" group-title="新闻·非洲" tvg-logo="https://i.imgur.com/pnzWYwT.png",Sahara 24
 https://live.saharamedias.net:3317/live/shara24live.m3u8
-#EXTINF:-1 tvg-id="LTAROcweceFtKZ" tvg-chno="731" group-title="新闻·非洲" tvg-logo="",Secret Of Future TV
+#EXTINF:-1 tvg-id="LTAROcweceFtKZ" tvg-chno="731" group-title="新闻·非洲" tvg-logo="https://vofsounds.com/logo.png",Secret Of Future TV
 https://vofsounds.com/tv/live.m3u8
 #EXTINF:-1 tvg-id="2th9bgm2fgVzrm" tvg-chno="732" group-title="新闻·非洲" tvg-logo="https://i.imgur.com/9jcV9oG.png",Silverbird News 24
 https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8
@@ -8127,7 +8127,7 @@ https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
 https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
 #EXTINF:-1 tvg-id="D8DiLY4WZDbVsD" tvg-chno="4064" group-title="综合·东亚" tvg-logo="https://www.abn.co.kr/resources/images/logo.png",ABN
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
-#EXTINF:-1 tvg-id="Tbc3pRPpRtjmFA" tvg-chno="4065" group-title="综合·东亚" tvg-logo="https://i.imgur.com/dtfiG9k.png",Arirang Radio
+#EXTINF:-1 tvg-id="Tbc3pRPpRtjmFA" tvg-chno="4065" group-title="综合·东亚" tvg-logo="https://i.imgur.com/5lPfpmV.png",Arirang Radio
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="hJP0GSnYM15Xax" tvg-chno="4066" group-title="综合·东亚" tvg-logo="https://i.imgur.com/JM4rxGU.png",HLAJ-DTV
 https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8

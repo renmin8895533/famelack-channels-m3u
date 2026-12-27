@@ -4061,7 +4061,7 @@ https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/denver/G0080_002/playlist.m3u8
 https://livestream.telvue.com/derrynh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="jY6sNPJGMPk0VM" tvg-chno="2031" group-title="议会" tvg-logo="https://i.imgur.com/zAdcg9m.png",Detroit Channel 10
 https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8
-#EXTINF:-1 tvg-id="Ge1ZHaFi4hsusD" tvg-chno="2032" group-title="议会" tvg-logo="https://i.imgur.com/GGZ8BQ8.png",District of Columbia Network
+#EXTINF:-1 tvg-id="Ge1ZHaFi4hsusD" tvg-chno="2032" group-title="议会" tvg-logo="https://i.imgur.com/DIau0GB.png",District of Columbia Network
 https://video.oct.dc.gov/out/u/DCN.m3u8
 #EXTINF:-1 tvg-id="xupLUhlUhMmQst" tvg-chno="2033" group-title="议会" tvg-logo="https://i.imgur.com/JvlO3PU.png",Duma TV
 https://dumatv.iptv2022.com/playlist.m3u8
@@ -4519,7 +4519,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=151
 https://freem3u.xyz/api/live/play.m3u8?vid=13
 #EXTINF:-1 tvg-id="9zPq4BsfegnAtl" tvg-chno="2260" group-title="文化" tvg-logo="https://i.imgur.com/reHjjRZ.png",Hyder TV
 https://cdn.live247stream.com/hyder/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="2ZxD1tHZuInNcl" tvg-chno="2261" group-title="文化" tvg-logo="https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj",Jewish Life Television
+#EXTINF:-1 tvg-id="2ZxD1tHZuInNcl" tvg-chno="2261" group-title="文化" tvg-logo="https://i.imgur.com/0eFt69c.png",Jewish Life Television
 https://jlt-jltv-stirr.otteravision.com/jlt/jltv/jltv.m3u8
 #EXTINF:-1 tvg-id="NizIVwktpxksyc" tvg-chno="2262" group-title="文化" tvg-logo="https://i.imgur.com/37ajg2j.png",Jin TV
 https://live.jintv.org/medialive/jintv.m3u8
@@ -6101,7 +6101,7 @@ https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-camerasmile/index.m3u8
 #EXTINF:-1 tvg-id="qYSMSKqnZIIWoO" tvg-chno="3051" group-title="喜剧" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="d6kHOoZLBLz2MF" tvg-chno="3052" group-title="喜剧" tvg-logo="https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png",Comedy Central Brasil
+#EXTINF:-1 tvg-id="d6kHOoZLBLz2MF" tvg-chno="3052" group-title="喜剧" tvg-logo="",Comedy Central Brasil
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="AeoLjj7ANDoTy0" tvg-chno="3053" group-title="喜剧" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central Latin America
 https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
@@ -8771,7 +8771,7 @@ https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
 https://cloudfront44.lexanetwork.com:1344/freerelay/16tv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="JUpX0mln7J2NIB" tvg-chno="4386" group-title="综合·欧洲 0–9" tvg-logo="https://i.imgur.com/CnUhAlK.png",7.TV
 https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
-#EXTINF:-1 tvg-id="aoIXV21LUXbgqK" tvg-chno="4387" group-title="综合·欧洲 A–F" tvg-logo="https://i.imgur.com/RmFg8BN.png",A7TV
+#EXTINF:-1 tvg-id="aoIXV21LUXbgqK" tvg-chno="4387" group-title="综合·欧洲 A–F" tvg-logo="",A7TV
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 #EXTINF:-1 tvg-id="F0m8xOZdwpScCP" tvg-chno="4388" group-title="综合·欧洲 A–F" tvg-logo="https://i.imgur.com/5SVMxcu.png",Acheloos TV
 https://acheloostv.streamings.gr/live/stream/index.m3u8

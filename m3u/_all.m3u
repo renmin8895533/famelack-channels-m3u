@@ -929,7 +929,7 @@ https://stmv1.srvif.com/classique/classique/playlist.m3u8
 https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
 #EXTINF:-1 tvg-id="DNa7AQHZDPi0it" tvg-chno="465" group-title="巴西" tvg-logo="https://i.imgur.com/GrjGwKM.png",COM Brasil
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8
-#EXTINF:-1 tvg-id="d6kHOoZLBLz2MF" tvg-chno="466" group-title="巴西" tvg-logo="https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png",Comedy Central Brasil
+#EXTINF:-1 tvg-id="d6kHOoZLBLz2MF" tvg-chno="466" group-title="巴西" tvg-logo="",Comedy Central Brasil
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="bXLcz6uiJ323gF" tvg-chno="467" group-title="巴西" tvg-logo="https://i.imgur.com/qHwTWlz.png",Conecta Mais TV
 https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
@@ -8367,7 +8367,7 @@ https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
 https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MV7j6dHcEiwyvr" tvg-chno="4184" group-title="留尼汪" tvg-logo="",Antenne Reunion
 https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01
-#EXTINF:-1 tvg-id="aoIXV21LUXbgqK" tvg-chno="4185" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/RmFg8BN.png",A7TV
+#EXTINF:-1 tvg-id="aoIXV21LUXbgqK" tvg-chno="4185" group-title="罗马尼亚" tvg-logo="",A7TV
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 #EXTINF:-1 tvg-id="g5kkuBi9J5OPSY" tvg-chno="4186" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/S7X1PiC.png",Agro TV
 https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
@@ -11157,7 +11157,7 @@ https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="s448MaodqY7W1p" tvg-chno="5579" group-title="美国" tvg-logo="",Discovery Turbo Latin America Panregional
 https://cdnbarinas.tvzamora.com/dturbo/index.m3u8
-#EXTINF:-1 tvg-id="Ge1ZHaFi4hsusD" tvg-chno="5580" group-title="美国" tvg-logo="https://i.imgur.com/GGZ8BQ8.png",District of Columbia Network
+#EXTINF:-1 tvg-id="Ge1ZHaFi4hsusD" tvg-chno="5580" group-title="美国" tvg-logo="https://i.imgur.com/DIau0GB.png",District of Columbia Network
 https://video.oct.dc.gov/out/u/DCN.m3u8
 #EXTINF:-1 tvg-id="jwwDG8QgvAkpNW" tvg-chno="5581" group-title="美国" tvg-logo="",Divorce Court
 https://d2ydcdd81wyosr.cloudfront.net/playlist.m3u8
@@ -11615,7 +11615,7 @@ https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/72b5a55e4c3
 https://content.jwplatform.com/live/broadcast/oe7UD7Ag.m3u8
 #EXTINF:-1 tvg-id="vRBYF2RAp24H6z" tvg-chno="5808" group-title="美国" tvg-logo="",Jewelry TV 2
 https://cdn.jwplayer.com/live/broadcast/0rrJ3kkM.m3u8
-#EXTINF:-1 tvg-id="2ZxD1tHZuInNcl" tvg-chno="5809" group-title="美国" tvg-logo="https://yt3.googleusercontent.com/i6ETvgNzA8vvGCo-Ih6eo2XZUwz2VVMnstLyNZVXBlwa4uOeUIEl-3tzphB8phJaibe-FPQ5Fw=s512-c-k-c0x00ffffff-no-rj",Jewish Life Television
+#EXTINF:-1 tvg-id="2ZxD1tHZuInNcl" tvg-chno="5809" group-title="美国" tvg-logo="https://i.imgur.com/0eFt69c.png",Jewish Life Television
 https://jlt-jltv-stirr.otteravision.com/jlt/jltv/jltv.m3u8
 #EXTINF:-1 tvg-id="F0wrNMpjAZjoG9" tvg-chno="5810" group-title="美国" tvg-logo="https://www.tablotv.com/wp-content/uploads/2025/05/Osteen_black.png",Joel Osteen Network
 https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8

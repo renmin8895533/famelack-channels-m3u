@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="aoIXV21LUXbgqK" tvg-chno="1" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/RmFg8BN.png",A7TV
+#EXTINF:-1 tvg-id="aoIXV21LUXbgqK" tvg-chno="1" group-title="罗马尼亚" tvg-logo="",A7TV
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 #EXTINF:-1 tvg-id="g5kkuBi9J5OPSY" tvg-chno="2" group-title="罗马尼亚" tvg-logo="https://i.imgur.com/S7X1PiC.png",Agro TV
 https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8

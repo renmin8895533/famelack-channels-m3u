@@ -75,7 +75,7 @@ https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8
 https://cdn.live247stream.com/hyder/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="2oJjCwCHs6jIyR" tvg-chno="38" group-title="加拿大" tvg-logo="",ICI Montreal
 https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
-#EXTINF:-1 tvg-id="qTBBfgVQPSWPrA" tvg-chno="39" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",Ici Radio-Canada Télé
+#EXTINF:-1 tvg-id="qTBBfgVQPSWPrA" tvg-chno="39" group-title="加拿大" tvg-logo="",Ici Radio-Canada Télé
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 #EXTINF:-1 tvg-id="w1gxGK7i1Tu1x2" tvg-chno="40" group-title="加拿大" tvg-logo="",Ici Radio-Canada Télé Alberta (CBXFT-DT)
 https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
@@ -127,7 +127,7 @@ https://live.ntdtv.com/mllive860/playlist.m3u8
 https://live.ntdtv.com/cwlive220/playlist.m3u8
 #EXTINF:-1 tvg-id="ZPKmsmU04xl2Q3" tvg-chno="64" group-title="加拿大" tvg-logo="https://i.imgur.com/YEUhPBv.png",NTV+
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
-#EXTINF:-1 tvg-id="EU0vQUFqUH2wCU" tvg-chno="65" group-title="加拿大" tvg-logo="",Ontario Parliamentary Network
+#EXTINF:-1 tvg-id="EU0vQUFqUH2wCU" tvg-chno="65" group-title="加拿大" tvg-logo="https://i.imgur.com/n24MrsX.png",Ontario Parliamentary Network
 https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 #EXTINF:-1 tvg-id="CID3rJMl0Ytixb" tvg-chno="66" group-title="加拿大" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png",Prime Asia TV
 https://stream.ottlive.co.in/primeasia/index.m3u8

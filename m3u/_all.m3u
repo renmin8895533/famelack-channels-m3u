@@ -1259,7 +1259,7 @@ https://plextv.ott-channels.stingray.com/holidayscapes/master.m3u8
 https://cdn.live247stream.com/hyder/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="2oJjCwCHs6jIyR" tvg-chno="630" group-title="加拿大" tvg-logo="",ICI Montreal
 https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
-#EXTINF:-1 tvg-id="qTBBfgVQPSWPrA" tvg-chno="631" group-title="加拿大" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",Ici Radio-Canada Télé
+#EXTINF:-1 tvg-id="qTBBfgVQPSWPrA" tvg-chno="631" group-title="加拿大" tvg-logo="",Ici Radio-Canada Télé
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 #EXTINF:-1 tvg-id="w1gxGK7i1Tu1x2" tvg-chno="632" group-title="加拿大" tvg-logo="",Ici Radio-Canada Télé Alberta (CBXFT-DT)
 https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
@@ -1311,7 +1311,7 @@ https://live.ntdtv.com/mllive860/playlist.m3u8
 https://live.ntdtv.com/cwlive220/playlist.m3u8
 #EXTINF:-1 tvg-id="ZPKmsmU04xl2Q3" tvg-chno="656" group-title="加拿大" tvg-logo="https://i.imgur.com/YEUhPBv.png",NTV+
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
-#EXTINF:-1 tvg-id="EU0vQUFqUH2wCU" tvg-chno="657" group-title="加拿大" tvg-logo="",Ontario Parliamentary Network
+#EXTINF:-1 tvg-id="EU0vQUFqUH2wCU" tvg-chno="657" group-title="加拿大" tvg-logo="https://i.imgur.com/n24MrsX.png",Ontario Parliamentary Network
 https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 #EXTINF:-1 tvg-id="CID3rJMl0Ytixb" tvg-chno="658" group-title="加拿大" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png",Prime Asia TV
 https://stream.ottlive.co.in/primeasia/index.m3u8
@@ -2173,7 +2173,7 @@ https://vs20.live.opencaster.com/diego_57244803/index.m3u8
 https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8
 #EXTINF:-1 tvg-id="lOEoXHnp8Sj0dx" tvg-chno="1087" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/YQUK4wO.png",UMC TV
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
-#EXTINF:-1 tvg-id="AmiFkXyyhlLrz0" tvg-chno="1088" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/9tZae88.png",Veo Televisión
+#EXTINF:-1 tvg-id="AmiFkXyyhlLrz0" tvg-chno="1088" group-title="哥伦比亚" tvg-logo="",Veo Televisión
 https://movil.ejeserver.com/live/veotv.m3u8
 #EXTINF:-1 tvg-id="LA4o1ry7L0C9al" tvg-chno="1089" group-title="哥斯达黎加" tvg-logo="https://i.imgur.com/EBtgnxR.png",360 RFTV
 https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
@@ -9067,7 +9067,7 @@ https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="VXgZWR9GlvTCmv" tvg-chno="4534" group-title="俄罗斯" tvg-logo="https://i.imgur.com/NNmjD9Z.png",Zvezda Plus
 https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
-#EXTINF:-1 tvg-id="JsbwFfNdUCfjhv" tvg-chno="4535" group-title="俄罗斯" tvg-logo="https://i.imgur.com/U3TC4yz.png",Кино 1 International
+#EXTINF:-1 tvg-id="JsbwFfNdUCfjhv" tvg-chno="4535" group-title="俄罗斯" tvg-logo="",Кино 1 International
 https://autopilot.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="7gbCv4uxxssFoR" tvg-chno="4536" group-title="俄罗斯" tvg-logo="",Мир +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
@@ -10591,7 +10591,7 @@ https://live.gideo.video/americateve2/master.m3u8
 https://d1i40wgstaij6f.cloudfront.net/webvtt/v1/18584c3f3a2a4df8/88886062/master.m3u8
 #EXTINF:-1 tvg-id="50BgEa7NMm2duG" tvg-chno="5296" group-title="美国" tvg-logo="https://i.imgur.com/prMkTsZ.png",America's Test Kitchen
 https://amg01420-americastestkitchen-amg01420c1-vizio-us-887.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-americastestkitchen-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="bEPmjBfnKEFfXC" tvg-chno="5297" group-title="美国" tvg-logo="",America's Voice
+#EXTINF:-1 tvg-id="bEPmjBfnKEFfXC" tvg-chno="5297" group-title="美国" tvg-logo="https://i.imgur.com/C4w0eYC.png",America's Voice
 https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
 #EXTINF:-1 tvg-id="TOEtR7pVRvRiqC" tvg-chno="5298" group-title="美国" tvg-logo="",American Crimes
 https://pb-kdyzf3w51y7oz.akamaized.net/master.m3u8
@@ -10905,7 +10905,7 @@ https://dai.google.com/linear/hls/pa/event/K_2aA7OVRTacJJli1oSi8w/stream/42e4ec1
 https://lineup.cbsivideo.com/playout/8796731e-7ce7-4bcf-bb04-41ef5a969c62/master.m3u8
 #EXTINF:-1 tvg-id="gMvhUHM2PFj32S" tvg-chno="5453" group-title="美国" tvg-logo="https://i.imgur.com/0e1kSGX.png",CBS News Sacramento
 https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8
-#EXTINF:-1 tvg-id="Mut1mafEBDelBc" tvg-chno="5454" group-title="美国" tvg-logo="",CBS Sports Golazo Network
+#EXTINF:-1 tvg-id="Mut1mafEBDelBc" tvg-chno="5454" group-title="美国" tvg-logo="https://i.imgur.com/eMjutHS.png",CBS Sports Golazo Network
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTINF:-1 tvg-id="BVjIUopeFkeF0s" tvg-chno="5455" group-title="美国" tvg-logo="https://i.imgur.com/q8BENJg.png",CBS Sports HQ
 https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
@@ -12185,7 +12185,7 @@ https://pb-p82n52ztxtyz8.akamaized.net/PickleballTV.m3u8
 https://toy.vcdn.fyi/placid/index.m3u8
 #EXTINF:-1 tvg-id="f3r1wPE0Kg64bZ" tvg-chno="6093" group-title="美国" tvg-logo="https://i.imgur.com/T0V90Lz.png",pocket.watch
 https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
-#EXTINF:-1 tvg-id="vffrjcRyojS9JW" tvg-chno="6094" group-title="美国" tvg-logo="https://i.imgur.com/GEbRABE.png",Pokémon
+#EXTINF:-1 tvg-id="vffrjcRyojS9JW" tvg-chno="6094" group-title="美国" tvg-logo="",Pokémon
 https://amg01927-amg01927c3-vizio-us-11299.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="peDShGqsLJPflR" tvg-chno="6095" group-title="美国" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6bfca5e-58fe-4ed4-a87d-5e2ccde7f085/Logo_Art_-_Popular_Science_Dark_Backgrounds.png",Popular Science
 https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8

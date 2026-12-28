@@ -437,7 +437,7 @@ https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="VXgZWR9GlvTCmv" tvg-chno="219" group-title="俄罗斯" tvg-logo="https://i.imgur.com/NNmjD9Z.png",Zvezda Plus
 https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
-#EXTINF:-1 tvg-id="JsbwFfNdUCfjhv" tvg-chno="220" group-title="俄罗斯" tvg-logo="https://i.imgur.com/U3TC4yz.png",Кино 1 International
+#EXTINF:-1 tvg-id="JsbwFfNdUCfjhv" tvg-chno="220" group-title="俄罗斯" tvg-logo="",Кино 1 International
 https://autopilot.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="7gbCv4uxxssFoR" tvg-chno="221" group-title="俄罗斯" tvg-logo="",Мир +7
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8

@@ -303,7 +303,7 @@ https://live.gideo.video/americateve2/master.m3u8
 https://d1i40wgstaij6f.cloudfront.net/webvtt/v1/18584c3f3a2a4df8/88886062/master.m3u8
 #EXTINF:-1 tvg-id="50BgEa7NMm2duG" tvg-chno="152" group-title="美国" tvg-logo="https://i.imgur.com/prMkTsZ.png",America's Test Kitchen
 https://amg01420-americastestkitchen-amg01420c1-vizio-us-887.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-americastestkitchen-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="bEPmjBfnKEFfXC" tvg-chno="153" group-title="美国" tvg-logo="",America's Voice
+#EXTINF:-1 tvg-id="bEPmjBfnKEFfXC" tvg-chno="153" group-title="美国" tvg-logo="https://i.imgur.com/C4w0eYC.png",America's Voice
 https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
 #EXTINF:-1 tvg-id="TOEtR7pVRvRiqC" tvg-chno="154" group-title="美国" tvg-logo="",American Crimes
 https://pb-kdyzf3w51y7oz.akamaized.net/master.m3u8
@@ -617,7 +617,7 @@ https://dai.google.com/linear/hls/pa/event/K_2aA7OVRTacJJli1oSi8w/stream/42e4ec1
 https://lineup.cbsivideo.com/playout/8796731e-7ce7-4bcf-bb04-41ef5a969c62/master.m3u8
 #EXTINF:-1 tvg-id="gMvhUHM2PFj32S" tvg-chno="309" group-title="美国" tvg-logo="https://i.imgur.com/0e1kSGX.png",CBS News Sacramento
 https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8
-#EXTINF:-1 tvg-id="Mut1mafEBDelBc" tvg-chno="310" group-title="美国" tvg-logo="",CBS Sports Golazo Network
+#EXTINF:-1 tvg-id="Mut1mafEBDelBc" tvg-chno="310" group-title="美国" tvg-logo="https://i.imgur.com/eMjutHS.png",CBS Sports Golazo Network
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTINF:-1 tvg-id="BVjIUopeFkeF0s" tvg-chno="311" group-title="美国" tvg-logo="https://i.imgur.com/q8BENJg.png",CBS Sports HQ
 https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
@@ -1897,7 +1897,7 @@ https://pb-p82n52ztxtyz8.akamaized.net/PickleballTV.m3u8
 https://toy.vcdn.fyi/placid/index.m3u8
 #EXTINF:-1 tvg-id="f3r1wPE0Kg64bZ" tvg-chno="949" group-title="美国" tvg-logo="https://i.imgur.com/T0V90Lz.png",pocket.watch
 https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
-#EXTINF:-1 tvg-id="vffrjcRyojS9JW" tvg-chno="950" group-title="美国" tvg-logo="https://i.imgur.com/GEbRABE.png",Pokémon
+#EXTINF:-1 tvg-id="vffrjcRyojS9JW" tvg-chno="950" group-title="美国" tvg-logo="",Pokémon
 https://amg01927-amg01927c3-vizio-us-11299.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="peDShGqsLJPflR" tvg-chno="951" group-title="美国" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6bfca5e-58fe-4ed4-a87d-5e2ccde7f085/Logo_Art_-_Popular_Science_Dark_Backgrounds.png",Popular Science
 https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8

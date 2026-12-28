@@ -1113,7 +1113,7 @@ https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286f
 https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8
 #EXTINF:-1 tvg-id="6AYObDCpHjAFK9" tvg-chno="557" group-title="新闻·北美" tvg-logo="",ADN 40
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
-#EXTINF:-1 tvg-id="bEPmjBfnKEFfXC" tvg-chno="558" group-title="新闻·北美" tvg-logo="",America's Voice
+#EXTINF:-1 tvg-id="bEPmjBfnKEFfXC" tvg-chno="558" group-title="新闻·北美" tvg-logo="https://i.imgur.com/C4w0eYC.png",America's Voice
 https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
 #EXTINF:-1 tvg-id="sakDoxm67YrysO" tvg-chno="559" group-title="新闻·北美" tvg-logo="https://i.imgur.com/KXdvPum.png",Amu TV
 https://jmc-live.ercdn.net/amutv/amutv.m3u8
@@ -1487,7 +1487,7 @@ https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/
 https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8
 #EXTINF:-1 tvg-id="tvm8YPiEknLHQu" tvg-chno="744" group-title="体育·美式橄榄球" tvg-logo="https://i.imgur.com/mPGtwAP.png",NFL Channel
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
-#EXTINF:-1 tvg-id="Mut1mafEBDelBc" tvg-chno="745" group-title="体育·足球" tvg-logo="",CBS Sports Golazo Network
+#EXTINF:-1 tvg-id="Mut1mafEBDelBc" tvg-chno="745" group-title="体育·足球" tvg-logo="https://i.imgur.com/eMjutHS.png",CBS Sports Golazo Network
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTINF:-1 tvg-id="buMnowpZSOvaCS" tvg-chno="746" group-title="体育·足球" tvg-logo="",FIFA+ United States
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -2131,7 +2131,7 @@ https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="gELbUwheaDhRt3" tvg-chno="1066" group-title="电影·欧洲" tvg-logo="",wedo movies
 https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-id="JsbwFfNdUCfjhv" tvg-chno="1067" group-title="电影·欧洲" tvg-logo="https://i.imgur.com/U3TC4yz.png",Кино 1 International
+#EXTINF:-1 tvg-id="JsbwFfNdUCfjhv" tvg-chno="1067" group-title="电影·欧洲" tvg-logo="",Кино 1 International
 https://autopilot.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="lcQDr83GGlzSBu" tvg-chno="1068" group-title="电影·北美" tvg-logo="https://i.imgur.com/iSVnzR1.png",24 Hour Free Movies
 https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
@@ -4123,7 +4123,7 @@ https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/citynmb/G2044_002/playlist.m3u8
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_009/playlist.m3u8
 #EXTINF:-1 tvg-id="PXe05XrFV8aWeE" tvg-chno="2062" group-title="议会" tvg-logo="https://i.imgur.com/8BG31QL.png",Olelo 54
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_012/playlist.m3u8
-#EXTINF:-1 tvg-id="EU0vQUFqUH2wCU" tvg-chno="2063" group-title="议会" tvg-logo="",Ontario Parliamentary Network
+#EXTINF:-1 tvg-id="EU0vQUFqUH2wCU" tvg-chno="2063" group-title="议会" tvg-logo="https://i.imgur.com/n24MrsX.png",Ontario Parliamentary Network
 https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 #EXTINF:-1 tvg-id="VZPY6lzCUebW62" tvg-chno="2064" group-title="议会" tvg-logo="https://i.imgur.com/hyPTfxA.png",Orange Government Access TV
 https://livestream.telvue.com/ogat1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
@@ -9473,7 +9473,7 @@ https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 https://streamer12.vdn.dstreamone.net/carishowtime/showtime/chunks.m3u8
 #EXTINF:-1 tvg-id="2oJjCwCHs6jIyR" tvg-chno="4737" group-title="综合·北美" tvg-logo="",ICI Montreal
 https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
-#EXTINF:-1 tvg-id="qTBBfgVQPSWPrA" tvg-chno="4738" group-title="综合·北美" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",Ici Radio-Canada Télé
+#EXTINF:-1 tvg-id="qTBBfgVQPSWPrA" tvg-chno="4738" group-title="综合·北美" tvg-logo="",Ici Radio-Canada Télé
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 #EXTINF:-1 tvg-id="w1gxGK7i1Tu1x2" tvg-chno="4739" group-title="综合·北美" tvg-logo="",Ici Radio-Canada Télé Alberta (CBXFT-DT)
 https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
@@ -10181,7 +10181,7 @@ https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
 #EXTINF:-1 tvg-id="jGyvvOdQNwPbIz" tvg-chno="5091" group-title="综合·南美" tvg-logo="https://i.imgur.com/FeRTDqz.png",Venezolana de Television
 https://cdnbarinas.tvzamora.com/vtv/index.m3u8
-#EXTINF:-1 tvg-id="AmiFkXyyhlLrz0" tvg-chno="5092" group-title="综合·南美" tvg-logo="https://i.imgur.com/9tZae88.png",Veo Televisión
+#EXTINF:-1 tvg-id="AmiFkXyyhlLrz0" tvg-chno="5092" group-title="综合·南美" tvg-logo="",Veo Televisión
 https://movil.ejeserver.com/live/veotv.m3u8
 #EXTINF:-1 tvg-id="baPvUzzfHutjpv" tvg-chno="5093" group-title="综合·南美" tvg-logo="https://i.imgur.com/0bqJksL.png",Vepaco TV
 https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
@@ -11427,7 +11427,7 @@ https://d3shpb2wdlx9qj.cloudfront.net/v1/aenetworks_perform_1/samsungheadend_us/
 https://d2w9b8sam7j3zv.cloudfront.net/v1/pfl_pflmma_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="iK6eKtO1gH6l8a" tvg-chno="5714" group-title="其他·美国 M–R" tvg-logo="",PickleballTV
 https://pb-p82n52ztxtyz8.akamaized.net/PickleballTV.m3u8
-#EXTINF:-1 tvg-id="vffrjcRyojS9JW" tvg-chno="5715" group-title="其他·美国 M–R" tvg-logo="https://i.imgur.com/GEbRABE.png",Pokémon
+#EXTINF:-1 tvg-id="vffrjcRyojS9JW" tvg-chno="5715" group-title="其他·美国 M–R" tvg-logo="",Pokémon
 https://amg01927-amg01927c3-vizio-us-11299.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WFb1z9vaY64KWD" tvg-chno="5716" group-title="其他·美国 M–R" tvg-logo="",Power Rangers
 https://amg00461-eone-amg00461c2-vizio-us-5753.playouts.now.amagi.tv/playlist.m3u8

@@ -15,7 +15,7 @@ https://584097344c1f0.streamlock.net/29/stream/playlist.m3u8
 https://5dbcd1053301e.streamlock.net:4443/farodesantidad/farodesantidad/playlist.m3u8
 #EXTINF:-1 tvg-id="ESeEpgafREEMIe" tvg-chno="8" group-title="波多黎各" tvg-logo="https://i.imgur.com/i2GnQTq.png",La-X
 https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8
-#EXTINF:-1 tvg-id="h80p5q4alwMs4m" tvg-chno="9" group-title="波多黎各" tvg-logo="https://i.imgur.com/0jj9Vx0.png",Master Video
+#EXTINF:-1 tvg-id="h80p5q4alwMs4m" tvg-chno="9" group-title="波多黎各" tvg-logo="",Master Video TV
 https://eco.streams.ovh:8081/mastervideotv/index.m3u8
 #EXTINF:-1 tvg-id="7W5fz3owCOtino" tvg-chno="10" group-title="波多黎各" tvg-logo="",Nueva Vida FM
 https://stream.nuevavidafm.net:3937/live/nuevavidalive.m3u8

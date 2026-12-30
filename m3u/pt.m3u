@@ -41,25 +41,27 @@ https://load-balancer.azotosolutions.com/cdnedge19/smil:live19.smil/playlist.m3u
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
 #EXTINF:-1 tvg-id="F81HsF9auqAWnP" tvg-chno="21" group-title="葡萄牙" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/RTP_Mundo.svg/1920px-RTP_Mundo.svg.png",RTP Mundo
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="f1Qql9BKGeNMZz" tvg-chno="22" group-title="葡萄牙" tvg-logo="https://i.imgur.com/6jNqpTP.png",TV Mana 1
+#EXTINF:-1 tvg-id="zaAkI6WHIrtB9m" tvg-chno="22" group-title="葡萄牙" tvg-logo="",SalvePlay
+https://salveplay.com/envivo/canal.m3u8
+#EXTINF:-1 tvg-id="f1Qql9BKGeNMZz" tvg-chno="23" group-title="葡萄牙" tvg-logo="https://i.imgur.com/6jNqpTP.png",TV Mana 1
 https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="3uF7WRN0kFbgMG" tvg-chno="23" group-title="葡萄牙" tvg-logo="https://i.imgur.com/VYNjVov.png",TV Mana 2
+#EXTINF:-1 tvg-id="3uF7WRN0kFbgMG" tvg-chno="24" group-title="葡萄牙" tvg-logo="https://i.imgur.com/VYNjVov.png",TV Mana 2
 https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="jkn0Y9QQQ5juVa" tvg-chno="24" group-title="葡萄牙" tvg-logo="https://i.imgur.com/AFb712e.png",TV Mana Brasil
+#EXTINF:-1 tvg-id="jkn0Y9QQQ5juVa" tvg-chno="25" group-title="葡萄牙" tvg-logo="https://i.imgur.com/AFb712e.png",TV Mana Brasil
 https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="dwddHqZf8SNFMu" tvg-chno="25" group-title="葡萄牙" tvg-logo="https://i.imgur.com/I66IkCw.png",TV Mana English
+#EXTINF:-1 tvg-id="dwddHqZf8SNFMu" tvg-chno="26" group-title="葡萄牙" tvg-logo="https://i.imgur.com/I66IkCw.png",TV Mana English
 https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="uCIQpHv1Z9YPGJ" tvg-chno="26" group-title="葡萄牙" tvg-logo="https://i.imgur.com/sUlrSwP.png",TV Mana Espanhol
+#EXTINF:-1 tvg-id="uCIQpHv1Z9YPGJ" tvg-chno="27" group-title="葡萄牙" tvg-logo="https://i.imgur.com/sUlrSwP.png",TV Mana Espanhol
 https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="tSl4b1yvIcpNm0" tvg-chno="27" group-title="葡萄牙" tvg-logo="https://i.imgur.com/fACHqmY.png",TV Mana Russkiy
+#EXTINF:-1 tvg-id="tSl4b1yvIcpNm0" tvg-chno="28" group-title="葡萄牙" tvg-logo="https://i.imgur.com/fACHqmY.png",TV Mana Russkiy
 https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="8Zval48r5m3T99" tvg-chno="28" group-title="葡萄牙" tvg-logo="https://i.imgur.com/H9AZgJq.png",TVI
+#EXTINF:-1 tvg-id="8Zval48r5m3T99" tvg-chno="29" group-title="葡萄牙" tvg-logo="https://i.imgur.com/H9AZgJq.png",TVI
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-#EXTINF:-1 tvg-id="5NRBrsFyvfZbSZ" tvg-chno="29" group-title="葡萄牙" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png",TVI Ficcao
+#EXTINF:-1 tvg-id="5NRBrsFyvfZbSZ" tvg-chno="30" group-title="葡萄牙" tvg-logo="https://cdn.iol.pt/img/logostvi/branco/tvificcao.png",TVI Ficcao
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
-#EXTINF:-1 tvg-id="tGv4j2p1NLefx4" tvg-chno="30" group-title="葡萄牙" tvg-logo="https://i.imgur.com/C9rxqA5.png",TVI Reality
+#EXTINF:-1 tvg-id="tGv4j2p1NLefx4" tvg-chno="31" group-title="葡萄牙" tvg-logo="https://i.imgur.com/C9rxqA5.png",TVI Reality
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.m3u8
-#EXTINF:-1 tvg-id="T3Gkrq05ByAYXs" tvg-chno="31" group-title="葡萄牙" tvg-logo="https://i.imgur.com/HHHCHCT.png",V+ TVI
+#EXTINF:-1 tvg-id="T3Gkrq05ByAYXs" tvg-chno="32" group-title="葡萄牙" tvg-logo="https://i.imgur.com/HHHCHCT.png",V+ TVI
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
-#EXTINF:-1 tvg-id="cN3NlbsB40rgyy" tvg-chno="32" group-title="葡萄牙" tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png",Way TV
+#EXTINF:-1 tvg-id="cN3NlbsB40rgyy" tvg-chno="33" group-title="葡萄牙" tvg-logo="https://i.ibb.co/gdpvKpS/cropped-Asset-1.png",Way TV
 https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8

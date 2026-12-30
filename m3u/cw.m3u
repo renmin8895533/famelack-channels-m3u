@@ -1,7 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="82MILM604jQBn0" tvg-chno="1" group-title="库拉索" tvg-logo="https://i.imgur.com/7cVkllH.png",Bonce TV
-https://seswa.bonce.tv/hls/bonceswa.m3u8
-#EXTINF:-1 tvg-id="v93ebn16BuTtbK" tvg-chno="2" group-title="库拉索" tvg-logo="https://i.imgur.com/yYAW34T.png",Hype Radio TV
+#EXTINF:-1 tvg-id="v93ebn16BuTtbK" tvg-chno="1" group-title="库拉索" tvg-logo="https://i.imgur.com/yYAW34T.png",Hype Radio TV
 https://stream.hyperadio.nl/tv/master.m3u8
-#EXTINF:-1 tvg-id="tPLF3mRJvdIAUq" tvg-chno="3" group-title="库拉索" tvg-logo="https://i.imgur.com/CD1PffA.png",VAM TV
+#EXTINF:-1 tvg-id="tPLF3mRJvdIAUq" tvg-chno="2" group-title="库拉索" tvg-logo="https://i.imgur.com/CD1PffA.png",VAM TV
 https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8

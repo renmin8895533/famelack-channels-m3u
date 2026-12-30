@@ -29,169 +29,135 @@ https://stream.carubantv.id/hls/0/stream.m3u8
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-id="iHcfV4gwyUQYof" tvg-chno="15" group-title="印度尼西亚" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501416_tvchannels_v1.jpg",Dens Food Channel
 https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
-#EXTINF:-1 tvg-id="baEpAaJEKajwBU" tvg-chno="16" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/4Khyyfh.png",Dhoho TV
-https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="hyCTO5BIpsuj6K" tvg-chno="17" group-title="印度尼西亚" tvg-logo="https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png",DMI TV
+#EXTINF:-1 tvg-id="hyCTO5BIpsuj6K" tvg-chno="16" group-title="印度尼西亚" tvg-logo="https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png",DMI TV
 https://tvstreamcast.com/tawaftv.m3u8
-#EXTINF:-1 tvg-id="KTv1lAQngiwpQF" tvg-chno="18" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/Logo_DTVI.png",dTVi
-https://e.siar.us/live/dtvi.m3u8
-#EXTINF:-1 tvg-id="QsUhnT0pi51wcj" tvg-chno="19" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/B4JW54M.png",Duta TV
-https://dutatv.siar.us/dutatv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="swg1noloxNDS5D" tvg-chno="20" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/KMEf0Cc.png",Ficom Channel
-https://v3.siar.us/ficomchannel/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Hae4Rh59QFhZLW" tvg-chno="21" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/Gg6OcGT.png",I Am Channel
-https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8
-#EXTINF:-1 tvg-id="4XTEtIon4adh6d" tvg-chno="22" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/192wiS1.png",Indonesiana.TV
+#EXTINF:-1 tvg-id="Eg0R1qmDu85lEs" tvg-chno="17" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/iYTimXh.png",Efarina TV
+https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
+#EXTINF:-1 tvg-id="4XTEtIon4adh6d" tvg-chno="18" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/192wiS1.png",Indonesiana.TV
 https://tvstreamcast.com/indonesiana.m3u8
-#EXTINF:-1 tvg-id="AwWVoTg8nnvs2w" tvg-chno="23" group-title="印度尼西亚" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png",Jambi TV
+#EXTINF:-1 tvg-id="AwWVoTg8nnvs2w" tvg-chno="19" group-title="印度尼西亚" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png",Jambi TV
 https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
-#EXTINF:-1 tvg-id="oSWD42bHwHKlIE" tvg-chno="24" group-title="印度尼西亚" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/40/Jogjatvnew.png",Jogja TV
-https://stream.jogjatv.co.id/jtvlive/stream/index.m3u8
-#EXTINF:-1 tvg-id="0xr9dDKplwszmy" tvg-chno="25" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/B5YiUIP.png",Kids TV
-https://origin5.mediacdn.ru/live/kidstv/index.m3u8
-#EXTINF:-1 tvg-id="Ootv8lcMdtj5Da" tvg-chno="26" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png",Kilisuci TV
+#EXTINF:-1 tvg-id="Ootv8lcMdtj5Da" tvg-chno="20" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png",Kilisuci TV
 https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
-#EXTINF:-1 tvg-id="0KL7HXYYAtsJlk" tvg-chno="27" group-title="印度尼西亚" tvg-logo="https://lingkartv.com/assets/img/logo-square.png",Lingkar TV
+#EXTINF:-1 tvg-id="0KL7HXYYAtsJlk" tvg-chno="21" group-title="印度尼西亚" tvg-logo="https://lingkartv.com/assets/img/logo-square.png",Lingkar TV
 https://lingkartv.my.id/hls/lingkartv.m3u8
-#EXTINF:-1 tvg-id="76VjihbmJOrWcW" tvg-chno="28" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/8aonQ0v.png",Madani TV
-https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ayjkn7ZDTaMfjh" tvg-chno="29" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/tfJo0SO.png",Magna Channel
+#EXTINF:-1 tvg-id="ayjkn7ZDTaMfjh" tvg-chno="22" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/tfJo0SO.png",Magna Channel
 https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="VYzPIJkb2iBgYd" tvg-chno="30" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/MYU7dsZ.png",MGSTV
-https://mgstv.siar.us/live/mgstv.m3u8
-#EXTINF:-1 tvg-id="tbxK2dQgHC237S" tvg-chno="31" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/mM9zapJ.png",Moji
+#EXTINF:-1 tvg-id="tbxK2dQgHC237S" tvg-chno="23" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/mM9zapJ.png",Moji
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
-#EXTINF:-1 tvg-id="AL5enZ9zRbuM0T" tvg-chno="32" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/d8dQo6E.png",MQTV
+#EXTINF:-1 tvg-id="AL5enZ9zRbuM0T" tvg-chno="24" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/d8dQo6E.png",MQTV
 https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
-#EXTINF:-1 tvg-id="L5BvWuf8rlqBr4" tvg-chno="33" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/OUPGCWG.png",Music Information Channel
+#EXTINF:-1 tvg-id="L5BvWuf8rlqBr4" tvg-chno="25" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/OUPGCWG.png",Music Information Channel
 https://mic.siar.us/mic/live/mic.m3u8
-#EXTINF:-1 tvg-id="ZAMsD9HhaPz9Bn" tvg-chno="34" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/viun5hj.png",Nusantara TV
-https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="WBUDfuwdrsRZbo" tvg-chno="35" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/mldv8Sf.png",PKTV
+#EXTINF:-1 tvg-id="WBUDfuwdrsRZbo" tvg-chno="26" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/mldv8Sf.png",PKTV
 https://streaming.id18.tunnel.my.id/hls/stream.m3u8
-#EXTINF:-1 tvg-id="ggkBalQqNc86oy" tvg-chno="36" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/0TqABCL.png",Puja TV Aceh
+#EXTINF:-1 tvg-id="ggkBalQqNc86oy" tvg-chno="27" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/0TqABCL.png",Puja TV Aceh
 https://pujatv.siar.us/live/pujatv.m3u8
-#EXTINF:-1 tvg-id="Ha2zWLoq5d13uY" tvg-chno="37" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png",Radar Lampung TV
-https://www.streaming.radartv.co.id/hls/test.m3u8
-#EXTINF:-1 tvg-id="3v2UZx2WqrnRDM" tvg-chno="38" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/Logo_Radar_Tasikmalaya_TV.png",Radar Tasikmalaya TV
-https://v2.siar.us/radartasikmalaya/live/playlist.m3u8
-#EXTINF:-1 tvg-id="VC5E0MneSZlKkr" tvg-chno="39" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/dlsv1sl.png",Rajawali TV
+#EXTINF:-1 tvg-id="VC5E0MneSZlKkr" tvg-chno="28" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/dlsv1sl.png",Rajawali TV
 https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
-#EXTINF:-1 tvg-id="2osdXOCanj9JNQ" tvg-chno="40" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/CyIlt0y.png",RCTV
+#EXTINF:-1 tvg-id="2osdXOCanj9JNQ" tvg-chno="29" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/CyIlt0y.png",RCTV
 https://v10.siar.us/rctv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="FbrCzMwlpQjYEF" tvg-chno="41" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/XwCeHlC.png",Rodja TV
+#EXTINF:-1 tvg-id="FbrCzMwlpQjYEF" tvg-chno="30" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/XwCeHlC.png",Rodja TV
 https://rodjatv.com/rodjatv/live.m3u8
-#EXTINF:-1 tvg-id="SM5dGWTEmeAMrT" tvg-chno="42" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/00Ifzgo.png",Salam TV
+#EXTINF:-1 tvg-id="SM5dGWTEmeAMrT" tvg-chno="31" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/00Ifzgo.png",Salam TV
 https://live.salamtelevisi.com/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="qWijccdHGumaJp" tvg-chno="43" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png",Salira TV
+#EXTINF:-1 tvg-id="qWijccdHGumaJp" tvg-chno="32" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png",Salira TV
 https://live.salira.tv:3870/stream/play.m3u8
-#EXTINF:-1 tvg-id="Cx1Butu3HjYB81" tvg-chno="44" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/8cFJa8G.png",Sampit TV
-https://sampit-tv.siar.us/live/sampit-tv.m3u8
-#EXTINF:-1 tvg-id="4WttbEI2P66IMh" tvg-chno="45" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/4rTNT8F.png",Sangaji TV
+#EXTINF:-1 tvg-id="4WttbEI2P66IMh" tvg-chno="33" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/4rTNT8F.png",Sangaji TV
 https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
-#EXTINF:-1 tvg-id="2XkFMpRoLYu9Ma" tvg-chno="46" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/id/c/ce/Logo_Selaparang_TV.png",Selaparang TV
-https://selaparangtv.siar.us/live/selaparangtv.m3u8
-#EXTINF:-1 tvg-id="pJu6TwMXSbyJfF" tvg-chno="47" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png",SMTV
+#EXTINF:-1 tvg-id="pJu6TwMXSbyJfF" tvg-chno="34" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png",SMTV
 https://e.siar.us/live/smtv.m3u8
-#EXTINF:-1 tvg-id="0cfFq7pSzUjjN2" tvg-chno="48" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/id/7/75/SriwijayaTV_2014.png",Sriwijaya TV
-https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
-#EXTINF:-1 tvg-id="ig8Heof5b0HbF8" tvg-chno="49" group-title="印度尼西亚" tvg-logo="",Stara TV Bandung
+#EXTINF:-1 tvg-id="ig8Heof5b0HbF8" tvg-chno="35" group-title="印度尼西亚" tvg-logo="",Stara TV Bandung
 https://bandung.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="KbDB4QEpUzNUxH" tvg-chno="50" group-title="印度尼西亚" tvg-logo="",Stara TV Bojonegoro
+#EXTINF:-1 tvg-id="KbDB4QEpUzNUxH" tvg-chno="36" group-title="印度尼西亚" tvg-logo="",Stara TV Bojonegoro
 https://bojonegoro.staratv.id/hls/stream.m3u8
-#EXTINF:-1 tvg-id="wQh13Um5b8b6uA" tvg-chno="51" group-title="印度尼西亚" tvg-logo="",Stara TV Cianjur
+#EXTINF:-1 tvg-id="wQh13Um5b8b6uA" tvg-chno="37" group-title="印度尼西亚" tvg-logo="",Stara TV Cianjur
 https://cianjur.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="ZoNXvmHxoV9FP6" tvg-chno="52" group-title="印度尼西亚" tvg-logo="",Stara TV Jakarta
+#EXTINF:-1 tvg-id="ZoNXvmHxoV9FP6" tvg-chno="38" group-title="印度尼西亚" tvg-logo="",Stara TV Jakarta
 https://jakarta.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="2p68S1VfZNBPKr" tvg-chno="53" group-title="印度尼西亚" tvg-logo="",Stara TV Malang
+#EXTINF:-1 tvg-id="2p68S1VfZNBPKr" tvg-chno="39" group-title="印度尼西亚" tvg-logo="",Stara TV Malang
 https://malang.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="VlTqmmCrkrzowb" tvg-chno="54" group-title="印度尼西亚" tvg-logo="",Stara TV Parahyangan
+#EXTINF:-1 tvg-id="VlTqmmCrkrzowb" tvg-chno="40" group-title="印度尼西亚" tvg-logo="",Stara TV Parahyangan
 https://parahyangan.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="JQzmFk2NU8wzUf" tvg-chno="55" group-title="印度尼西亚" tvg-logo="",Stara TV Sumedang & Majalengka
+#EXTINF:-1 tvg-id="JQzmFk2NU8wzUf" tvg-chno="41" group-title="印度尼西亚" tvg-logo="",Stara TV Sumedang & Majalengka
 https://stream.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="8hJ23CyupQeWvg" tvg-chno="56" group-title="印度尼西亚" tvg-logo="",Suara Surabaya Visual Radio
+#EXTINF:-1 tvg-id="8hJ23CyupQeWvg" tvg-chno="42" group-title="印度尼西亚" tvg-logo="",Suara Surabaya Visual Radio
 https://ssfm.siar.us/ssfm/live/playlist.m3u8
-#EXTINF:-1 tvg-id="ElMOzKMmZlOwFg" tvg-chno="57" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/CKoxcWL.png",Surau TV
+#EXTINF:-1 tvg-id="ElMOzKMmZlOwFg" tvg-chno="43" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/CKoxcWL.png",Surau TV
 https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
-#EXTINF:-1 tvg-id="DoFmcYHnbbjDFG" tvg-chno="58" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/1f0EC7t.png",TATV
-https://v2.siar.us/tatv/live.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="x4lyf4pNwLJhfT" tvg-chno="59" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/jAAPgpV.png",The Indonesia Channel
+#EXTINF:-1 tvg-id="x4lyf4pNwLJhfT" tvg-chno="44" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/jAAPgpV.png",The Indonesia Channel
 https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
-#EXTINF:-1 tvg-id="MldkU5TeMLyeQs" tvg-chno="60" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png",TV 9 Nusantara
+#EXTINF:-1 tvg-id="MldkU5TeMLyeQs" tvg-chno="45" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png",TV 9 Nusantara
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
-#EXTINF:-1 tvg-id="Pu17TwY3OoDiLo" tvg-chno="61" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/id/d/d0/TvMu.png",TV Mu
-https://e.siar.us/live/tvmu.m3u8
-#EXTINF:-1 tvg-id="Q5bB6xe7tPE7vf" tvg-chno="62" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/2YhDH98.png",TV Tabalong
+#EXTINF:-1 tvg-id="Q5bB6xe7tPE7vf" tvg-chno="46" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/2YhDH98.png",TV Tabalong
 https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
-#EXTINF:-1 tvg-id="kdo7FgfMM2HTEd" tvg-chno="63" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png",tvOne
+#EXTINF:-1 tvg-id="kdo7FgfMM2HTEd" tvg-chno="47" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png",tvOne
 https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
-#EXTINF:-1 tvg-id="ItdiUzCLxUhI0G" tvg-chno="64" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",TVRI
+#EXTINF:-1 tvg-id="ItdiUzCLxUhI0G" tvg-chno="48" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png",TVRI
 https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
-#EXTINF:-1 tvg-id="XJ4dEYCzTYDhWM" tvg-chno="65" group-title="印度尼西亚" tvg-logo="",TVRI Aceh
+#EXTINF:-1 tvg-id="XJ4dEYCzTYDhWM" tvg-chno="49" group-title="印度尼西亚" tvg-logo="",TVRI Aceh
 https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8
-#EXTINF:-1 tvg-id="F0wNTAcxVnBo4B" tvg-chno="66" group-title="印度尼西亚" tvg-logo="",TVRI Bali
+#EXTINF:-1 tvg-id="F0wNTAcxVnBo4B" tvg-chno="50" group-title="印度尼西亚" tvg-logo="",TVRI Bali
 https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8
-#EXTINF:-1 tvg-id="sN4o2leEYvu2mV" tvg-chno="67" group-title="印度尼西亚" tvg-logo="",TVRI Bangka Belitung
+#EXTINF:-1 tvg-id="sN4o2leEYvu2mV" tvg-chno="51" group-title="印度尼西亚" tvg-logo="",TVRI Bangka Belitung
 https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8
-#EXTINF:-1 tvg-id="Wl58rN1gU5bK4Q" tvg-chno="68" group-title="印度尼西亚" tvg-logo="",TVRI Bengkulu
+#EXTINF:-1 tvg-id="Wl58rN1gU5bK4Q" tvg-chno="52" group-title="印度尼西亚" tvg-logo="",TVRI Bengkulu
 https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8
-#EXTINF:-1 tvg-id="4rgiWj82tXQkHf" tvg-chno="69" group-title="印度尼西亚" tvg-logo="",TVRI Gorontalo
+#EXTINF:-1 tvg-id="4rgiWj82tXQkHf" tvg-chno="53" group-title="印度尼西亚" tvg-logo="",TVRI Gorontalo
 https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8
-#EXTINF:-1 tvg-id="tK8jLP45RZVKpL" tvg-chno="70" group-title="印度尼西亚" tvg-logo="",TVRI Jakarta
+#EXTINF:-1 tvg-id="tK8jLP45RZVKpL" tvg-chno="54" group-title="印度尼西亚" tvg-logo="",TVRI Jakarta
 https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8
-#EXTINF:-1 tvg-id="NaUc6ArGQbtf0k" tvg-chno="71" group-title="印度尼西亚" tvg-logo="",TVRI Jambi
+#EXTINF:-1 tvg-id="NaUc6ArGQbtf0k" tvg-chno="55" group-title="印度尼西亚" tvg-logo="",TVRI Jambi
 https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8
-#EXTINF:-1 tvg-id="tNmidmZ11402xS" tvg-chno="72" group-title="印度尼西亚" tvg-logo="",TVRI Jawa Barat
+#EXTINF:-1 tvg-id="tNmidmZ11402xS" tvg-chno="56" group-title="印度尼西亚" tvg-logo="",TVRI Jawa Barat
 https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8
-#EXTINF:-1 tvg-id="sSY5aRAP59glcD" tvg-chno="73" group-title="印度尼西亚" tvg-logo="",TVRI Jawa Tengah
+#EXTINF:-1 tvg-id="sSY5aRAP59glcD" tvg-chno="57" group-title="印度尼西亚" tvg-logo="",TVRI Jawa Tengah
 https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8
-#EXTINF:-1 tvg-id="Hch4jnCIdQX0Fi" tvg-chno="74" group-title="印度尼西亚" tvg-logo="",TVRI Jawa Timur
+#EXTINF:-1 tvg-id="Hch4jnCIdQX0Fi" tvg-chno="58" group-title="印度尼西亚" tvg-logo="",TVRI Jawa Timur
 https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8
-#EXTINF:-1 tvg-id="mdPE8daQzbZFSj" tvg-chno="75" group-title="印度尼西亚" tvg-logo="",TVRI Kalimantan Barat
+#EXTINF:-1 tvg-id="mdPE8daQzbZFSj" tvg-chno="59" group-title="印度尼西亚" tvg-logo="",TVRI Kalimantan Barat
 https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8
-#EXTINF:-1 tvg-id="V9RgtBNmc3nzI5" tvg-chno="76" group-title="印度尼西亚" tvg-logo="",TVRI Kalimantan Selatan
+#EXTINF:-1 tvg-id="V9RgtBNmc3nzI5" tvg-chno="60" group-title="印度尼西亚" tvg-logo="",TVRI Kalimantan Selatan
 https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8
-#EXTINF:-1 tvg-id="YJ98rmQV21LGlF" tvg-chno="77" group-title="印度尼西亚" tvg-logo="",TVRI Kalimantan Tengah
+#EXTINF:-1 tvg-id="YJ98rmQV21LGlF" tvg-chno="61" group-title="印度尼西亚" tvg-logo="",TVRI Kalimantan Tengah
 https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8
-#EXTINF:-1 tvg-id="UZtbdlM4AtLRh4" tvg-chno="78" group-title="印度尼西亚" tvg-logo="",TVRI Kalimantan Timur
+#EXTINF:-1 tvg-id="UZtbdlM4AtLRh4" tvg-chno="62" group-title="印度尼西亚" tvg-logo="",TVRI Kalimantan Timur
 https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8
-#EXTINF:-1 tvg-id="aKhPxO0qIJnOmB" tvg-chno="79" group-title="印度尼西亚" tvg-logo="",TVRI Lampung
+#EXTINF:-1 tvg-id="aKhPxO0qIJnOmB" tvg-chno="63" group-title="印度尼西亚" tvg-logo="",TVRI Lampung
 https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8
-#EXTINF:-1 tvg-id="xAe3wKMPLdjB8T" tvg-chno="80" group-title="印度尼西亚" tvg-logo="",TVRI Maluku
+#EXTINF:-1 tvg-id="xAe3wKMPLdjB8T" tvg-chno="64" group-title="印度尼西亚" tvg-logo="",TVRI Maluku
 https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8
-#EXTINF:-1 tvg-id="4lgXnmhGxV9Mm5" tvg-chno="81" group-title="印度尼西亚" tvg-logo="",TVRI North Sulawesi
+#EXTINF:-1 tvg-id="4lgXnmhGxV9Mm5" tvg-chno="65" group-title="印度尼西亚" tvg-logo="",TVRI North Sulawesi
 https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8
-#EXTINF:-1 tvg-id="IFuLYd1zf8pEZM" tvg-chno="82" group-title="印度尼西亚" tvg-logo="",TVRI North Sumatra
+#EXTINF:-1 tvg-id="IFuLYd1zf8pEZM" tvg-chno="66" group-title="印度尼西亚" tvg-logo="",TVRI North Sumatra
 https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8
-#EXTINF:-1 tvg-id="cfLATw44Elyjwj" tvg-chno="83" group-title="印度尼西亚" tvg-logo="",TVRI Nusa Tenggara Barat
+#EXTINF:-1 tvg-id="cfLATw44Elyjwj" tvg-chno="67" group-title="印度尼西亚" tvg-logo="",TVRI Nusa Tenggara Barat
 https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8
-#EXTINF:-1 tvg-id="UeJJoisyDzx5D1" tvg-chno="84" group-title="印度尼西亚" tvg-logo="",TVRI Nusa Tenggara Timur
+#EXTINF:-1 tvg-id="UeJJoisyDzx5D1" tvg-chno="68" group-title="印度尼西亚" tvg-logo="",TVRI Nusa Tenggara Timur
 https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8
-#EXTINF:-1 tvg-id="cOrygxH7QFbjGa" tvg-chno="85" group-title="印度尼西亚" tvg-logo="",TVRI Papua
+#EXTINF:-1 tvg-id="cOrygxH7QFbjGa" tvg-chno="69" group-title="印度尼西亚" tvg-logo="",TVRI Papua
 https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8
-#EXTINF:-1 tvg-id="MehwfGmaYpHRPe" tvg-chno="86" group-title="印度尼西亚" tvg-logo="",TVRI Riau
+#EXTINF:-1 tvg-id="MehwfGmaYpHRPe" tvg-chno="70" group-title="印度尼西亚" tvg-logo="",TVRI Riau
 https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8
-#EXTINF:-1 tvg-id="cSiW0KDziigtPl" tvg-chno="87" group-title="印度尼西亚" tvg-logo="",TVRI Sulawesi Barat
+#EXTINF:-1 tvg-id="cSiW0KDziigtPl" tvg-chno="71" group-title="印度尼西亚" tvg-logo="",TVRI Sulawesi Barat
 https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8
-#EXTINF:-1 tvg-id="5BD8NXhLlxGRfy" tvg-chno="88" group-title="印度尼西亚" tvg-logo="",TVRI Sulawesi Selatan
+#EXTINF:-1 tvg-id="5BD8NXhLlxGRfy" tvg-chno="72" group-title="印度尼西亚" tvg-logo="",TVRI Sulawesi Selatan
 https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8
-#EXTINF:-1 tvg-id="TDtA1ok3J1ZDYf" tvg-chno="89" group-title="印度尼西亚" tvg-logo="",TVRI Sulawesi Tengah
+#EXTINF:-1 tvg-id="TDtA1ok3J1ZDYf" tvg-chno="73" group-title="印度尼西亚" tvg-logo="",TVRI Sulawesi Tengah
 https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8
-#EXTINF:-1 tvg-id="Z3T1pXv7DuaEVH" tvg-chno="90" group-title="印度尼西亚" tvg-logo="",TVRI Sulawesi Tenggara
+#EXTINF:-1 tvg-id="Z3T1pXv7DuaEVH" tvg-chno="74" group-title="印度尼西亚" tvg-logo="",TVRI Sulawesi Tenggara
 https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8
-#EXTINF:-1 tvg-id="X4H5Pu8n7KzSfo" tvg-chno="91" group-title="印度尼西亚" tvg-logo="",TVRI Sumatera Barat
+#EXTINF:-1 tvg-id="X4H5Pu8n7KzSfo" tvg-chno="75" group-title="印度尼西亚" tvg-logo="",TVRI Sumatera Barat
 https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8
-#EXTINF:-1 tvg-id="OiwSD38h5Rq2nc" tvg-chno="92" group-title="印度尼西亚" tvg-logo="",TVRI Sumatera Selatan
+#EXTINF:-1 tvg-id="OiwSD38h5Rq2nc" tvg-chno="76" group-title="印度尼西亚" tvg-logo="",TVRI Sumatera Selatan
 https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8
-#EXTINF:-1 tvg-id="m5b5e8rYhGOpbt" tvg-chno="93" group-title="印度尼西亚" tvg-logo="",TVRI West Papua
+#EXTINF:-1 tvg-id="m5b5e8rYhGOpbt" tvg-chno="77" group-title="印度尼西亚" tvg-logo="",TVRI West Papua
 https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8
-#EXTINF:-1 tvg-id="LOyzBz4raU7KUo" tvg-chno="94" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRIWorld.png/960px-TVRIWorld.png",TVRI World
+#EXTINF:-1 tvg-id="LOyzBz4raU7KUo" tvg-chno="78" group-title="印度尼西亚" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/TVRIWorld.png/960px-TVRIWorld.png",TVRI World
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
-#EXTINF:-1 tvg-id="UM1CVLiIjzrIdV" tvg-chno="95" group-title="印度尼西亚" tvg-logo="",TVRI Yogyakarta
+#EXTINF:-1 tvg-id="UM1CVLiIjzrIdV" tvg-chno="79" group-title="印度尼西亚" tvg-logo="",TVRI Yogyakarta
 https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
-#EXTINF:-1 tvg-id="g5xZd9yme6tjFT" tvg-chno="96" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/qxkb0cy.png",U Channel
+#EXTINF:-1 tvg-id="g5xZd9yme6tjFT" tvg-chno="80" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/qxkb0cy.png",U Channel
 https://srs.u-channel.tv/live/uchannel-tv.m3u8
-#EXTINF:-1 tvg-id="SlDXX35NImvk2c" tvg-chno="97" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/iEKDH26.png",UGTV
+#EXTINF:-1 tvg-id="SlDXX35NImvk2c" tvg-chno="81" group-title="印度尼西亚" tvg-logo="https://i.imgur.com/iEKDH26.png",UGTV
 https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
-#EXTINF:-1 tvg-id="1lNNrVKg7dpBUl" tvg-chno="98" group-title="印度尼西亚" tvg-logo="https://hosting.renderforestsites.com/35126779/1657983/media/3ed50b4273b16759c16450206bec0196.png",YOY International
-https://gist.githubusercontent.com/iptvonlinetv/8a6b2f12e5e968537378f1245cea02c9/raw/78bf84476f8e24cc8ea9d5ac24855078c61b18db/udp305.575.530:3030.m3u8

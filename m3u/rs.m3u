@@ -25,19 +25,21 @@ https://tv.rtvnp.rs/stream.m3u8
 https://webtvstream.bhtelecom.ba/sci-fi.m3u8
 #EXTINF:-1 tvg-id="PQO3nTobe9PoFo" tvg-chno="13" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/9SD40uH.png",SOS Kanal Plus
 https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="9igTbA8qhtc7eq" tvg-chno="14" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/POdTmaD.png",TDI Radio TV
+#EXTINF:-1 tvg-id="J1rvuncfXHvRSR" tvg-chno="14" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/IPe4ZdL.png",Super TV Smederevo
+https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
+#EXTINF:-1 tvg-id="9igTbA8qhtc7eq" tvg-chno="15" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/POdTmaD.png",TDI Radio TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
-#EXTINF:-1 tvg-id="HOQPyw6Pm1vRrs" tvg-chno="15" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/LIUtEgD.png",TV AS
+#EXTINF:-1 tvg-id="HOQPyw6Pm1vRrs" tvg-chno="16" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/LIUtEgD.png",TV AS
 https://stream.toobimedia.org/public/assabac.m3u8
-#EXTINF:-1 tvg-id="QBnvi3VHR0xXL2" tvg-chno="16" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/XzAYOFK.png",TV Hram
+#EXTINF:-1 tvg-id="QBnvi3VHR0xXL2" tvg-chno="17" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/XzAYOFK.png",TV Hram
 https://vod1.laki.eu/live/hram/index.m3u8
-#EXTINF:-1 tvg-id="ES3uvd63FpgIZO" tvg-chno="17" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/0psj3fj.png",TV Jefimija
+#EXTINF:-1 tvg-id="ES3uvd63FpgIZO" tvg-chno="18" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/0psj3fj.png",TV Jefimija
 https://live.jefimija.eu/hls/stream.m3u8
-#EXTINF:-1 tvg-id="SJj7rfh0JdTb58" tvg-chno="18" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/j0UMFNs.png",TV Kragujevac
+#EXTINF:-1 tvg-id="SJj7rfh0JdTb58" tvg-chno="19" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/j0UMFNs.png",TV Kragujevac
 https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8
-#EXTINF:-1 tvg-id="el5IOL1qYelPwG" tvg-chno="19" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/9ZKA4Gx.png",TV Panon
+#EXTINF:-1 tvg-id="el5IOL1qYelPwG" tvg-chno="20" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/9ZKA4Gx.png",TV Panon
 https://stream2.nmih.hu:4102/live.m3u8
-#EXTINF:-1 tvg-id="vVlBCeCYGdzOFp" tvg-chno="20" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/o5y1ok6.png",TV Pirot
+#EXTINF:-1 tvg-id="vVlBCeCYGdzOFp" tvg-chno="21" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/o5y1ok6.png",TV Pirot
 https://edge-rs-01.maksnet.tv/tvpirot/uzivo/playlist.m3u8
-#EXTINF:-1 tvg-id="2bs1n4MtNrGGmg" tvg-chno="21" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/8wbTnNW.png",ZICO TV
+#EXTINF:-1 tvg-id="2bs1n4MtNrGGmg" tvg-chno="22" group-title="塞尔维亚" tvg-logo="https://i.imgur.com/8wbTnNW.png",ZICO TV
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8

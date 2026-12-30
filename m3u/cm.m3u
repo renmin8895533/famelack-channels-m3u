@@ -1,8 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="mERwdxTysvLwsP" tvg-chno="1" group-title="喀麦隆" tvg-logo="https://i.imgur.com/aZyKsyN.png",ACN TV
-https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8
-#EXTINF:-1 tvg-id="ndVRRmZjXvgvtL" tvg-chno="2" group-title="喀麦隆" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg",Allo Cine
+#EXTINF:-1 tvg-id="ndVRRmZjXvgvtL" tvg-chno="1" group-title="喀麦隆" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg",Allo Cine
 https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
+#EXTINF:-1 tvg-id="KhnM4S53bCT3Jr" tvg-chno="2" group-title="喀麦隆" tvg-logo="https://i.imgur.com/EqOzhYw.png",Balafon TV
+https://broadcasting-channels.com:9044/hls/test.m3u8
 #EXTINF:-1 tvg-id="vSeAetx7SHaifK" tvg-chno="3" group-title="喀麦隆" tvg-logo="https://i.imgur.com/xspb9uY.png",CAM 10 TV
 https://stream.it-innov.com/cam10tv/index.m3u8
 #EXTINF:-1 tvg-id="3FlRRGzn9FXnl8" tvg-chno="4" group-title="喀麦隆" tvg-logo="https://i.imgur.com/5CshVf9.png",CRTV News

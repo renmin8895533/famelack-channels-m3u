@@ -1,14 +1,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="u2iS7uczBAriSJ" tvg-chno="1" group-title="新加坡" tvg-logo="https://i.imgur.com/Im3MePy.png",Aniplus Asia
 https://amg18481-amg18481c1-amgplt0352.playout.now3.amagi.tv/playlist/amg18481-amg18481c1-amgplt0352/playlist.m3u8
-#EXTINF:-1 tvg-id="gS3BIgZPeKUpbg" tvg-chno="2" group-title="新加坡" tvg-logo="https://i.imgur.com/awIDugE.png",CNA
+#EXTINF:-1 tvg-id="ejCFWcW34VR0uG" tvg-chno="2" group-title="新加坡" tvg-logo="",AXN Asia Singapore
+https://live.msnetworks.net/axn/master.m3u8
+#EXTINF:-1 tvg-id="gS3BIgZPeKUpbg" tvg-chno="3" group-title="新加坡" tvg-logo="https://i.imgur.com/awIDugE.png",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-#EXTINF:-1 tvg-id="WGiKSjCar1BvSz" tvg-chno="3" group-title="新加坡" tvg-logo="https://i.imgur.com/xWglicB.png",CNA International
-https://freem3u.xyz/api/live/play.m3u8?vid=112
-#EXTINF:-1 tvg-id="HJhyKYuHh72Bmv" tvg-chno="4" group-title="新加坡" tvg-logo="https://i.imgur.com/hlFQTrB.png",CNA Originals
+#EXTINF:-1 tvg-id="WGiKSjCar1BvSz" tvg-chno="4" group-title="新加坡" tvg-logo="https://i.imgur.com/xWglicB.png",CNA International
+https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
+#EXTINF:-1 tvg-id="HJhyKYuHh72Bmv" tvg-chno="5" group-title="新加坡" tvg-logo="https://i.imgur.com/hlFQTrB.png",CNA Originals
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="G00HUpBKHxckzh" tvg-chno="5" group-title="新加坡" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png",CNBC Asia
-https://freem3u.xyz/api/live/play.m3u8?vid=9855
 #EXTINF:-1 tvg-id="7BxXc96donOLSJ" tvg-chno="6" group-title="新加坡" tvg-logo="https://img1.wsimg.com/isteam/ip/31e9f2fb-aa91-4437-b7ce-f34ad0f7e457/blob-c09ea31.png",KCM
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 #EXTINF:-1 tvg-id="y1OGn4C9pf6ycf" tvg-chno="7" group-title="新加坡" tvg-logo="https://i.imgur.com/ciTJrnl.png",ZooMoo

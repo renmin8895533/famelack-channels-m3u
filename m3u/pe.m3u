@@ -177,57 +177,59 @@ https://live.obslivestream.com/telecolormux/index.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/telelimaSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="wmJ1QxQIvPF4LM" tvg-chno="89" group-title="秘鲁" tvg-logo="https://i.imgur.com/cu7hTn8.png",Teleselva
 https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8
-#EXTINF:-1 tvg-id="StOVmvLhNdQ5uq" tvg-chno="90" group-title="秘鲁" tvg-logo="https://i.imgur.com/Dzen7sh.png",Television Tarapoto
+#EXTINF:-1 tvg-id="9ltSFxew8mPrM6" tvg-chno="90" group-title="秘鲁" tvg-logo="https://i.imgur.com/CI4CNgL.jpeg",Telesystem TV
+https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="StOVmvLhNdQ5uq" tvg-chno="91" group-title="秘鲁" tvg-logo="https://i.imgur.com/Dzen7sh.png",Television Tarapoto
 https://live-evg11.tv360.bitel.com.pe/bitel/tvtarapotoSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="K0qZuL6YkWBA5O" tvg-chno="91" group-title="秘鲁" tvg-logo="https://i.imgur.com/LcZ2Hhd.jpeg",Tevesur
+#EXTINF:-1 tvg-id="K0qZuL6YkWBA5O" tvg-chno="92" group-title="秘鲁" tvg-logo="https://i.imgur.com/LcZ2Hhd.jpeg",Tevesur
 https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="IimzzIwURjFsYr" tvg-chno="92" group-title="秘鲁" tvg-logo="https://i.imgur.com/tiNvihZ.png",Top TV
+#EXTINF:-1 tvg-id="IimzzIwURjFsYr" tvg-chno="93" group-title="秘鲁" tvg-logo="https://i.imgur.com/tiNvihZ.png",Top TV
 https://tvdatta.com:3084/live/toptvaguaytialive.m3u8
-#EXTINF:-1 tvg-id="mdiVt9k5G6ApIq" tvg-chno="93" group-title="秘鲁" tvg-logo="https://i.imgur.com/QrUYjOS.png",Trivu
+#EXTINF:-1 tvg-id="mdiVt9k5G6ApIq" tvg-chno="94" group-title="秘鲁" tvg-logo="https://i.imgur.com/QrUYjOS.png",Trivu
 https://live-evg11.tv360.bitel.com.pe/bitel/trivutv/playlist.m3u8
-#EXTINF:-1 tvg-id="gh6WHvpQmXShdI" tvg-chno="94" group-title="秘鲁" tvg-logo="https://i.imgur.com/AsdBQa3.png",Turbo Mix Radio TV
+#EXTINF:-1 tvg-id="gh6WHvpQmXShdI" tvg-chno="95" group-title="秘鲁" tvg-logo="https://i.imgur.com/AsdBQa3.png",Turbo Mix Radio TV
 https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="0B5nMeqSxIqapW" tvg-chno="95" group-title="秘鲁" tvg-logo="https://i.imgur.com/H69eLFW.png",TV Bella Asuncion
+#EXTINF:-1 tvg-id="0B5nMeqSxIqapW" tvg-chno="96" group-title="秘鲁" tvg-logo="https://i.imgur.com/H69eLFW.png",TV Bella Asuncion
 https://s2.tvdatta.com:3687/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="kzdXF1h7tKZGcP" tvg-chno="96" group-title="秘鲁" tvg-logo="https://i.imgur.com/nr4ctt4.png",TV Cosmos
+#EXTINF:-1 tvg-id="kzdXF1h7tKZGcP" tvg-chno="97" group-title="秘鲁" tvg-logo="https://i.imgur.com/nr4ctt4.png",TV Cosmos
 https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
-#EXTINF:-1 tvg-id="nXrcWfZsttDQtv" tvg-chno="97" group-title="秘鲁" tvg-logo="https://i.imgur.com/VXvbNjT.png",TV MAR
+#EXTINF:-1 tvg-id="nXrcWfZsttDQtv" tvg-chno="98" group-title="秘鲁" tvg-logo="https://i.imgur.com/VXvbNjT.png",TV MAR
 https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="qHOB8CxouSrW0G" tvg-chno="98" group-title="秘鲁" tvg-logo="https://i.imgur.com/0fg6m2L.png",TV Norte Chiclayo
+#EXTINF:-1 tvg-id="qHOB8CxouSrW0G" tvg-chno="99" group-title="秘鲁" tvg-logo="https://i.imgur.com/0fg6m2L.png",TV Norte Chiclayo
 https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
-#EXTINF:-1 tvg-id="9jlzCfuFrzzmTZ" tvg-chno="99" group-title="秘鲁" tvg-logo="https://i.imgur.com/6io0IrX.png",TV Peru
+#EXTINF:-1 tvg-id="9jlzCfuFrzzmTZ" tvg-chno="100" group-title="秘鲁" tvg-logo="https://i.imgur.com/6io0IrX.png",TV Peru
 https://cdnhd3.iblups.net/hls/2ee85c7a0aff45d4b0f05552d81cadb07.m3u8
-#EXTINF:-1 tvg-id="U0xG42x0mE1GTr" tvg-chno="100" group-title="秘鲁" tvg-logo="https://i.imgur.com/m50qAVY.png",TV Peruanisima
+#EXTINF:-1 tvg-id="U0xG42x0mE1GTr" tvg-chno="101" group-title="秘鲁" tvg-logo="https://i.imgur.com/m50qAVY.png",TV Peruanisima
 https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
-#EXTINF:-1 tvg-id="Ha82k7k0qWc0Us" tvg-chno="101" group-title="秘鲁" tvg-logo="https://i.imgur.com/bjQpQsu.jpeg",TV+ Chincha
+#EXTINF:-1 tvg-id="Ha82k7k0qWc0Us" tvg-chno="102" group-title="秘鲁" tvg-logo="https://i.imgur.com/bjQpQsu.jpeg",TV+ Chincha
 https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/playlist.m3u8
-#EXTINF:-1 tvg-id="fIS8sGKNQMXO8C" tvg-chno="102" group-title="秘鲁" tvg-logo="https://i.imgur.com/txV8lw0.png",TVenLinea
+#EXTINF:-1 tvg-id="fIS8sGKNQMXO8C" tvg-chno="103" group-title="秘鲁" tvg-logo="https://i.imgur.com/txV8lw0.png",TVenLinea
 https://srt.tvdatta.com/tvenlinea/index.m3u8
-#EXTINF:-1 tvg-id="ghJvcjvVzHFJJM" tvg-chno="103" group-title="秘鲁" tvg-logo="https://i.imgur.com/dht94P4.png",TVUNO
+#EXTINF:-1 tvg-id="ghJvcjvVzHFJJM" tvg-chno="104" group-title="秘鲁" tvg-logo="https://i.imgur.com/dht94P4.png",TVUNO
 https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
-#EXTINF:-1 tvg-id="6huCeQGJavAeLu" tvg-chno="104" group-title="秘鲁" tvg-logo="https://i.imgur.com/jBhfcqy.png",Ucayalina de Television
+#EXTINF:-1 tvg-id="6huCeQGJavAeLu" tvg-chno="105" group-title="秘鲁" tvg-logo="https://i.imgur.com/jBhfcqy.png",Ucayalina de Television
 https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8
-#EXTINF:-1 tvg-id="aYohLShFUh3sGK" tvg-chno="105" group-title="秘鲁" tvg-logo="https://i.imgur.com/lhewC3K.png",Unicentro TV
+#EXTINF:-1 tvg-id="aYohLShFUh3sGK" tvg-chno="106" group-title="秘鲁" tvg-logo="https://i.imgur.com/lhewC3K.png",Unicentro TV
 https://live-evg11.tv360.bitel.com.pe/bitel/unicentroSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="EfKZO2yd4jlLmt" tvg-chno="106" group-title="秘鲁" tvg-logo="https://i.imgur.com/F0PWpyc.png",Unitel
+#EXTINF:-1 tvg-id="EfKZO2yd4jlLmt" tvg-chno="107" group-title="秘鲁" tvg-logo="https://i.imgur.com/F0PWpyc.png",Unitel
 https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
-#EXTINF:-1 tvg-id="HYnHHpCe4o5p06" tvg-chno="107" group-title="秘鲁" tvg-logo="https://i.imgur.com/OcDimHX.png",Universitaria TV
+#EXTINF:-1 tvg-id="HYnHHpCe4o5p06" tvg-chno="108" group-title="秘鲁" tvg-logo="https://i.imgur.com/OcDimHX.png",Universitaria TV
 https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8
-#EXTINF:-1 tvg-id="RTi7RphrlOJFLh" tvg-chno="108" group-title="秘鲁" tvg-logo="https://i.imgur.com/EeNpfIr.png",Uranio TV
+#EXTINF:-1 tvg-id="RTi7RphrlOJFLh" tvg-chno="109" group-title="秘鲁" tvg-logo="https://i.imgur.com/EeNpfIr.png",Uranio TV
 https://live.obslivestream.com/uraniotv/index.m3u8
-#EXTINF:-1 tvg-id="KxjaJ1ncRz0dJp" tvg-chno="109" group-title="秘鲁" tvg-logo="https://i.imgur.com/aJ4XExn.png",Via Altomayo
+#EXTINF:-1 tvg-id="KxjaJ1ncRz0dJp" tvg-chno="110" group-title="秘鲁" tvg-logo="https://i.imgur.com/aJ4XExn.png",Via Altomayo
 https://live.obslivestream.com/viaaltomayomux/index.m3u8
-#EXTINF:-1 tvg-id="FpMvUnLuqy3CE9" tvg-chno="110" group-title="秘鲁" tvg-logo="https://i.imgur.com/FiptbGQ.png",Via Television
+#EXTINF:-1 tvg-id="FpMvUnLuqy3CE9" tvg-chno="111" group-title="秘鲁" tvg-logo="https://i.imgur.com/FiptbGQ.png",Via Television
 https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8
-#EXTINF:-1 tvg-id="dpLqGa5wjsNEE1" tvg-chno="111" group-title="秘鲁" tvg-logo="https://i.imgur.com/GkSoxhx.png",Viva TV Yurimaguas
+#EXTINF:-1 tvg-id="dpLqGa5wjsNEE1" tvg-chno="112" group-title="秘鲁" tvg-logo="https://i.imgur.com/GkSoxhx.png",Viva TV Yurimaguas
 https://live.obslivestream.com/vivatv/index.m3u8
-#EXTINF:-1 tvg-id="sAN5lqkNeMhvi8" tvg-chno="112" group-title="秘鲁" tvg-logo="https://i.imgur.com/TOnknEW.png",VNP
+#EXTINF:-1 tvg-id="sAN5lqkNeMhvi8" tvg-chno="113" group-title="秘鲁" tvg-logo="https://i.imgur.com/TOnknEW.png",VNP
 https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
-#EXTINF:-1 tvg-id="sPJHeC9QeZ6AYG" tvg-chno="113" group-title="秘鲁" tvg-logo="https://i.imgur.com/rxzz6kD.jpeg",VR Canal 21 Nasca
+#EXTINF:-1 tvg-id="sPJHeC9QeZ6AYG" tvg-chno="114" group-title="秘鲁" tvg-logo="https://i.imgur.com/rxzz6kD.jpeg",VR Canal 21 Nasca
 https://live-evg10.tv360.bitel.com.pe/bitel/nasca/playlist.m3u8
-#EXTINF:-1 tvg-id="3IUBVhMnjgOvDA" tvg-chno="114" group-title="秘鲁" tvg-logo="https://i.imgur.com/eQLRVFp.png",Wayra TV
+#EXTINF:-1 tvg-id="3IUBVhMnjgOvDA" tvg-chno="115" group-title="秘鲁" tvg-logo="https://i.imgur.com/eQLRVFp.png",Wayra TV
 https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8
-#EXTINF:-1 tvg-id="aL3KcAmxCqQkH0" tvg-chno="115" group-title="秘鲁" tvg-logo="https://i.imgur.com/VhWuaER.jpeg",Yurivision
+#EXTINF:-1 tvg-id="aL3KcAmxCqQkH0" tvg-chno="116" group-title="秘鲁" tvg-logo="https://i.imgur.com/VhWuaER.jpeg",Yurivision
 https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8
-#EXTINF:-1 tvg-id="C3wFgRMIBFHtTG" tvg-chno="116" group-title="秘鲁" tvg-logo="https://i.imgur.com/CGWaunJ.jpeg",Zeleve TV
+#EXTINF:-1 tvg-id="C3wFgRMIBFHtTG" tvg-chno="117" group-title="秘鲁" tvg-logo="https://i.imgur.com/CGWaunJ.jpeg",Zeleve TV
 https://live-evg11.tv360.bitel.com.pe/bitel/zeleve/playlist.m3u8

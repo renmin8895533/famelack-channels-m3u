@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="9rNYuwo2hNvOTo" tvg-chno="1" group-title="吉尔吉斯斯坦" tvg-logo="https://i.imgur.com/D5ylCiX.png",Balastan
+https://stream.utrk.kg/tv/balastan/playlist.m3u8
+#EXTINF:-1 tvg-id="bSmlFWa7bzRjuT" tvg-chno="2" group-title="吉尔吉斯斯坦" tvg-logo="https://i.imgur.com/nMbzmos.png",Madaniyat
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
+#EXTINF:-1 tvg-id="OO2lWZlEQ0XbMC" tvg-chno="3" group-title="吉尔吉斯斯坦" tvg-logo="https://i.ibb.co/VJ7cPRH/Xp5clCA.png",UTRK
+https://stream.utrk.kg/tv/utrk2026/playlist.m3u8

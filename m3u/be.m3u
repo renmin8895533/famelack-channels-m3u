@@ -15,27 +15,25 @@ https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 #EXTINF:-1 tvg-id="abeLxZZAtDB502" tvg-chno="8" group-title="比利时" tvg-logo="https://i.imgur.com/AhkKr7Y.png",Fun Vision
 https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
-#EXTINF:-1 tvg-id="0KHOlcS3CSZQO6" tvg-chno="9" group-title="比利时" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png",JapanimTV
-https://foxkidstv.be:3369/stream/play.m3u8
-#EXTINF:-1 tvg-id="yvHz6nCixzmZ76" tvg-chno="10" group-title="比利时" tvg-logo="https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png",Klara
+#EXTINF:-1 tvg-id="yvHz6nCixzmZ76" tvg-chno="9" group-title="比利时" tvg-logo="https://i.ibb.co/YdDkSJW/VRT-Klara-2020-svg.png",Klara
 https://live.vrtcdn.be/groupb/live/9c429b62-e160-417a-b438-cdf985bcd352/live.isml/.m3u8
-#EXTINF:-1 tvg-id="8NTileZb0uFTPL" tvg-chno="11" group-title="比利时" tvg-logo="https://i.imgur.com/rw72POr.png",Matele
+#EXTINF:-1 tvg-id="8NTileZb0uFTPL" tvg-chno="10" group-title="比利时" tvg-logo="https://i.imgur.com/rw72POr.png",Matele
 https://live.matele.be/hls/live.m3u8
-#EXTINF:-1 tvg-id="T3lFd2TRO2UgTl" tvg-chno="12" group-title="比利时" tvg-logo="https://i.imgur.com/L4cD18H.png",MNM
+#EXTINF:-1 tvg-id="T3lFd2TRO2UgTl" tvg-chno="11" group-title="比利时" tvg-logo="https://i.imgur.com/L4cD18H.png",MNM
 https://live.vrtcdn.be/groupa/live/1718328a-5c53-410d-87ec-d8db68124cfc/live.isml/.m3u8
-#EXTINF:-1 tvg-id="VaXjiVOr6bKqVn" tvg-chno="13" group-title="比利时" tvg-logo="https://i.imgur.com/fGS55nR.png",Notele
+#EXTINF:-1 tvg-id="VaXjiVOr6bKqVn" tvg-chno="12" group-title="比利时" tvg-logo="https://i.imgur.com/fGS55nR.png",Notele
 https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="JNyT4TtrF2sWvu" tvg-chno="14" group-title="比利时" tvg-logo="https://i.ibb.co/pwCs0YY/512px-VRT-Radio-1-logo-svg.png",Radio 1
+#EXTINF:-1 tvg-id="JNyT4TtrF2sWvu" tvg-chno="13" group-title="比利时" tvg-logo="https://i.ibb.co/pwCs0YY/512px-VRT-Radio-1-logo-svg.png",Radio 1
 https://live.vrtcdn.be/groupa/live/3c3a12b5-093d-4a19-ae1f-3e775433286e/live.isml/.m3u8
-#EXTINF:-1 tvg-id="8nTZOrtoShKyg8" tvg-chno="15" group-title="比利时" tvg-logo="https://i.ibb.co/47mc8nJ/VRT-Radio-2-2022-svg.png",Radio 2
+#EXTINF:-1 tvg-id="8nTZOrtoShKyg8" tvg-chno="14" group-title="比利时" tvg-logo="https://i.ibb.co/47mc8nJ/VRT-Radio-2-2022-svg.png",Radio 2
 https://live.vrtcdn.be/groupa/live/66a9668e-b37b-4de2-878e-0218563b2dd2/live.isml/.m3u8
-#EXTINF:-1 tvg-id="hrXJRBJnmcWXfL" tvg-chno="16" group-title="比利时" tvg-logo="https://i.imgur.com/bIheNAI.png",Sterk TV
+#EXTINF:-1 tvg-id="hrXJRBJnmcWXfL" tvg-chno="15" group-title="比利时" tvg-logo="https://i.imgur.com/bIheNAI.png",Sterk TV
 https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
-#EXTINF:-1 tvg-id="DyMJivaAXMvjos" tvg-chno="17" group-title="比利时" tvg-logo="https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png",StuBru
+#EXTINF:-1 tvg-id="DyMJivaAXMvjos" tvg-chno="16" group-title="比利时" tvg-logo="https://i.ibb.co/y0TcsXw/512px-VRT-Stu-Bru-logo-svg.png",StuBru
 https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8
-#EXTINF:-1 tvg-id="mODsZ0uywreKXA" tvg-chno="18" group-title="比利时" tvg-logo="https://i.imgur.com/XAggjM4.png",Tele MB
+#EXTINF:-1 tvg-id="mODsZ0uywreKXA" tvg-chno="17" group-title="比利时" tvg-logo="https://i.imgur.com/XAggjM4.png",Tele MB
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8
-#EXTINF:-1 tvg-id="DYsVgwn2CBEpRU" tvg-chno="19" group-title="比利时" tvg-logo="https://i.imgur.com/TuIAkA3.png",Telesambre
+#EXTINF:-1 tvg-id="DYsVgwn2CBEpRU" tvg-chno="18" group-title="比利时" tvg-logo="https://i.imgur.com/TuIAkA3.png",Telesambre
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
-#EXTINF:-1 tvg-id="NdxuQBJhHdBU21" tvg-chno="20" group-title="比利时" tvg-logo="https://i.imgur.com/ljbdWkC.png",TV Lux
+#EXTINF:-1 tvg-id="NdxuQBJhHdBU21" tvg-chno="19" group-title="比利时" tvg-logo="https://i.imgur.com/ljbdWkC.png",TV Lux
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/764748cd/index.m3u8

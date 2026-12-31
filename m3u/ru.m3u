@@ -92,7 +92,7 @@ https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
 #EXTINF:-1 tvg-id="XSlKJ9xyYgIwpX" tvg-chno="46" group-title="俄罗斯" tvg-logo="https://i.imgur.com/IDotHmQ.png",BST
 https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8
 #EXTINF:-1 tvg-id="eXRHxuSjLuhKid" tvg-chno="47" group-title="俄罗斯" tvg-logo="https://i.imgur.com/4wmnx1W.png",Carousel
-https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
+https://stream.russian-tv.com/stream?channel=karusel
 #EXTINF:-1 tvg-id="ZNnuqalDOTlBV9" tvg-chno="48" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/00/Channel4_logo.jpg",Channel 4
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
 #EXTINF:-1 tvg-id="yVNR591w218Gmb" tvg-chno="49" group-title="俄罗斯" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png",Channel 5

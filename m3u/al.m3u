@@ -4,7 +4,7 @@ https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="a6UlcJ86l0A6vJ" tvg-chno="2" group-title="阿尔巴尼亚" tvg-logo="https://i.imgur.com/JdKxscs.png",AlbKanale Music TV
 https://albportal.net/albkanalemusic.m3u8
 #EXTINF:-1 tvg-id="pGI92O7SX6ZwCX" tvg-chno="3" group-title="阿尔巴尼亚" tvg-logo="https://codeit.al/wp-content/uploads/2020/08/cna.png",CNA
-https://live1.mediadesk.al/cnatvlive.m3u8
+https://live1.mediadesk.al/cnatv.php
 #EXTINF:-1 tvg-id="ucev8Sg5uEhRIY" tvg-chno="4" group-title="阿尔巴尼亚" tvg-logo="https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png",Fieri Tv
 https://live.fieritv.com/hls/fieritv/index.m3u8
 #EXTINF:-1 tvg-id="3HR60WW2TP6Sn5" tvg-chno="5" group-title="阿尔巴尼亚" tvg-logo="https://i.imgur.com/eG33jue.png",News 24

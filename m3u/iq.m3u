@@ -39,49 +39,51 @@ https://live.beitolabbas.tv/live/beitolabbastv.m3u8
 https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="MIpBDCxySOyKyM" tvg-chno="20" group-title="伊拉克" tvg-logo="https://i.imgur.com/kyzH3G5.png",Dijlah TV
 https://ghaasiflu.online/Dijlah/index.m3u8
-#EXTINF:-1 tvg-id="HF0s5qptKRRfON" tvg-chno="21" group-title="伊拉克" tvg-logo="https://i.imgur.com/x4KCQlH.png",FarmodaTV
+#EXTINF:-1 tvg-id="umvB9tV3Rb1OXe" tvg-chno="21" group-title="伊拉克" tvg-logo="https://i.imgur.com/QmgaPSi.png",EmanTv
+https://avr.host247.net/live/emantv/playlist.m3u8
+#EXTINF:-1 tvg-id="HF0s5qptKRRfON" tvg-chno="22" group-title="伊拉克" tvg-logo="https://i.imgur.com/x4KCQlH.png",FarmodaTV
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="5F2s1uM9md4N38" tvg-chno="22" group-title="伊拉克" tvg-logo="https://i.imgur.com/9lOuzHQ.png",I News
+#EXTINF:-1 tvg-id="5F2s1uM9md4N38" tvg-chno="23" group-title="伊拉克" tvg-logo="https://i.imgur.com/9lOuzHQ.png",I News
 https://live.i-news.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-id="HjSyVfRfsJOuSb" tvg-chno="23" group-title="伊拉克" tvg-logo="https://i.imgur.com/Z7woTe5.png",Iraq Future
+#EXTINF:-1 tvg-id="HjSyVfRfsJOuSb" tvg-chno="24" group-title="伊拉克" tvg-logo="https://i.imgur.com/Z7woTe5.png",Iraq Future
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
-#EXTINF:-1 tvg-id="X9gLOfHKZiwazd" tvg-chno="24" group-title="伊拉克" tvg-logo="https://i.imgur.com/qzApokm.png",Ishtar TV
+#EXTINF:-1 tvg-id="X9gLOfHKZiwazd" tvg-chno="25" group-title="伊拉克" tvg-logo="https://i.imgur.com/qzApokm.png",Ishtar TV
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
-#EXTINF:-1 tvg-id="ydI9RzI56VdmqS" tvg-chno="25" group-title="伊拉克" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png",Karbala Documentary
+#EXTINF:-1 tvg-id="ydI9RzI56VdmqS" tvg-chno="26" group-title="伊拉克" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png",Karbala Documentary
 https://ktvlive.online/stream/hls/ch3.m3u8
-#EXTINF:-1 tvg-id="GNcGmADBjc6NVP" tvg-chno="26" group-title="伊拉克" tvg-logo="https://i.imgur.com/xPwzad9.png",Kurd Channel
+#EXTINF:-1 tvg-id="GNcGmADBjc6NVP" tvg-chno="27" group-title="伊拉克" tvg-logo="https://i.imgur.com/xPwzad9.png",Kurd Channel
 https://kurdchhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="faiEJeoJRI6lw5" tvg-chno="27" group-title="伊拉克" tvg-logo="https://i.imgur.com/9QWs2ms.png",Kurdistan 24
+#EXTINF:-1 tvg-id="faiEJeoJRI6lw5" tvg-chno="28" group-title="伊拉克" tvg-logo="https://i.imgur.com/9QWs2ms.png",Kurdistan 24
 https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8
-#EXTINF:-1 tvg-id="8YNFXXuZHnJiGA" tvg-chno="28" group-title="伊拉克" tvg-logo="https://i.imgur.com/UAbSwYA.png",Kurdsat
+#EXTINF:-1 tvg-id="8YNFXXuZHnJiGA" tvg-chno="29" group-title="伊拉克" tvg-logo="https://i.imgur.com/UAbSwYA.png",Kurdsat
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
-#EXTINF:-1 tvg-id="SjoOeqUrGyldOw" tvg-chno="29" group-title="伊拉克" tvg-logo="https://i.imgur.com/F3XRwkt.png",Kurdsat News
+#EXTINF:-1 tvg-id="SjoOeqUrGyldOw" tvg-chno="30" group-title="伊拉克" tvg-logo="https://i.imgur.com/F3XRwkt.png",Kurdsat News
 https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
-#EXTINF:-1 tvg-id="8P55Nhxc3IvzFZ" tvg-chno="30" group-title="伊拉克" tvg-logo="https://mahdawioun.tv/wp-content/uploads/2024/03/New-Logo-Color.png",MahdawiounTV
+#EXTINF:-1 tvg-id="8P55Nhxc3IvzFZ" tvg-chno="31" group-title="伊拉克" tvg-logo="https://mahdawioun.tv/wp-content/uploads/2024/03/New-Logo-Color.png",MahdawiounTV
 https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8
-#EXTINF:-1 tvg-id="XqC5PVMCK6bt9P" tvg-chno="31" group-title="伊拉克" tvg-logo="https://i.imgur.com/voyoljW.png",Manu Chat
+#EXTINF:-1 tvg-id="XqC5PVMCK6bt9P" tvg-chno="32" group-title="伊拉克" tvg-logo="https://i.imgur.com/voyoljW.png",Manu Chat
 https://vmi747311.contaboserver.net/hls/livetv.m3u8
-#EXTINF:-1 tvg-id="zm44xwiDL9fsin" tvg-chno="32" group-title="伊拉克" tvg-logo="https://i.imgur.com/LsYYkUI.png",Marjaeyat TV Arabic
+#EXTINF:-1 tvg-id="zm44xwiDL9fsin" tvg-chno="33" group-title="伊拉克" tvg-logo="https://i.imgur.com/LsYYkUI.png",Marjaeyat TV Arabic
 https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8
-#EXTINF:-1 tvg-id="pWcgyQ1N65tvlP" tvg-chno="33" group-title="伊拉克" tvg-logo="https://i.imgur.com/Dvf61Jp.png",Marjaeyat TV English
+#EXTINF:-1 tvg-id="pWcgyQ1N65tvlP" tvg-chno="34" group-title="伊拉克" tvg-logo="https://i.imgur.com/Dvf61Jp.png",Marjaeyat TV English
 https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8
-#EXTINF:-1 tvg-id="NA2Yy8jnyc36WT" tvg-chno="34" group-title="伊拉克" tvg-logo="https://i.imgur.com/fCj05f0.png",Marjaeyat TV Persian
+#EXTINF:-1 tvg-id="NA2Yy8jnyc36WT" tvg-chno="35" group-title="伊拉克" tvg-logo="https://i.imgur.com/fCj05f0.png",Marjaeyat TV Persian
 https://livefa.marjaeyattv.com/mtv_fa/playlist.m3u8
-#EXTINF:-1 tvg-id="O7kNo7GEugTsdZ" tvg-chno="35" group-title="伊拉克" tvg-logo="https://i.imgur.com/WHeH5i7.png",Mixkurdy
+#EXTINF:-1 tvg-id="O7kNo7GEugTsdZ" tvg-chno="36" group-title="伊拉克" tvg-logo="https://i.imgur.com/WHeH5i7.png",Mixkurdy
 https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
-#EXTINF:-1 tvg-id="nQkZSTKhGcmOYs" tvg-chno="36" group-title="伊拉克" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png",NRT Sport
+#EXTINF:-1 tvg-id="nQkZSTKhGcmOYs" tvg-chno="37" group-title="伊拉克" tvg-logo="https://mixmedia.tv/wp-content/uploads/2022/08/nrt-sport.png",NRT Sport
 https://andam.uk/ytlive/nrtsport/index.m3u8
-#EXTINF:-1 tvg-id="Z1xarEkNQ77Icp" tvg-chno="37" group-title="伊拉克" tvg-logo="https://i.imgur.com/qySEibb.png",Payam TV
+#EXTINF:-1 tvg-id="Z1xarEkNQ77Icp" tvg-chno="38" group-title="伊拉克" tvg-logo="https://i.imgur.com/qySEibb.png",Payam TV
 https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
-#EXTINF:-1 tvg-id="uW9T6p9CIkSP3A" tvg-chno="38" group-title="伊拉克" tvg-logo="https://i.imgur.com/Zo3IWOn.png",Rudaw TV
+#EXTINF:-1 tvg-id="uW9T6p9CIkSP3A" tvg-chno="39" group-title="伊拉克" tvg-logo="https://i.imgur.com/Zo3IWOn.png",Rudaw TV
 https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
-#EXTINF:-1 tvg-id="PhXDu5yXp9uaMZ" tvg-chno="39" group-title="伊拉克" tvg-logo="https://i.imgur.com/7uQoIXi.png",Samarra TV
+#EXTINF:-1 tvg-id="PhXDu5yXp9uaMZ" tvg-chno="40" group-title="伊拉克" tvg-logo="https://i.imgur.com/7uQoIXi.png",Samarra TV
 https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
-#EXTINF:-1 tvg-id="5tvpIjV4plOKmq" tvg-chno="40" group-title="伊拉克" tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg",Shams TV
+#EXTINF:-1 tvg-id="5tvpIjV4plOKmq" tvg-chno="41" group-title="伊拉克" tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg",Shams TV
 https://stream.shams.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-id="KMzVAKGUvyz4eh" tvg-chno="41" group-title="伊拉克" tvg-logo="https://i.imgur.com/rK0y02d.png",Waar TV
+#EXTINF:-1 tvg-id="KMzVAKGUvyz4eh" tvg-chno="42" group-title="伊拉克" tvg-logo="https://i.imgur.com/rK0y02d.png",Waar TV
 https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
-#EXTINF:-1 tvg-id="1BItbbUxYfR9by" tvg-chno="42" group-title="伊拉克" tvg-logo="https://i.imgur.com/9Mspf32.png",Zagros TV
+#EXTINF:-1 tvg-id="1BItbbUxYfR9by" tvg-chno="43" group-title="伊拉克" tvg-logo="https://i.imgur.com/9Mspf32.png",Zagros TV
 https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
-#EXTINF:-1 tvg-id="cM31twBg1gSzK3" tvg-chno="43" group-title="伊拉克" tvg-logo="",Zarok TV Sorani
+#EXTINF:-1 tvg-id="cM31twBg1gSzK3" tvg-chno="44" group-title="伊拉克" tvg-logo="",Zarok TV Sorani
 https://zindisorani.zaroktv.com.tr/hls/stream.m3u8

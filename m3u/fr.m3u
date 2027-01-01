@@ -295,15 +295,19 @@ https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Aza21fcjQwmAgZ" tvg-chno="148" group-title="法国" tvg-logo="",Vevo Hip-Hop et RnB
 https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-id="Vfl8587p5Rbn09" tvg-chno="149" group-title="法国" tvg-logo="https://i.imgur.com/TLZsAKK.png",viaTelePaese
+#EXTINF:-1 tvg-id="4iaZvz0DlRN5Ya" tvg-chno="149" group-title="法国" tvg-logo="https://i.imgur.com/XVCV9rj.png",ViaMatele
+https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
+#EXTINF:-1 tvg-id="Vfl8587p5Rbn09" tvg-chno="150" group-title="法国" tvg-logo="https://i.imgur.com/TLZsAKK.png",viaTelePaese
 https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
-#EXTINF:-1 tvg-id="SbiWPbW9abVIyM" tvg-chno="150" group-title="法国" tvg-logo="https://i.imgur.com/7y7ancc.png",Vosges TV
+#EXTINF:-1 tvg-id="SbiWPbW9abVIyM" tvg-chno="151" group-title="法国" tvg-logo="https://i.imgur.com/7y7ancc.png",Vosges TV
 https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
-#EXTINF:-1 tvg-id="5bJwOX7I30jGk6" tvg-chno="151" group-title="法国" tvg-logo="https://i.imgur.com/reYeMuE.png",W9
+#EXTINF:-1 tvg-id="5bJwOX7I30jGk6" tvg-chno="152" group-title="法国" tvg-logo="https://i.imgur.com/reYeMuE.png",W9
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="8MY8QweXbIf30Y" tvg-chno="152" group-title="法国" tvg-logo="",Wasabi la chaîne anime
+#EXTINF:-1 tvg-id="8MY8QweXbIf30Y" tvg-chno="153" group-title="法国" tvg-logo="",Wasabi la chaîne anime
 https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="T8DRD6kDPp2FBt" tvg-chno="153" group-title="法国" tvg-logo="",Y'a Que La Vérité Qui Compte La Chaîne
+#EXTINF:-1 tvg-id="T8DRD6kDPp2FBt" tvg-chno="154" group-title="法国" tvg-logo="",Y'a Que La Vérité Qui Compte La Chaîne
 https://rakutenaa-fastmedia-yaquelaverite-rakuten-81p2x.amagi.tv/playlist/rakutenAA-fastmedia-yaquelaverite-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-id="glNPCf2RbwoWmt" tvg-chno="154" group-title="法国" tvg-logo="https://znth.tv/images/logo.png",zenith
+#EXTINF:-1 tvg-id="glNPCf2RbwoWmt" tvg-chno="155" group-title="法国" tvg-logo="https://znth.tv/images/logo.png",zenith
 https://live.azenagroup.com/zenith/index.ll.m3u8
+#EXTINF:-1 tvg-id="bT3Q0cJiDVoIml" tvg-chno="156" group-title="法国" tvg-logo="",ZikaTV
+https://tv.zikamansle.fr/flux-direct/live.m3u8

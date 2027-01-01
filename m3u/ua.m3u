@@ -59,9 +59,11 @@ https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
 https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="WUpQwb5AVqMclc" tvg-chno="30" group-title="乌克兰" tvg-logo="https://i.imgur.com/S1h1t0G.png",Sfera-TV
 https://cdn10.live-tv.cloud/sferarv/sferarv-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="JsbNdT4dnazx9Z" tvg-chno="31" group-title="乌克兰" tvg-logo="https://i.imgur.com/VnAgQA4.png",Svarozhychy
+#EXTINF:-1 tvg-id="4KSXokD7EvbB2N" tvg-chno="31" group-title="乌克兰" tvg-logo="https://i.imgur.com/FfYVCJC.png",Simon
+https://hls.simon.ua/live-HD/live/playlist.m3u8
+#EXTINF:-1 tvg-id="JsbNdT4dnazx9Z" tvg-chno="32" group-title="乌克兰" tvg-logo="https://i.imgur.com/VnAgQA4.png",Svarozhychy
 https://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
-#EXTINF:-1 tvg-id="Pqrkg7U9owFXx2" tvg-chno="32" group-title="乌克兰" tvg-logo="https://i.imgur.com/Ouv51WB.png",Telekanal RAI
+#EXTINF:-1 tvg-id="Pqrkg7U9owFXx2" tvg-chno="33" group-title="乌克兰" tvg-logo="https://i.imgur.com/Ouv51WB.png",Telekanal RAI
 https://stream.rai.ua/rai/stream.m3u8
-#EXTINF:-1 tvg-id="TSbUr1OhqLkxuT" tvg-chno="33" group-title="乌克兰" tvg-logo="https://i.imgur.com/PtTQ5lv.png",TVA
+#EXTINF:-1 tvg-id="TSbUr1OhqLkxuT" tvg-chno="34" group-title="乌克兰" tvg-logo="https://i.imgur.com/PtTQ5lv.png",TVA
 https://hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8

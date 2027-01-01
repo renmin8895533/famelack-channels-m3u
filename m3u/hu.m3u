@@ -43,15 +43,13 @@ https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlis
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE038.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TXVHSWHgllbutZ" tvg-chno="22" group-title="匈牙利" tvg-logo="https://i.imgur.com/Eiab9MP.png",Szolnok TV
 https://cloudfront44.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="UxOgU5kfFfuxCm" tvg-chno="23" group-title="匈牙利" tvg-logo="https://i.imgur.com/skXYntc.png",Tatai TV
-https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="uOI7Fr7hGWDmjp" tvg-chno="24" group-title="匈牙利" tvg-logo="https://i.imgur.com/T8ueztB.png",TelePaks
+#EXTINF:-1 tvg-id="uOI7Fr7hGWDmjp" tvg-chno="23" group-title="匈牙利" tvg-logo="https://i.imgur.com/T8ueztB.png",TelePaks
 https://cloudfront44.lexanetwork.com:1344/relay02/livestream004.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="V9OoiU0u2pwSNH" tvg-chno="25" group-title="匈牙利" tvg-logo="https://i.imgur.com/2LE8xSW.png",TV Keszthely
+#EXTINF:-1 tvg-id="V9OoiU0u2pwSNH" tvg-chno="24" group-title="匈牙利" tvg-logo="https://i.imgur.com/2LE8xSW.png",TV Keszthely
 https://cloudfront44.lexanetwork.com:1344/freerelay/keszthelyivtv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="zm1DJdY6bU4270" tvg-chno="26" group-title="匈牙利" tvg-logo="https://i.imgur.com/WOEqdmx.png",Vasarhelyi Televizio
+#EXTINF:-1 tvg-id="zm1DJdY6bU4270" tvg-chno="25" group-title="匈牙利" tvg-logo="https://i.imgur.com/WOEqdmx.png",Vasarhelyi Televizio
 https://stream.vasarhelyitelevizio.hu/stream/stream.m3u8
-#EXTINF:-1 tvg-id="2SBZd0F52NzMui" tvg-chno="27" group-title="匈牙利" tvg-logo="https://i.ibb.co/hH2KF6W/4792.png",XV TV
+#EXTINF:-1 tvg-id="2SBZd0F52NzMui" tvg-chno="26" group-title="匈牙利" tvg-logo="https://i.ibb.co/hH2KF6W/4792.png",XV TV
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE051.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="CV0Wnf3LNtBbuS" tvg-chno="28" group-title="匈牙利" tvg-logo="https://i.imgur.com/MLVPf0i.png",Zalaegerszegi TV
+#EXTINF:-1 tvg-id="CV0Wnf3LNtBbuS" tvg-chno="27" group-title="匈牙利" tvg-logo="https://i.imgur.com/MLVPf0i.png",Zalaegerszegi TV
 https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8

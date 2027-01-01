@@ -3,32 +3,32 @@
 https://live.amelbatv.co:81/anctvlive/index.m3u8
 #EXTINF:-1 tvg-id="2sTjxtrj9lt5zW" tvg-chno="2" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/C4KVCRp.jpeg",ATV Colombia
 https://movil.ejeserver.com/live/atvcol.m3u8
-#EXTINF:-1 tvg-id="DhFWPxFh4aKhyC" tvg-chno="3" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/ydoBp3b.png",Avivamiento TV
-https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8
-#EXTINF:-1 tvg-id="KstfcDMjN0CcgR" tvg-chno="4" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/yKzV7m7.png",Bendicion Channel
+#EXTINF:-1 tvg-id="KstfcDMjN0CcgR" tvg-chno="3" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/yKzV7m7.png",Bendicion Channel
 https://s.emisoras.tv:8081/bendicionchannel/index.m3u8
-#EXTINF:-1 tvg-id="MOtKHm5z126roR" tvg-chno="5" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/w2t8CGT.png",Blu Radio
+#EXTINF:-1 tvg-id="MOtKHm5z126roR" tvg-chno="4" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/w2t8CGT.png",Blu Radio
 https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
-#EXTINF:-1 tvg-id="96eR5wTMfDjbi2" tvg-chno="6" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/URKDlOZ.png",Buenisima Radio TV
+#EXTINF:-1 tvg-id="96eR5wTMfDjbi2" tvg-chno="5" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/URKDlOZ.png",Buenisima Radio TV
 https://canal.mediaserver.com.co/live/buenisimatv.m3u8
-#EXTINF:-1 tvg-id="Gg9cAjQw6QXEKr" tvg-chno="7" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/I0eGYI0.png",BUM Television
+#EXTINF:-1 tvg-id="Gg9cAjQw6QXEKr" tvg-chno="6" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/I0eGYI0.png",BUM Television
 https://movil.ejeserver.com/live/visiondorada.m3u8
-#EXTINF:-1 tvg-id="oSdd0QQnxFVsc5" tvg-chno="8" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/2312Luq.png",CaliTV
+#EXTINF:-1 tvg-id="oSdd0QQnxFVsc5" tvg-chno="7" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/2312Luq.png",CaliTV
 https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8
-#EXTINF:-1 tvg-id="G9r4ymgFpyAcFs" tvg-chno="9" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/Yv8XIGW.png",Canal 2 Alpavision Neiva
+#EXTINF:-1 tvg-id="G9r4ymgFpyAcFs" tvg-chno="8" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/Yv8XIGW.png",Canal 2 Alpavision Neiva
 https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8
-#EXTINF:-1 tvg-id="WwkDGrZMJxcaPL" tvg-chno="10" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/peOIG1F.png",Canal 8 TV+
+#EXTINF:-1 tvg-id="WwkDGrZMJxcaPL" tvg-chno="9" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/peOIG1F.png",Canal 8 TV+
 https://movil.ejeserver.com/live/canal8tv.m3u8
-#EXTINF:-1 tvg-id="t77vURUv4tfKdi" tvg-chno="11" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/w5e1d8k.png",Canal 9 Cosespu
+#EXTINF:-1 tvg-id="t77vURUv4tfKdi" tvg-chno="10" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/w5e1d8k.png",Canal 9 Cosespu
 https://video2.lhdserver.es/canal9cosespu/live.m3u8
-#EXTINF:-1 tvg-id="dIQhSN2tH9x7qG" tvg-chno="12" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/9BwZyhM.jpg",Canal 55 Telemorisco TV
+#EXTINF:-1 tvg-id="dIQhSN2tH9x7qG" tvg-chno="11" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/9BwZyhM.jpg",Canal 55 Telemorisco TV
 https://canal.mediaserver.com.co/live/telemorisco.m3u8
-#EXTINF:-1 tvg-id="pxpERTjTLU5biZ" tvg-chno="13" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/cNv1MPs.jpeg",Canal CHD
+#EXTINF:-1 tvg-id="pxpERTjTLU5biZ" tvg-chno="12" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/cNv1MPs.jpeg",Canal CHD
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
-#EXTINF:-1 tvg-id="btEJDr7vMTEkmk" tvg-chno="14" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/S4xqZgV.png",Canal Cine Dios
+#EXTINF:-1 tvg-id="btEJDr7vMTEkmk" tvg-chno="13" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/S4xqZgV.png",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
-#EXTINF:-1 tvg-id="nZ3VlBbXU9SC9N" tvg-chno="15" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/CKnf3Ua.png",Canal Institucional
+#EXTINF:-1 tvg-id="nZ3VlBbXU9SC9N" tvg-chno="14" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/CKnf3Ua.png",Canal Institucional
 https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="nygDUxp3RgEFzv" tvg-chno="15" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/ODMa27W.jpg",Canal Mas Television
+https://movil.ejeserver.com/live/teledoradahd.m3u8
 #EXTINF:-1 tvg-id="QA1x5OQRH7UVPJ" tvg-chno="16" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/edaAexc.png",Canal Nets
 https://movil.ejeserver.com/live/nets.m3u8
 #EXTINF:-1 tvg-id="HolomefezhLkUD" tvg-chno="17" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/rfnFqU3.png",Canal Oracion Con Son
@@ -65,58 +65,58 @@ https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 https://movil.ejeserver.com/live/lamoradatv.m3u8
 #EXTINF:-1 tvg-id="2RNOyGKRiGPXuw" tvg-chno="33" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/tCg7owd.png",MasMusica FM
 https://movil.ejeserver.com/live/masmusica.m3u8
-#EXTINF:-1 tvg-id="5l6qHHkav4dIy1" tvg-chno="34" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/kLy6w9e.jpeg",Momento24
+#EXTINF:-1 tvg-id="Lzh8NoZwGUGsG2" tvg-chno="34" group-title="哥伦比亚" tvg-logo="https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg",MCI Television
+https://video.ejeserver.com/live/mcitelevision.m3u8
+#EXTINF:-1 tvg-id="5l6qHHkav4dIy1" tvg-chno="35" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/kLy6w9e.jpeg",Momento24
 https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
-#EXTINF:-1 tvg-id="b4xicoQXJMIf0r" tvg-chno="35" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/ThaRRCN.png",Noticiero 90 Minutos
+#EXTINF:-1 tvg-id="b4xicoQXJMIf0r" tvg-chno="36" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/ThaRRCN.png",Noticiero 90 Minutos
 https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8
-#EXTINF:-1 tvg-id="ZBrkRLlKR8dvbe" tvg-chno="36" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/ES6xFAv.png",NSTV
+#EXTINF:-1 tvg-id="ZBrkRLlKR8dvbe" tvg-chno="37" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/ES6xFAv.png",NSTV
 https://vcp3.myplaytv.com/nstv/nstv/playlist.m3u8
-#EXTINF:-1 tvg-id="T73QnXQwh13Ndq" tvg-chno="37" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/UoKmSAP.png",NTN24
+#EXTINF:-1 tvg-id="T73QnXQwh13Ndq" tvg-chno="38" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/UoKmSAP.png",NTN24
 https://stream1.bitred.cl/ntn24/index.m3u8
-#EXTINF:-1 tvg-id="q5oTNG0GDKkNGK" tvg-chno="38" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/JoGQqmP.png",Nuestra Tele Internacional
+#EXTINF:-1 tvg-id="q5oTNG0GDKkNGK" tvg-chno="39" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/JoGQqmP.png",Nuestra Tele Internacional
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
-#EXTINF:-1 tvg-id="p54OBJMG5m0fdl" tvg-chno="39" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/VKYzFpZ.png",Oasis TV
+#EXTINF:-1 tvg-id="p54OBJMG5m0fdl" tvg-chno="40" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/VKYzFpZ.png",Oasis TV
 https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8
-#EXTINF:-1 tvg-id="vKTgEIEZsbKfyA" tvg-chno="40" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/QI3b4HI.png",Origen Channel
+#EXTINF:-1 tvg-id="vKTgEIEZsbKfyA" tvg-chno="41" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/QI3b4HI.png",Origen Channel
 https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8
-#EXTINF:-1 tvg-id="uhLgXXhXSYkGEa" tvg-chno="41" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg",Parranda Vallenata
+#EXTINF:-1 tvg-id="uhLgXXhXSYkGEa" tvg-chno="42" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg",Parranda Vallenata
 https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
-#EXTINF:-1 tvg-id="VXfd4r5kwF2Gpd" tvg-chno="42" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/fMThEZ2.png",Radionica
+#EXTINF:-1 tvg-id="VXfd4r5kwF2Gpd" tvg-chno="43" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/fMThEZ2.png",Radionica
 https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8
-#EXTINF:-1 tvg-id="cdawb9nEY3EP4F" tvg-chno="43" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/9wxdWNQ.png",RCN Novelas
+#EXTINF:-1 tvg-id="cdawb9nEY3EP4F" tvg-chno="44" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/9wxdWNQ.png",RCN Novelas
 https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
-#EXTINF:-1 tvg-id="iEaQZyuCD9tKa4" tvg-chno="44" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/kuqkTMC.png",Red+
+#EXTINF:-1 tvg-id="iEaQZyuCD9tKa4" tvg-chno="45" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/kuqkTMC.png",Red+
 https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
-#EXTINF:-1 tvg-id="JcWgUdRfwM6UkT" tvg-chno="45" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/YmFjnsF.png",Reyali
+#EXTINF:-1 tvg-id="JcWgUdRfwM6UkT" tvg-chno="46" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/YmFjnsF.png",Reyali
 https://eu1.servers10.com:8081/8090/index.m3u8
-#EXTINF:-1 tvg-id="RV4q1AzygKEv9i" tvg-chno="46" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/3IhYd7G.jpg",Salsa Gorda Television
+#EXTINF:-1 tvg-id="RV4q1AzygKEv9i" tvg-chno="47" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/3IhYd7G.jpg",Salsa Gorda Television
 https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8
-#EXTINF:-1 tvg-id="31iHbRE43GfdAe" tvg-chno="47" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/uDJPCju.png",Salsa Latina FM
+#EXTINF:-1 tvg-id="31iHbRE43GfdAe" tvg-chno="48" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/uDJPCju.png",Salsa Latina FM
 https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8
-#EXTINF:-1 tvg-id="3mWLWKcj1kfrS0" tvg-chno="48" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/jmJx0jo.png",Santel TV
+#EXTINF:-1 tvg-id="3mWLWKcj1kfrS0" tvg-chno="49" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/jmJx0jo.png",Santel TV
 https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
-#EXTINF:-1 tvg-id="n6h49tTA69XL22" tvg-chno="49" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/DCBjzd6.png",Satel Canal 4
+#EXTINF:-1 tvg-id="n6h49tTA69XL22" tvg-chno="50" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/DCBjzd6.png",Satel Canal 4
 https://server.asilivehd.com/live/canal4tv.m3u8
-#EXTINF:-1 tvg-id="cFQi4ufWGZkS8a" tvg-chno="50" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/Y9x16vl.png",Senal Colombia
+#EXTINF:-1 tvg-id="cFQi4ufWGZkS8a" tvg-chno="51" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/Y9x16vl.png",Senal Colombia
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="rZfnfgO93XkAdZ" tvg-chno="51" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/Pk8zzTL.jpeg",Soona TV
+#EXTINF:-1 tvg-id="rZfnfgO93XkAdZ" tvg-chno="52" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/Pk8zzTL.jpeg",Soona TV
 https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
-#EXTINF:-1 tvg-id="JBY0vsG9zLUttk" tvg-chno="52" group-title="哥伦比亚" tvg-logo="https://streamforce360.com/wp-content/uploads/2026/06/logo-streamforce-30-20026-e1782248482848.png",StreamForce 360
+#EXTINF:-1 tvg-id="JBY0vsG9zLUttk" tvg-chno="53" group-title="哥伦比亚" tvg-logo="https://streamforce360.com/wp-content/uploads/2026/06/logo-streamforce-30-20026-e1782248482848.png",StreamForce 360
 https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
-#EXTINF:-1 tvg-id="RvB0FuQSbeJDr5" tvg-chno="53" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/MiVs42N.jpeg",Supermusica TV
+#EXTINF:-1 tvg-id="RvB0FuQSbeJDr5" tvg-chno="54" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/MiVs42N.jpeg",Supermusica TV
 https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
-#EXTINF:-1 tvg-id="nBCtUGxdm8WZSP" tvg-chno="54" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/2N9LCES.png",Suram TV
+#EXTINF:-1 tvg-id="nBCtUGxdm8WZSP" tvg-chno="55" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/2N9LCES.png",Suram TV
 https://us.streaminghd.cl/suramtv/index.m3u8
-#EXTINF:-1 tvg-id="wSVf29nNzyqfLG" tvg-chno="55" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/svNeBNv.png",TDI Colombia
+#EXTINF:-1 tvg-id="wSVf29nNzyqfLG" tvg-chno="56" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/svNeBNv.png",TDI Colombia
 https://live.amelbatv.co:81/tdicolombiatv/index.m3u8
-#EXTINF:-1 tvg-id="HgBlAsHZW8C65f" tvg-chno="56" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/XHtpEfu.png",Tele Mocoa Canal 10
+#EXTINF:-1 tvg-id="HgBlAsHZW8C65f" tvg-chno="57" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/XHtpEfu.png",Tele Mocoa Canal 10
 https://live.amelbatv.co:81/telemocoalive/index.m3u8
-#EXTINF:-1 tvg-id="uxS8FJ2xMmx0S8" tvg-chno="57" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/t8aT4eT.png",Tele San Jacinto
+#EXTINF:-1 tvg-id="uxS8FJ2xMmx0S8" tvg-chno="58" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/t8aT4eT.png",Tele San Jacinto
 https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8
-#EXTINF:-1 tvg-id="MxyspCwEnnjjmM" tvg-chno="58" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/0kZrwD3.png",TeleAndes
+#EXTINF:-1 tvg-id="MxyspCwEnnjjmM" tvg-chno="59" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/0kZrwD3.png",TeleAndes
 https://eu1.servers10.com:8081/teleandes/index.m3u8
-#EXTINF:-1 tvg-id="aJPAtWT0lETbk1" tvg-chno="59" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/dYhnVoV.png",Telebolivar
-https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
 #EXTINF:-1 tvg-id="NNAoypPSm0OCzN" tvg-chno="60" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/aKHGRyk.png",Teleislas
 https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8
 #EXTINF:-1 tvg-id="J0rJwxe8lgoosT" tvg-chno="61" group-title="哥伦比亚" tvg-logo="https://i.imgur.com/39hy97J.png",Telepacifico

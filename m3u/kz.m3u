@@ -11,19 +11,17 @@ https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
 https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="5b8XYlH65LRz6N" tvg-chno="6" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/XMyRwDk.png",MTRK
 https://tvcdn01.oktv.kz/tv/mtrk/playlist.m3u8
-#EXTINF:-1 tvg-id="a3tM5au4kJNioz" tvg-chno="7" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/mmKWrWs.png",Novoe televidenie
-https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
-#EXTINF:-1 tvg-id="PUtkKNBhatXQzk" tvg-chno="8" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/oI8g396.png",Qazaqstan
+#EXTINF:-1 tvg-id="PUtkKNBhatXQzk" tvg-chno="7" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/oI8g396.png",Qazaqstan
 https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8
-#EXTINF:-1 tvg-id="RlDh4IHVR4WpZw" tvg-chno="9" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/UDJ0P5Q.png",QazSport
+#EXTINF:-1 tvg-id="RlDh4IHVR4WpZw" tvg-chno="8" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/UDJ0P5Q.png",QazSport
 https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
-#EXTINF:-1 tvg-id="UQ2tnaYuDB5seW" tvg-chno="10" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/KJHWZ3B.png",Rika TV
+#EXTINF:-1 tvg-id="UQ2tnaYuDB5seW" tvg-chno="9" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/KJHWZ3B.png",Rika TV
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="TomqBXbWstBWEq" tvg-chno="11" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/SJNDksF.png",Silk Way
+#EXTINF:-1 tvg-id="TomqBXbWstBWEq" tvg-chno="10" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/SJNDksF.png",Silk Way
 https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
-#EXTINF:-1 tvg-id="MYbhEZtWxMLBpp" tvg-chno="12" group-title="哈萨克斯坦" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png",Silk Way Cinema
+#EXTINF:-1 tvg-id="MYbhEZtWxMLBpp" tvg-chno="11" group-title="哈萨克斯坦" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png",Silk Way Cinema
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
-#EXTINF:-1 tvg-id="HKWXuzT38k7GF2" tvg-chno="13" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/iVhdcS7.png",TDK 42
+#EXTINF:-1 tvg-id="HKWXuzT38k7GF2" tvg-chno="12" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/iVhdcS7.png",TDK 42
 https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="dv33pDR0XXPjjo" tvg-chno="14" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/jTL6TvC.png",Ulytau
+#EXTINF:-1 tvg-id="dv33pDR0XXPjjo" tvg-chno="13" group-title="哈萨克斯坦" tvg-logo="https://i.imgur.com/jTL6TvC.png",Ulytau
 https://ulytau.tv/hls/master.m3u8

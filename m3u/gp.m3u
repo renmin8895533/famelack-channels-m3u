@@ -3,9 +3,7 @@
 https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8
 #EXTINF:-1 tvg-id="QxPzLGnZPWA96s" tvg-chno="2" group-title="瓜德罗普" tvg-logo="https://i.imgur.com/spGg1CZ.png",Madras FM TV
 https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
-#EXTINF:-1 tvg-id="wyglbGJXWbBKjH" tvg-chno="3" group-title="瓜德罗普" tvg-logo="https://i.imgur.com/OvnRplq.png",Radio TV Basse-Terre
-https://vdo.ssl-stream.com:3412/stream/play.m3u8
-#EXTINF:-1 tvg-id="d9hZfLvD7LqKMb" tvg-chno="4" group-title="瓜德罗普" tvg-logo="https://i.imgur.com/hQ0Q6nE.png",RHT Guadeloupe
+#EXTINF:-1 tvg-id="d9hZfLvD7LqKMb" tvg-chno="3" group-title="瓜德罗普" tvg-logo="https://i.imgur.com/hQ0Q6nE.png",RHT Guadeloupe
 https://edge12.vedge.infomaniak.com/livecast/ik:livehautetension/manifest.m3u8
-#EXTINF:-1 tvg-id="oimpG8sQBrTcUM" tvg-chno="5" group-title="瓜德罗普" tvg-logo="https://i.imgur.com/1iOAl2j.png",TMA
+#EXTINF:-1 tvg-id="oimpG8sQBrTcUM" tvg-chno="4" group-title="瓜德罗普" tvg-logo="https://i.imgur.com/1iOAl2j.png",TMA
 https://hls.tmacaraibes.com/live/index.m3u8

@@ -45,17 +45,19 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lbc_sat/live.livx/playlist.m3u8
 https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8
 #EXTINF:-1 tvg-id="yleIKDrRKbucGA" tvg-chno="23" group-title="沙特阿拉伯" tvg-logo="https://i.ibb.co/r2k71w5N/download.png",Makkah TV
 https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
-#EXTINF:-1 tvg-id="3tweZkdXXLPOu1" tvg-chno="24" group-title="沙特阿拉伯" tvg-logo="https://i.imgur.com/JkDD3bK.png",Panorama FM
+#EXTINF:-1 tvg-id="LPJDqWkJ3mRR4C" tvg-chno="24" group-title="沙特阿拉伯" tvg-logo="https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png",Nidae AlIslam Radio
+https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
+#EXTINF:-1 tvg-id="3tweZkdXXLPOu1" tvg-chno="25" group-title="沙特阿拉伯" tvg-logo="https://i.imgur.com/JkDD3bK.png",Panorama FM
 https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8
-#EXTINF:-1 tvg-id="oYf2d7SSDVu6lL" tvg-chno="25" group-title="沙特阿拉伯" tvg-logo="https://i.imgur.com/pGgp38I.png",Rotana Cinema KSA
+#EXTINF:-1 tvg-id="oYf2d7SSDVu6lL" tvg-chno="26" group-title="沙特阿拉伯" tvg-logo="https://i.imgur.com/pGgp38I.png",Rotana Cinema KSA
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="kZO43cSl7drftm" tvg-chno="26" group-title="沙特阿拉伯" tvg-logo="https://i.imgur.com/pMMUvkt.png",Rotana Classic
+#EXTINF:-1 tvg-id="kZO43cSl7drftm" tvg-chno="27" group-title="沙特阿拉伯" tvg-logo="https://i.imgur.com/pMMUvkt.png",Rotana Classic
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="zaLPoKarfyB9wm" tvg-chno="27" group-title="沙特阿拉伯" tvg-logo="https://i.imgur.com/nhREk0o.png",Rotana Clip
+#EXTINF:-1 tvg-id="zaLPoKarfyB9wm" tvg-chno="28" group-title="沙特阿拉伯" tvg-logo="https://i.imgur.com/nhREk0o.png",Rotana Clip
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="8DRvm3FVHlm2c8" tvg-chno="28" group-title="沙特阿拉伯" tvg-logo="https://i.imgur.com/2zFQbQi.png",Rotana Music
+#EXTINF:-1 tvg-id="8DRvm3FVHlm2c8" tvg-chno="29" group-title="沙特阿拉伯" tvg-logo="https://i.imgur.com/2zFQbQi.png",Rotana Music
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="kKNFwuPo4kghho" tvg-chno="29" group-title="沙特阿拉伯" tvg-logo="https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg",Saudi Thaqafiya TV
+#EXTINF:-1 tvg-id="kKNFwuPo4kghho" tvg-chno="30" group-title="沙特阿拉伯" tvg-logo="https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg",Saudi Thaqafiya TV
 https://live-thaqafeyah.asharq.com/asharq.m3u8
-#EXTINF:-1 tvg-id="V7Gca2UgeJjvCP" tvg-chno="30" group-title="沙特阿拉伯" tvg-logo="https://aloula.faulio.com/storage/mediagallery/32/f9/fullhd_4c7e170fe0169d36ed17d45a645d4e69fb961793.png",Saudia Radio
+#EXTINF:-1 tvg-id="V7Gca2UgeJjvCP" tvg-chno="31" group-title="沙特阿拉伯" tvg-logo="https://aloula.faulio.com/storage/mediagallery/32/f9/fullhd_4c7e170fe0169d36ed17d45a645d4e69fb961793.png",Saudia Radio
 https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8

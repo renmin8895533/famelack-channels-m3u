@@ -3,19 +3,17 @@
 https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8
 #EXTINF:-1 tvg-id="BpAwuuECtBXjjx" tvg-chno="2" group-title="爱尔兰" tvg-logo="https://i.imgur.com/aC4fsCI.png",Oireachtas TV
 https://oirtv.oireachtas.ie/hls.m3u8
-#EXTINF:-1 tvg-id="kBJPIvFNSLMLmy" tvg-chno="3" group-title="爱尔兰" tvg-logo="https://i.imgur.com/JLYqKC0.jpg",Oireachtas TV Committee Room 1
-https://cr1.oireachtas.ie/hls.m3u8
-#EXTINF:-1 tvg-id="xbtLZ1yrCNt8sw" tvg-chno="4" group-title="爱尔兰" tvg-logo="https://i.imgur.com/2Wxx2jK.jpg",Oireachtas TV Committee Room 2
+#EXTINF:-1 tvg-id="xbtLZ1yrCNt8sw" tvg-chno="3" group-title="爱尔兰" tvg-logo="https://i.imgur.com/2Wxx2jK.jpg",Oireachtas TV Committee Room 2
 https://cr2.oireachtas.ie/hls.m3u8
-#EXTINF:-1 tvg-id="ilLJLqtqjz93Es" tvg-chno="5" group-title="爱尔兰" tvg-logo="https://i.imgur.com/EoAQeg5.jpg",Oireachtas TV Committee Room 3
+#EXTINF:-1 tvg-id="ilLJLqtqjz93Es" tvg-chno="4" group-title="爱尔兰" tvg-logo="https://i.imgur.com/EoAQeg5.jpg",Oireachtas TV Committee Room 3
 https://cr3.oireachtas.ie/hls.m3u8
-#EXTINF:-1 tvg-id="K0ZBldscB7coZB" tvg-chno="6" group-title="爱尔兰" tvg-logo="https://i.imgur.com/U9U4rgs.jpg",Oireachtas TV Committee Room 4
+#EXTINF:-1 tvg-id="K0ZBldscB7coZB" tvg-chno="5" group-title="爱尔兰" tvg-logo="https://i.imgur.com/U9U4rgs.jpg",Oireachtas TV Committee Room 4
 https://cr4.oireachtas.ie/hls.m3u8
-#EXTINF:-1 tvg-id="zWwD9i66ZsVLp0" tvg-chno="7" group-title="爱尔兰" tvg-logo="https://i.imgur.com/mexKiS0.jpg",Oireachtas TV Dail Eireann
+#EXTINF:-1 tvg-id="zWwD9i66ZsVLp0" tvg-chno="6" group-title="爱尔兰" tvg-logo="https://i.imgur.com/mexKiS0.jpg",Oireachtas TV Dail Eireann
 https://dail.oireachtas.ie/hls.m3u8
-#EXTINF:-1 tvg-id="IttII05ICdmKpx" tvg-chno="8" group-title="爱尔兰" tvg-logo="https://i.imgur.com/c5TI2DT.jpg",Oireachtas TV Seanad Eireann
+#EXTINF:-1 tvg-id="IttII05ICdmKpx" tvg-chno="7" group-title="爱尔兰" tvg-logo="https://i.imgur.com/c5TI2DT.jpg",Oireachtas TV Seanad Eireann
 https://seanad.oireachtas.ie/hls.m3u8
-#EXTINF:-1 tvg-id="P9dhHsssENL6sF" tvg-chno="9" group-title="爱尔兰" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png",Sky News
+#EXTINF:-1 tvg-id="P9dhHsssENL6sF" tvg-chno="8" group-title="爱尔兰" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png",Sky News
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
-#EXTINF:-1 tvg-id="jE5PruME2i0V9B" tvg-chno="10" group-title="爱尔兰" tvg-logo="https://i.imgur.com/XiAKb4E.png",TG4
+#EXTINF:-1 tvg-id="jE5PruME2i0V9B" tvg-chno="9" group-title="爱尔兰" tvg-logo="https://i.imgur.com/XiAKb4E.png",TG4
 https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8

@@ -17,15 +17,13 @@ https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
 https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8
 #EXTINF:-1 tvg-id="2Dc3BhDqpSErYO" tvg-chno="9" group-title="乌干达" tvg-logo="https://i.imgur.com/yOBbuCg.png",KBS TV
 https://kbstv.co.ug/live/abr/master.m3u8
-#EXTINF:-1 tvg-id="eDifINkplnvw0I" tvg-chno="10" group-title="乌干达" tvg-logo="https://i.imgur.com/8c9Uqks.jpeg",KRC TV
-https://channels.ad-ug.com/live/ch03/index.m3u8
-#EXTINF:-1 tvg-id="YQTXL5Id8EV9TX" tvg-chno="11" group-title="乌干达" tvg-logo="https://i.imgur.com/IA8Srft.jpg",KTV
+#EXTINF:-1 tvg-id="YQTXL5Id8EV9TX" tvg-chno="10" group-title="乌干达" tvg-logo="https://i.imgur.com/IA8Srft.jpg",KTV
 https://stream.kingdommediaug.com/ktv/video.m3u8
-#EXTINF:-1 tvg-id="5ICEyy7pM67OTL" tvg-chno="12" group-title="乌干达" tvg-logo="https://i.imgur.com/tbnOtUZ.jpeg",Tayari West TV
+#EXTINF:-1 tvg-id="5ICEyy7pM67OTL" tvg-chno="11" group-title="乌干达" tvg-logo="https://i.imgur.com/tbnOtUZ.jpeg",Tayari West TV
 https://stream.hydeinnovations.com/tarari-west/index.m3u8
-#EXTINF:-1 tvg-id="4yVEpOIahVnXFP" tvg-chno="13" group-title="乌干达" tvg-logo="https://i.imgur.com/2bwPHgZ.png",Tooro TV
+#EXTINF:-1 tvg-id="4yVEpOIahVnXFP" tvg-chno="12" group-title="乌干达" tvg-logo="https://i.imgur.com/2bwPHgZ.png",Tooro TV
 https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8
-#EXTINF:-1 tvg-id="ibOddTJcAbkJ9l" tvg-chno="14" group-title="乌干达" tvg-logo="https://i.imgur.com/EiJzkIz.png",TV West
+#EXTINF:-1 tvg-id="ibOddTJcAbkJ9l" tvg-chno="13" group-title="乌干达" tvg-logo="https://i.imgur.com/EiJzkIz.png",TV West
 https://stream.hydeinnovations.com/tvwest-flussonic/index.m3u8
-#EXTINF:-1 tvg-id="2MNeOOhZfnkjQV" tvg-chno="15" group-title="乌干达" tvg-logo="https://i.imgur.com/4PUUp3E.png",Wan Luo TV
+#EXTINF:-1 tvg-id="2MNeOOhZfnkjQV" tvg-chno="14" group-title="乌干达" tvg-logo="https://i.imgur.com/4PUUp3E.png",Wan Luo TV
 https://stream.hydeinnovations.com/luotv-flussonic/index.m3u8

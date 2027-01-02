@@ -49,7 +49,7 @@ https://live.i-news.tv/hls/stream.m3u8
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
 #EXTINF:-1 tvg-id="X9gLOfHKZiwazd" tvg-chno="25" group-title="伊拉克" tvg-logo="https://i.imgur.com/qzApokm.png",Ishtar TV
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
-#EXTINF:-1 tvg-id="ydI9RzI56VdmqS" tvg-chno="26" group-title="伊拉克" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png",Karbala Documentary
+#EXTINF:-1 tvg-id="ydI9RzI56VdmqS" tvg-chno="26" group-title="伊拉克" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbXelKhgdr5XCN4IGOVo6lle8A4ghx489SOESSjmcJeyPHFpB6tLioiC10&s=10",Karbala Documentary
 https://ktvlive.online/stream/hls/ch3.m3u8
 #EXTINF:-1 tvg-id="GNcGmADBjc6NVP" tvg-chno="27" group-title="伊拉克" tvg-logo="https://i.imgur.com/xPwzad9.png",Kurd Channel
 https://kurdchhls.wns.live/hls/stream.m3u8

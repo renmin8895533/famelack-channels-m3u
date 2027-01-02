@@ -2483,7 +2483,7 @@ https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist
 https://amg00861-amg00861c7-firetv-us-4725.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="YhG2yKqVnyrY83" tvg-chno="1242" group-title="纪录片·综合纪实" tvg-logo="",Italiana
 https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
-#EXTINF:-1 tvg-id="ydI9RzI56VdmqS" tvg-chno="1243" group-title="纪录片·综合纪实" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png",Karbala Documentary
+#EXTINF:-1 tvg-id="ydI9RzI56VdmqS" tvg-chno="1243" group-title="纪录片·综合纪实" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbXelKhgdr5XCN4IGOVo6lle8A4ghx489SOESSjmcJeyPHFpB6tLioiC10&s=10",Karbala Documentary
 https://ktvlive.online/stream/hls/ch3.m3u8
 #EXTINF:-1 tvg-id="ECyw9lmqQ9xfIM" tvg-chno="1244" group-title="纪录片·综合纪实" tvg-logo="",Love Pets
 https://amg01515-amg01515c20-amgplt0022-zs.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00090-blueantllc-lovepetsusa-vizious/playlist.m3u8
@@ -11569,9 +11569,9 @@ https://rpn.bozztv.com/gusa/gusa-tvsfrontier/index.m3u8
 https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RxvFAGS1Jqc5dX" tvg-chno="5785" group-title="其他·美国 S–Z" tvg-logo="",Una Familia De Diez
 https://linear-450.frequency.stream/mt/vizio/450/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="mOlhVYz1g0oVSV" tvg-chno="5786" group-title="其他·美国 S–Z" tvg-logo="",Universal Action
+#EXTINF:-1 tvg-id="mOlhVYz1g0oVSV" tvg-chno="5786" group-title="其他·美国 S–Z" tvg-logo="https://i.imgur.com/ofGAJRv.png",Universal Action
 https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-id="MaSkEfPWj9DmCk" tvg-chno="5787" group-title="其他·美国 S–Z" tvg-logo="",Universal Monsters
+#EXTINF:-1 tvg-id="MaSkEfPWj9DmCk" tvg-chno="5787" group-title="其他·美国 S–Z" tvg-logo="https://i.imgur.com/QpN92hX.png",Universal Monsters
 https://xumo-xumoent-ch824-d4q5c.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="vn2i9Jh6QwJkSK" tvg-chno="5788" group-title="其他·美国 S–Z" tvg-logo="",Universal Westerns
 https://xumo-xumoent-ch834-iwtka.fast.nbcuni.com/live/master.m3u8

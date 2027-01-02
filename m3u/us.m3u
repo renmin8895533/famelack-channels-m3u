@@ -2451,11 +2451,11 @@ https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 https://edge.enhdtv.com/unciontv/index.m3u8
 #EXTINF:-1 tvg-id="dpOuq9yD828GYb" tvg-chno="1226" group-title="美国" tvg-logo="",UniMas Central
 https://streaming.onnethn.com/UNIMAS/index.m3u8
-#EXTINF:-1 tvg-id="mOlhVYz1g0oVSV" tvg-chno="1227" group-title="美国" tvg-logo="",Universal Action
+#EXTINF:-1 tvg-id="mOlhVYz1g0oVSV" tvg-chno="1227" group-title="美国" tvg-logo="https://i.imgur.com/ofGAJRv.png",Universal Action
 https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="ad8l1p8pyR2G4Q" tvg-chno="1228" group-title="美国" tvg-logo="https://i.imgur.com/OwSlGMu.png",Universal Crime
 https://xumo-xumoent-vc-107-xmuvk.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-id="MaSkEfPWj9DmCk" tvg-chno="1229" group-title="美国" tvg-logo="",Universal Monsters
+#EXTINF:-1 tvg-id="MaSkEfPWj9DmCk" tvg-chno="1229" group-title="美国" tvg-logo="https://i.imgur.com/QpN92hX.png",Universal Monsters
 https://xumo-xumoent-ch824-d4q5c.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="vn2i9Jh6QwJkSK" tvg-chno="1230" group-title="美国" tvg-logo="",Universal Westerns
 https://xumo-xumoent-ch834-iwtka.fast.nbcuni.com/live/master.m3u8
